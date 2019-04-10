@@ -1,0 +1,8796 @@
+# GetRootRelation
+ - GetRelation_Wife
+ - GetRelation_Husband
+ - GetRelation_MotherWife
+ - GetRelation_FatherHusband
+ - GetRelation_DaughterWife
+ - GetRelation_SonHusband
+ - GetRelation_SisterWife
+ - GetRelation_BrotherHusband
+ - GetRelation_Mother
+ - GetRelation_Father
+ - GetRelation_Grandmother
+ - GetRelation_Grandfather
+ - GetRelation_Daughter
+ - GetRelation_Son
+ - GetRelation_Granddaughter
+ - GetRelation_Grandson
+ - GetRelation_Sister
+ - GetRelation_Brother
+ - GetRelation_Niece
+ - GetRelation_Nephew
+ - GetRelation_Aunt
+ - GetRelation_Uncle
+ - GetRelation_Cousin_Female
+ - GetRelation_Cousin_Male
+ - GetRelation_SisterInLaw
+ - GetRelation_BrotherInLaw
+ - GetRelation_MotherInLaw
+ - GetRelation_FatherInLaw
+ - GetRelation_Rival_Male
+ - GetRelation_Rival_Female
+ - GetRelation_Friend_Male
+ - GetRelation_Friend_Female
+ - GetRelation_Lover_Male
+ - GetRelation_Lover_Female
+ - GetRelation_Kinswoman
+ - GetRelation_Kinsman
+ - GetRelation_Liege_Male
+ - GetRelation_Liege_Female
+ - GetRelation_Vassal_Male
+ - GetRelation_Vassal_Female
+ - GetRelation_Courtier_Male
+ - GetRelation_Courtier_Female
+ - GetRelation_fellow_member
+ - GetRelation_Concubine
+ - GetRelation_Consort
+ - GetRelation_enemy
+ - GetRelation_sway_target
+ - GetRelation_antagonist
+ - String_root_relation_fallback
+# GetSisterBrother
+ - String_sister
+ - String_brother
+# GetSisterBrotherCap
+ - String_Sister
+ - String_Brother
+# GetDaughterSon
+ - String_daughter
+ - String_son
+# GetSeductressSeducer
+ - String_seductress
+ - String_seducer
+# GetSeductressSeducerCap
+ - String_Seductress
+ - String_Seducer
+# GetMadwomanMadman
+ - String_madwoman
+ - String_madman
+# GetMadwomanMadmanCap
+ - String_Madwoman
+ - String_Madman
+# GetManWomanPreference
+ - String_man
+ - String_woman
+# GetMenWomenPreference
+ - String_men
+ - String_women
+# GetEducationSubject
+ - GetEducationSubject_Warfare
+ - GetEducationSubject_Diplomacy
+ - GetEducationSubject_Stewardship
+ - GetEducationSubject_Intrigue
+ - GetEducationSubject_Theology
+# GetEducationRole
+ - GetEducationRole_Strategist
+ - GetEducationRole_Diplomat
+ - GetEducationRole_Steward
+ - GetEducationRole_Schemer
+ - GetEducationRole_Theologian
+# GetEducationTool
+ - String_war_table
+ - String_correspondence
+ - String_ledgers
+ - String_maps
+ - String_scrolls
+# GetEducationActivity
+ - String_leaning_over_war_table
+ - String_sifting_through_correspondence
+ - String_poring_over_ledgers
+ - String_contemplating_maps
+ - String_organizing_scrolls
+# GetEducationalTopicPlural
+ - String_strategies
+ - String_troop_compositions
+ - String_diplomats
+ - String_alliances
+ - String_phrasings
+ - String_trade_routes
+ - String_investment_opportunities
+ - String_building_plans
+ - String_tax_levels
+ - String_poisons
+ - String_spies
+ - String_travel_routes
+ - String_potential_accomplices
+ - String_GetPriestName_plural
+ - String_translations
+ - String_doctrines
+ - String_passages_from_GetScriptureName
+# GetActressActor
+ - Actor
+ - Actress
+# GetAscetic
+ - String_monk
+ - String_nun
+ - String_muni
+ - String_aryika
+ - String_bhikkhu
+ - String_bhikkhuni
+ - String_sanyasi
+ - String_sanyasini
+ - String_ascetic
+# GetQueenKing
+ - String_Queen
+ - String_King
+# GetPrincessPrince
+ - String_Princess
+ - String_Prince
+# GetBrideGroom
+ - String_bride
+ - String_groom
+# GetMasterMistressCap
+ - String_Mistress
+ - String_Master
+# GetVice
+ - String_Vice_lustful
+ - String_Vice_gluttonous
+ - String_Vice_greedy
+ - String_Vice_slothful
+ - String_Vice_wroth
+ - String_Vice_envious
+ - String_Vice_proud
+# GetFaceDescription
+ - String_beautiful
+ - String_handsome
+ - String_hideous
+ - String_scarred
+ - String_sickly
+ - String_disfigured
+ - String_harelipped
+ - String_strong_jawed
+ - String_thin
+ - String_crazed
+ - String_ruddy
+ - String_tanned
+ - String_bronzed
+ - String_dark_skinned
+ - String_copper_skinned
+ - String_long
+ - String_pale
+ - String_face_description_fallback
+# GetComplimentAdjective
+ - COMPL_CLEVER
+ - COMPL_ELOQUENT
+ - COMPL_THRIFTY
+ - COMPL_LEARNED
+ - String_sweet
+ - String_sincere
+ - String_headstrong
+ - String_adamant
+ - String_skilled
+ - String_brilliant
+ - String_generous
+ - String_dutiful
+ - String_eager
+ - String_dedicated
+ - String_enthusiastic
+ - String_dedicated
+# GetComplimentAdjectiveCap
+ - String_Clever
+ - String_Eloquent
+ - String_Thrifty
+ - String_Learned
+ - String_Sweet
+ - String_Sincere
+ - String_Headstrong
+ - String_Adamant
+ - String_Skilled
+ - String_Brilliant
+ - String_Generous
+ - String_Dutiful
+ - String_Eager
+ - String_Dedicated
+ - String_Enthusiastic
+ - String_Dedicated
+# GetInsultAdjective
+ - INSULT_SCHEMING
+ - INSULT_TWOFACED
+ - INSULT_MISERLY
+ - INSULT_DRIVELING
+ - INSULT_STUPID
+ - String_restless
+ - INSULT_LUGUBRIOUS
+ - INSULT_LUGUBRIOUS
+ - INSULT_DEMENTED
+ - INSULT_CRAZED
+ - INSULT_CRAZY
+ - INSULT_DEMONIC
+ - INSULT_DEMONIC
+ - INSULT_UNCLEAN
+ - INSULT_CRIPPLE
+# GetInsultNoun
+ - INSULT_LUGUBRIOUS
+ - INSULT_LUNATIC
+ - INSULT_BAT
+ - INSULT_WARLOCK
+ - INSULT_DEVIL_WOMAN
+ - INSULT_DEVIL
+ - INSULT_LEPER
+ - INSULT_CRIPPLE
+# GetDisease
+ - String_fever
+ - string_pneumonia
+ - String_syphilis
+ - String_leprocy
+ - String_consumption
+ - String_slow_fever
+ - String_camp_fever
+ - String_the_Plague
+ - String_measles
+ - String_smallpox
+ - String_syphilis
+ - String_flu
+ - String_dysentery
+ - String_gout
+ - String_food_poisoning
+ - String_rabies
+ - String_dancing_plague
+ - String_scurvy
+ - String_Cancer
+# GetDWReasonToJoin
+ - String_ill_lover
+ - String_ill_spouse
+ - String_ill_child
+ - String_money_troubles
+ - String_has_a_rival
+ - String_illness
+ - String_battle_luck
+ - String_GetDWReasonToJoin_fallback
+# GetDWDevil
+ - String_Satan
+ - String_Iblis
+ - String_Ahriman
+ - String_Chernobog
+ - String_Kali
+ - String_Erlik
+ - String_Hel
+ - String_Bacchus
+ - String_Cagn
+ - String_Random_Devil
+# GetDWDarkMagic
+ - String_black_magic
+ - String_sihr
+ - String_Qliphoth
+ - String_black_magic
+ - String_koldovstvo
+ - String_sei
+ - String_black_magic
+ - String_dark_tantras
+ - String_sorcery
+ - String_vodoun_sorcery
+# GetDWDemon
+ - String_demon
+ - String_jinn
+ - String_likho
+ - String_jotun
+ - string_karaoglan
+ - String_rakshasa
+ - String_satyr
+ - String_vodoun_demon
+ - String_demon
+# GetDWDemons
+ - String_demons
+ - String_jinns
+ - String_likhos
+ - String_jotnar
+ - string_karaoglanlar
+ - String_rakshasas
+ - String_satyrs
+ - String_vodoun_demons
+ - String_demons
+# GetDWMagician
+ - String_witch
+ - String_warlock
+ - String_vodoun_female_worshiper
+ - String_vodoun_male_worshiper
+ - String_maenad
+ - String_degenerate
+ - String_koldunya
+ - String_koldun
+ - String_sei
+ - String_sei
+ - string_black_shaman
+ - String_dark_tantrik
+# GetDWMagicianPlural
+ - String_witches
+ - String_warlocks
+ - String_vodoun_female_worshipers
+ - String_vodoun_male_worshipers
+ - String_maenades
+ - String_degenerates
+ - String_koldunyas
+ - String_kolduns
+ - String_sei
+ - String_sei
+ - string_black_shamans
+ - String_dark_tantriks
+# GetDWExpression
+ - String_Glory_to_the_Deceiver
+ - String_Glory_to_Shaitan
+ - String_Glory_to_the_Black_God
+ - String_Glory_to_the_Lord_of_Kali_Yuga
+ - String_Glory_to_the_God_of_Death
+ - String_Glory_to_Hel
+ - String_Praise_to_Bacchus
+ - String_Praise_to_Mawu
+ - String_Praise_Evilgod
+# GetAssassinsCrimeOutcry
+ - String_Death_to_the_infidels
+ - String_Grand_Master_Name_sends_herhis_regards
+ - String_Blood_for_blood
+ - String_For_the_Assassins
+ - String_Requiescat_in_pace
+# GetMOGod
+ - String_God
+ - String_Vishnu
+ - String_Devi
+ - String_Shiva
+ - string_god_random
+# GetMOSaint
+ - String_Saint_Benedict
+ - String_Saint_Dominic
+ - String_Saint_Basil
+ - String_Saint_Abraham
+ - String_Saint_Anthony
+ - String_Buddha
+ - String_Adi_Shankara
+ - String_Acharya_Kundakunda
+ - String_Zeno
+ - string_saint_generic
+# GetMOBuilding
+ - String_monastery
+ - String_matha
+ - String_agora
+ - String_temple
+# GetMOCode
+ - String_the_Rule_of_Saint_Benedict
+ - String_the_Rule_of_Saint_Augustine
+ - String_the_Rule_of_Saint_Basil
+ - String_the_Rule_of_Saint_Abraham
+ - String_the_Rule_of_Saint_Anthony
+ - String_the_Noble_Eightfold_Path
+ - String_the_four_Purusartha
+ - String_the_Anuvrata
+ - String_the_Aretai
+ - string_the_code
+# GetMOPenanceMeditation
+ - String_doing_penance
+ - String_in_meditation
+# GetMOGreeting
+ - String_Gods_blessing_upon_thee
+ - String_Peace_be_upon_you
+# GetMOFarewell
+ - String_Go_with_God
+ - String_Shubhaste_panthanah_santu
+ - String_Go_in_peace
+ - String_Go_with_God_random
+# GetSRGreeting
+ - String_Gods_blessing_upon_thee
+ - String_As_salam_alaykum
+ - String_Peace_be_upon_you
+ - String_Shalom_aleikhem
+ - String_Hamazor_hama_asho_bed
+ - String_Allfathers_strength
+ - String_Svarogs_blessings
+ - String_Ancestors_blessings
+ - String_Dievas_blessings
+ - String_Ukkos_blessings
+ - String_Ancestors_blessings
+ - String_Zuns_blessings
+ - String_Huitzilopochtlis_strength_to_you
+ - String_Gods_protect_you
+# GetSRFarewell
+ - String_Go_with_God
+ - String_May_Allah_guide_you
+ - String_Shubhaste_panthanah_santu
+ - String_May_Yehovah_guide_you
+ - String_Humata_Hukta_Huvarashta
+ - String_May_the_Gods_protect_you
+ - String_May_the_Gods_protect_you
+ - String_May_the_Ancestors_guide_you
+ - String_May_the_Gods_protect_you
+ - String_May_the_Gods_protect_you
+ - String_May_the_Ancestors_guide_you
+ - String_May_Zun_illuminate_your_path
+ - String_Fire_and_blood
+ - String_May_the_Ancestors_guide_you
+ - String_Go_with_God_random
+# GetSRTrinketSymbol
+ - String_Cross
+ - String_crescent
+ - String_six_pointed_star
+ - String_figurine_of_Buddha
+ - String_figurine_of_Ganesha
+ - String_figurine_of_jain_god
+ - String_fire_symbol
+ - String_Thors_hammer
+ - String_hatchet_amulet
+ - String_world_tree_symbol
+ - String_life_tree_symbol
+ - String_Ukkos_hammer
+ - String_ancestors_symbol
+ - String_sun_symbol
+ - String_Fire_and_blood
+ - String_Animal_made_of_bread
+ - String_Yinyang_symbol
+ - String_god_symbol
+# GetHermesThriceBlessed
+ - String_hermes_trismegistus
+ - String_idris
+# GetFromThisHermeticsRank
+ - String_GetMasterMistress
+ - String_GetSocietyRank
+# GetHouseOfWorship
+ - GetHouseOfWorship_Christian
+ - GetHouseOfWorship_Muslim
+ - GetHouseOfWorship_Pagan
+ - GetHouseOfWorship_Zoroastrian
+ - GetHouseOfWorship_Jewish
+ - GetHouseOfWorship_Hindu
+ - GetHouseOfWorship_Buddhist
+ - GetHouseOfWorship_Jain
+ - GetHouseOfWorship_Taoist
+ - GetHouseOfWorship_Pagan
+# GetHouseOfWorshipCap
+ - string_Church
+ - string_Mosque
+ - string_Temple
+ - string_Temple
+ - string_Temple
+ - string_Temple
+ - string_Temple
+ - string_Temple
+ - string_Temple
+ - string_Temple
+# GetReligiousRite
+ - String_mass
+ - String_prayer
+ - String_worship
+ - String_worship
+ - String_prayer
+ - String_prayer
+# GetReligionWarrior
+ - String_druzhinniki
+ - String_huscarl
+ - String_man_at_arm
+ - String_spahi
+ - String_ghazi
+ - String_sainik
+ - String_kheshig
+ - String_warrior
+# GetReligionWarriorPlural
+ - String_druzhinniki
+ - String_huscarls
+ - String_men_at_arms
+ - String_spahis
+ - String_ghazis
+ - String_sainikon
+ - String_kheshig
+ - String_warriors
+# GetReligiousPerson
+ - string_worshiper
+ - String_Catholic
+ - String_Christian
+ - String_Muslim
+ - String_Jew
+ - String_Zoroastrian
+ - String_Buddhist
+ - String_Jain
+ - String_Hindu
+ - String_Taoist
+ - String_Norse
+ - String_Slav
+ - String_Romuvan
+ - String_Finn
+ - String_West_African
+ - String_Tengri
+ - String_Zun
+# GetArtifactSource
+ - String_saint
+ - String_famous_holy_man
+ - String_great_hero
+# GetArtifactSourceCap
+ - String_Saint_cap
+ - String_Famous_Holy_Man_cap
+ - String_Great_Hero_cap
+# GetPrayers
+ - String_prayers
+ - String_mantras
+# GetTrueReligionGroupPersons
+ - String_Christians
+ - String_Muslims
+ - String_pagans
+ - String_Zoroastrians
+ - String_Jews
+ - String_Indians
+ - string_relgroup_random
+# GetTrueReligionAdjective
+ - String_Catholic
+ - String_Cathar
+ - String_Fraticelli
+ - String_Waldesian
+ - String_Lollard
+ - String_Orthodox
+ - String_Bogomilist
+ - String_Monothelite
+ - String_Iconoclast
+ - String_Paulician
+ - String_Miaphysite
+ - String_Monophysite
+ - String_Nestorian
+ - String_Messalian
+ - String_Sunni
+ - String_Zikri
+ - String_Yazidi
+ - String_Shia
+ - String_Druze
+ - String_Hurufi
+ - String_Ibadi
+ - String_Kharijite
+ - String_Jewish
+ - String_Samaritan
+ - String_Karaite
+ - String_Zoroastrian
+ - String_Mazdaki
+ - String_Manichean
+ - String_Hindu
+ - String_Buddhist
+ - String_Jain
+ - String_Norse
+ - String_Slavic
+ - String_Tengri
+ - String_Romuva
+ - String_Suomenusko
+ - String_West_African
+ - String_Zun
+ - String_Aztec
+ - khurmazta
+ - String_bon
+ - String_hellenic_pagan
+ - taoist
+ - String_adherent_random
+# GetTrueReligionAdherent
+ - String_Catholic
+ - String_Orthodox_Christian
+ - cathar
+ - fraticelli
+ - waldensian
+ - lollard
+ - bogomilist
+ - monothelite
+ - iconoclast
+ - paulician
+ - miaphysite
+ - monophysite
+ - nestorian
+ - messalian
+ - String_Sunni
+ - zikri
+ - yazidi
+ - String_Shia
+ - druze
+ - hurufi
+ - ibadi
+ - kharijite
+ - String_Jew
+ - samaritan
+ - karaite
+ - String_Zoroastrian
+ - mazdaki
+ - manichean
+ - String_Hindu
+ - String_Buddhist
+ - String_Jain
+ - String_Norse_Follower
+ - String_Slav
+ - String_Tengri
+ - String_Romuvan
+ - String_Suomenusko_Follower
+ - String_West_African
+ - String_Zunist
+ - aztec_reformed
+ - aztec
+ - norse_pagan
+ - slavic_pagan
+ - tengri_pagan
+ - baltic_pagan
+ - finnish_pagan
+ - west_african_pagan
+ - zun_pagan
+ - khurmazta
+ - String_bon
+ - String_hellenic_follower
+ - taoist
+ - String_adherent_random
+# GetTrueReligionScriptureName
+ - String_Bible
+ - String_Asceticus
+ - String_Koran
+ - String_Book_of_Illumination
+ - String_Epistles_of_Wisdom
+ - String_Torah
+ - String_Gathas
+ - String_Great_Secret
+ - String_Mahabharata
+ - String_Buddhacavana
+ - String_Mahabharata
+ - String_Sagas
+ - String_Legends
+ - String_Legends
+ - THE_GATHAS
+ - MDODUS
+ - TAO_TE_CHING
+# GetTrueReligionPerson
+ - String_Catholic
+ - String_Christian
+ - String_Muslim
+ - String_Jew
+ - String_Zoroastrian
+ - String_Buddhist
+ - String_Jain
+ - String_Hindu
+ - String_Norse
+ - String_Romuvan
+ - String_Slav
+ - String_Finn
+ - String_Tengri
+ - String_West_African
+ - String_Zun
+ - String_Aztec
+ - khurmazta
+ - bon
+ - String_hellenic_follower
+ - taoist
+ - String_adherent_random
+# GetReligionAdherent
+ - String_Catholic
+ - String_Orthodox_Christian
+ - String_Christian
+ - String_Sunni
+ - String_Shia
+ - String_Muslim
+ - String_Jew
+ - String_Zoroastrian
+ - String_Hindu
+ - String_Buddhist
+ - String_Jain
+ - String_Taoist
+ - String_Norse_Follower
+ - String_Slav
+ - String_Tengri
+ - String_Romuvan
+ - String_Suomenusko_Follower
+ - String_West_African
+ - String_Zunist
+ - String_khurmazta_faithful
+ - String_bon_faithful
+ - taoist
+ - String_adherent_random
+# GetCapitalHolding
+ - GetHolding_Castle_1
+ - GetHolding_Castle_2
+ - GetHolding_Castle_3
+ - GetHolding_Temple_1
+ - GetHolding_Nomad_1
+ - GetHolding_Nomad_2
+ - GetHolding_Nomad_3
+ - GetHolding_Tribal_1
+ - GetHolding_Tribal_2
+ - GetHolding_Tribal_3
+ - GetHolding_City_1
+ - GetHolding_City_2
+ - GetHolding_City_3
+ - GetHolding_Fallback_1
+# GetHolding
+ - GetHolding_Castle_1
+ - GetHolding_Castle_2
+ - GetHolding_Castle_3
+ - GetHolding_Temple_1
+ - GetHolding_Nomad_1
+ - GetHolding_Nomad_2
+ - GetHolding_Nomad_3
+ - GetHolding_Tribal_1
+ - GetHolding_Tribal_2
+ - GetHolding_Tribal_3
+ - GetHolding_City_1
+ - GetHolding_City_2
+ - GetHolding_City_3
+ - String_settlement
+# GetChamberOpening
+ - GetChamberOpening_Door
+ - GetChamberOpening_TentOpening
+# GetChamber
+ - GetChamber_Chambers
+ - GetChamber_Tent
+# GetWeatherAdjective
+ - GetWeatherAdjective_Sunny
+ - GetWeatherAdjective_Rainy
+ - GetWeatherAdjective_Snowy
+ - GetWeatherAdjective_Stormy
+ - GetWeatherAdjective_Windy
+ - GetWeatherAdjective_Cloudy
+ - GetWeatherAdjective_Foggy
+# GetLocalWeatherAdjective
+ - GetWeatherAdjective_Sunny
+ - GetWeatherAdjective_Rainy
+ - GetWeatherAdjective_Snowy
+ - GetWeatherAdjective_Stormy
+ - GetWeatherAdjective_Windy
+ - GetWeatherAdjective_Cloudy
+ - GetWeatherAdjective_Foggy
+ - String_weather_fallback
+# GetTemperature
+ - GetTemperature_Sweltering
+ - GetTemperature_Freezing
+ - GetTemperature_Cold
+ - GetTemperature_Warm
+# GetLocalTemperature
+ - GetTemperature_Sweltering
+ - GetTemperature_Freezing
+ - GetTemperature_Cold
+ - GetTemperature_Warm
+ - String_weather_fallback
+# GetGroundDesc
+ - string_snow
+ - string_mud
+ - string_dirt
+ - string_dirt
+# GetGroundDescCap
+ - string_Snow
+ - string_Mud
+ - string_Dirt
+ - string_Dirt
+# GetMatterOfImportance
+ - String_daughter
+ - String_son
+ - String_GetHusbandWifeOpp
+ - String_investments
+ - String_garden
+ - String_building_plans
+ - String_sword_practice
+ - String_tome_collection
+ - String_friends
+ - String_love
+ - String_dog
+ - String_cat
+ - String_health
+# GetLongChineseEmperorName
+ - GetLongChineseEmperorName_string
+# GetMediumChineseEmperorName
+ - GetMediumChineseEmperorName_string
+# GetShortChineseEmperorName
+ - GetShortChineseEmperorName_string
+# GetCouncillorLetterGreeting
+ - GetCouncillorLetterGreeting_string
+# GetRulerLetterGreeting
+ - GetRulerLetterGreeting_string
+# GetGovernorLetterGreeting
+ - GetGovernorLetterGreeting_string
+# GetChineseLetterBlessing
+ - String_peace_and_unity
+ - String_strength_and_vigor
+ - String_prospering_lands
+ - String_divine_guidance
+ - String_heavens_blessings
+ - String_good_health
+# GetChineseComplimentAdjective
+ - String_honored
+ - String_chaste
+ - String_radiant
+ - String_illustrious
+ - String_honorable
+ - String_wise
+ - String_sage
+ - String_pious
+ - String_righteous
+ - String_benevolent
+ - String_brave
+ - String_sincere
+ - String_lovely
+ - String_graceful
+ - String_great
+ - String_eminent
+ - String_exalted
+ - String_magnificent
+ - String_heavenly
+# GetChineseOffmapTributaryPrestigeCost
+ - String_offmap_cost_prestige_count
+ - String_offmap_cost_prestige_duke
+ - String_offmap_cost_prestige_king
+ - String_offmap_cost_prestige_emperor
+ - String_offmap_cost_prestige_king_nomad
+ - String_offmap_cost_prestige_emperor_nomad
+# GetChineseForceOpenDemand
+ - String_force_open_china_demands_tribute
+ - String_force_open_china_demands_trade_post
+ - String_force_open_china_demands_wealth
+ - String_force_open_china_demands_eunuch
+ - String_force_open_china_demands_concubine
+ - String_force_open_china_demands_chinese
+ - String_force_open_china_demands_wealth
+# GetChineseForceOpenDemandChina
+ - String_force_open_china_demands_tribute_china
+ - String_force_open_china_demands_trade_post_china
+ - String_force_open_china_demands_wealth_china
+ - String_force_open_china_demands_eunuch_china
+ - String_force_open_china_demands_concubine_china
+ - String_force_open_china_demands_chinese_china
+ - String_force_open_china_demands_wealth_china
+# GetCGMission
+ - GetCGMission_diplomatic_visit
+ - GetCGMission_oversee_troops
+ - GetCGMission_study_military
+ - GetCGMission_oversee_tax_collection
+ - GetCGMission_trade
+ - GetCGMission_preaching
+ - GetCGMission_study_theology
+# GetCGMissionOutcome
+ - GetCGMissionOutcome_diplomatic_visit
+ - GetCGMissionOutcome_oversee_troops
+ - GetCGMissionOutcome_study_military
+ - GetCGMissionOutcome_oversee_tax_collection
+ - GetCGMissionOutcome_trade
+ - GetCGMissionOutcome_preaching
+ - GetCGMissionOutcome_study_theology
+# GetHermeticInvention
+ - String_warfare
+ - String_prosperity
+ - String_scholarship
+# GetSocietyRankUpTooltip1
+ - GetSocietyRankUpTooltip1_Standard_Rank1
+ - GetSocietyRankUpTooltip1_Standard_Rank2
+ - GetSocietyRankUpTooltip1_Standard_Rank3
+# GetSocietyRankUpTooltip2
+ - GetSocietyRankUpTooltip2_MOBuddhistJain_Rank1
+ - GetSocietyRankUpTooltip2_MOBuddhistJain_Rank2
+ - GetSocietyRankUpTooltip2_MOBuddhistJain_Rank3
+# GetSocietyRankUpTooltip4
+ - request_to_rank_up_within_society_virtues1
+ - request_to_rank_up_within_society_virtues2
+ - request_to_rank_up_within_society_virtues3
+# GetDWRandomDemon
+ - String_Mammon
+ - String_Beelzebub
+ - String_Abaddon
+ - String_Belphegor
+ - String_Asmodeus
+ - String_Leviathan
+ - String_Astaroth
+ - String_Belial
+ - String_Berith
+ - String_Lilith
+ - String_Pythius
+ - String_Akoman
+ - String_Indar
+ - String_Nanghait
+ - String_Sawar
+ - String_Tauriz
+ - String_Zarizi
+ - String_Akatash
+ - String_Karash_Han
+ - String_Shyngay_Han
+ - String_Badysh_Han
+ - String_Kerey_Han
+ - String_Yabash_Han
+ - String_Baba_Yaga
+ - String_Berstuk
+ - String_the_Shishigas
+ - String_Polunocnica
+ - String_Bakasura
+ - String_Kirmira
+ - String_Jatasur
+ - String_Ravana
+ - String_Mahakali
+ - String_Angrboda
+ - String_Beli
+ - String_Fenrir
+ - String_Great_Loki
+ - String_Ampelos
+ - String_Komos
+ - String_Krotos
+ - String_Lenai
+ - String_Leneus
+ - String_Poimenios
+ - String_Sakpata
+ - String_Guruhi
+ - String_Heitsi
+ - String_Leza
+ - String_Nenaunir
+ - String_Ngami
+ - String_Nyamia
+# GetDWPartyClothes
+ - String_special_shoes
+ - String_Russian_codpiece
+ - String_Nuns_habit
+ - String_Bishops_mitre
+ - String_skin_mask
+ - String_horned_helmet
+ - String_pink_turban
+# GetDWImplements
+ - String_new_poisons
+ - String_implements
+ - String_Pear_of_Anguish
+ - String_fav_thumbscrew
+ - String_fav_garrotte
+# GetDWSettlement
+ - String_town
+ - String_camp
+# GetDWDrug
+ - String_Tears_of_Demeter
+ - String_Fools_Honey
+ - String_Blood_of_Jahi
+ - String_Dreamers_Delight
+# GetBitchBastard
+ - String_bitch
+ - String_bastard
+# GetDWBrethrenType
+ - String_Darkness
+ - String_Winter
+ - String_Disease
+# GetDWDemonTerm
+ - String_Demon_Prince
+ - String_Greater_Daeva
+ - String_Greater_Demon
+ - String_Jotun_Lord
+ - String_Rakshasa_Prince
+ - String_Satyr_Prince
+ - String_vodoun_demon
+ - String_Demon_Prince
+# GetDWSacrifice
+ - String_powerful_ruler
+ - String_servant_of_GetHighGodName
+ - String_virgin
+ - String_dwarf
+# GetWeaponsmithWeapon
+ - String_sword
+ - String_scimitar
+ - String_lance
+ - String_axe
+ - String_mace
+ - String_bow
+ - String_set_of_armor
+ - String_sword
+# GetWeaponArmorSmith
+ - String_weaponsmith
+ - String_armorsmith
+# GetSunName
+ - String_Sun_english
+ - String_Sun_arabic
+ - String_Sun_nahuatl
+ - String_Sun_hellenic
+ - String_Sun_farsi
+# GetMercuryName
+ - String_Mercury_english
+ - String_Mercury_arabic
+ - String_Mercury_nahuatl
+ - String_Mercury_hellenic
+ - String_Mercury_farsi
+# GetVenusName
+ - String_Venus_english
+ - String_Venus_arabic
+ - String_Venus_nahuatl
+ - String_Venus_hellenic
+ - String_Venus_farsi
+# GetEarthName
+ - String_Earth_english
+ - String_Earth_arabic
+ - String_Earth_nahuatl
+ - String_Earth_hellenic
+ - String_Earth_farsi
+# GetMoonName
+ - String_Moon_english
+ - String_Moon_arabic
+ - String_Moon_nahuatl
+ - String_Moon_hellenic
+ - String_Moon_farsi
+# GetMarsName
+ - String_Mars_english
+ - String_Mars_arabic
+ - String_Mars_nahuatl
+ - String_Mars_hellenic
+ - String_Mars_farsi
+# GetJupiterName
+ - String_Jupiter_english
+ - String_Jupiter_arabic
+ - String_Jupiter_nahuatl
+ - String_Jupiter_hellenic
+ - String_Jupiter_farsi
+# GetSaturnName
+ - String_Saturn_english
+ - String_Saturn_arabic
+ - String_Saturn_nahuatl
+ - String_Saturn_hellenic
+ - String_Saturn_farsi
+# GetUranusName
+ - String_Uranus_english
+ - String_Uranus_arabic
+ - String_Uranus_nahuatl
+ - String_Uranus_hellenic
+ - String_Uranus_farsi
+# GetNeptuneName
+ - String_Neptune_english
+ - String_Neptune_arabic
+ - String_Neptune_nahuatl
+ - String_Neptune_hellenic
+ - String_Neptune_farsi
+# GetPlutoName
+ - String_Pluto_english
+ - String_Pluto_arabic
+ - String_Pluto_nahuatl
+ - String_Pluto_hellenic
+ - String_Pluto_farsi
+# GetRandomPlanetName
+ - String_Mercury_english
+ - String_Mercury_arabic
+ - String_Mercury_nahuatl
+ - String_Mercury_hellenic
+ - String_Mercury_farsi
+ - String_Venus_english
+ - String_Venus_arabic
+ - String_Venus_nahuatl
+ - String_Venus_hellenic
+ - String_Venus_farsi
+ - String_Mars_english
+ - String_Mars_arabic
+ - String_Mars_nahuatl
+ - String_Mars_hellenic
+ - String_Mars_farsi
+ - String_Jupiter_english
+ - String_Jupiter_arabic
+ - String_Jupiter_nahuatl
+ - String_Jupiter_hellenic
+ - String_Jupiter_farsi
+ - String_Saturn_english
+ - String_Saturn_arabic
+ - String_Saturn_nahuatl
+ - String_Saturn_hellenic
+ - String_Saturn_farsi
+# GetHermeticsDestinedRole
+ - String_steward
+ - String_figther
+ - String_diplomat
+ - String_schemer
+ - String_scholar
+# GetHermeticsDestinedExpertise
+ - String_administration
+ - String_battle
+ - String_diplomacy
+ - String_intrigue
+ - String_scholarship
+# GetWesternZodiacSign
+ - String_Aries
+ - String_Taurus
+ - String_Gemini
+ - String_Cancer
+ - String_Leo
+ - String_Virgo
+ - String_Libra
+ - String_Scorpius
+ - String_Sagittarius
+ - String_Capricorn
+ - String_Aquarius
+ - String_Pisces
+# GetTheoryPaperQuality
+ - String_a_rather_simplistic
+ - String_an_entirely_average
+ - String_an_excellent
+ - String_a_truly_revolutionary
+# GetTheoryPaperQualityExpanded
+ - String_simplistic
+ - String_average
+ - String_excellent
+ - String_revolutionary
+# GetHermeticDebateSubject
+ - String_Universal_Theology
+ - String_origin_of_the_Trinity_before_Messiah
+ - String_Qabalah
+ - String_unity_with_the_One
+ - String_nature_of_Prima_materia
+ - String_nature_of_the_Inner_and_the_Outer_cosmos
+ - String_Prisca_theologia
+ - String_esoteric_meaning_of_the_Caduceus
+ - String_truth_inherent_to_Divine_Consciousness
+ - String_interaction_of_the_soul_and_alchemy
+ - String_very_definition_of_a_true_magnum_opus
+ - String_the_nature_of_the_Judgements_and_the_Bazaar
+ - String_the_movement_of_celestial_bodies
+ - String_the_laws_of_the_stars
+# GetSillyDebateSubject
+ - String_divinity_of_snails
+ - String_snake_or_staff
+ - String_why_gold_anyways
+ - String_medicinal_application_of_alcohol
+ - String_trinity_or_maybe_quaternity
+ - String_emerald_tablet_kept_at_home
+ - String_procedure_of_previous_debate
+ - String_soul_leaving_body
+ - String_kings_or_angels_higher_ranked
+ - String_inferno_is_maybe_cool
+ - String_eternal_life_not_that_great
+ - String_top_ten_alchemists
+ - String_that_feeling
+ - String_gardening_noble_work
+ - String_alchemists_make_better_lovers
+# GetAssassinsDrugsTooltip
+ - String_assassins_drugs
+ - String_assassins_drugs_withdrawal
+# GetOmenModifierName
+ - String_good_battle_omen
+ - String_good_relationship_omen
+ - String_good_power_omen
+ - String_bad_battle_omen
+ - String_bad_relationship_omen
+ - String_bad_power_omen
+# GetOmenResultReaction
+ - String_good_battle_omen_bad_event
+ - String_good_relationship_omen_bad_event
+ - String_good_power_omen_bad_event
+ - String_bad_battle_omen_bad_event
+ - String_bad_relationship_omen_bad_event
+ - String_bad_power_omen_bad_event
+ - String_good_battle_omen_good_event
+ - String_good_relationship_omen_good_event
+ - String_good_power_omen_good_event
+ - String_bad_battle_omen_good_event
+ - String_bad_relationship_omen_good_event
+ - String_bad_power_omen_good_event
+# GetSeductionAstrologyPostScript
+ - String_our_signs_are_very_compatible
+ - String_empty_space
+# GetSelectedIngredient_1
+ - String_Hibiscus
+ - String_Ginger_Root
+ - String_Mandrake
+ - String_Lemon_Grass
+ - String_Nettles
+ - String_Wormwood
+ - String_Valerian
+ - String_Violet
+ - String_Yarrow
+ - String_Gall_Bladder
+ - String_Kidney
+ - String_Eyeballs
+ - String_Cloven_hooves
+ - String_Antlers
+ - String_Snout
+ - String_Heart
+ - String_Liver
+ - String_Intestines
+ - String_Silver
+ - String_Mercury
+ - String_Aqua_Regia
+ - String_Aqua_Fortis
+ - String_Brimstone
+ - String_Gold
+ - String_Copper
+ - String_Iron
+ - String_Tin
+# GetSelectedIngredient_2
+ - String_Hibiscus
+ - String_Ginger_Root
+ - String_Mandrake
+ - String_Lemon_Grass
+ - String_Nettles
+ - String_Wormwood
+ - String_Valerian
+ - String_Violet
+ - String_Yarrow
+ - String_Gall_Bladder
+ - String_Kidney
+ - String_Eyeballs
+ - String_Cloven_hooves
+ - String_Antlers
+ - String_Snout
+ - String_Heart
+ - String_Liver
+ - String_Intestines
+ - String_Silver
+ - String_Mercury
+ - String_Aqua_Regia
+ - String_Aqua_Fortis
+ - String_Brimstone
+ - String_Gold
+ - String_Copper
+ - String_Iron
+ - String_Tin
+# GetSelectedIngredient_1_property
+ - String_is_surprisingly_fragrant
+ - String_are_surprisingly_fragrant
+ - String_is_faintly_fragrant
+ - String_are_faintly_fragrant
+ - String_has_turned_to_dust
+ - String_have_turned_to_dust
+ - String_reminds_me_of_them
+ - String_remind_me_of_them
+ - String_carries_an_unpleasant_smell
+ - String_carry_an_unpleasant_smell
+ - String_is_fantastically_shiny
+ - String_are_fantastically_shiny
+ - String_should_not_be_touched
+ - String_should_definitely_not_be_touched
+ - String_would_make_most_people_uncomfortable
+ - String_is_glass_jar
+ - String_are_in_glass_jar
+ - String_has_an_eerie_color
+ - String_have_an_eerie_color
+ - String_is_disgusting
+ - String_are_disgusting
+ - String_might_take_up_too_much_space
+ - String_does_not_send_desired_message
+ - String_do_not_send_desired_message
+ - String_does_not_contribute_to_the_decor
+ - String_do_not_contribute_to_the_decor
+ - String_is_somewhat_pretty
+ - String_are_somewhat_pretty
+ - String_makes_me_shiver
+ - String_make_me_shiver
+ - String_might_possess_hidden_uses
+ - String_reeks
+ - String_reek
+ - String_glitters
+ - String_glitter
+# GetDemonHuntersEventTitle
+ - EVTTITLE_MNM_7855_A
+ - EVTTITLE_MNM_7855_B
+ - EVTTITLE_MNM_7855_C
+ - EVTTITLE_MNM_7855_D
+ - EVTTITLE_MNM_7855_E
+ - EVTTITLE_MNM_7855_A_again
+ - EVTTITLE_MNM_7855_B_again
+ - EVTTITLE_MNM_7855_C_again
+ - EVTTITLE_MNM_7855_D_again
+ - EVTTITLE_MNM_7855_E_again
+# GetFriendEnjoyableQuirk
+ - String_way_with_words
+ - String_love_of_poetry
+ - String_sharp_wit
+ - String_fighting_spirit
+ - String_fascination_with_plants
+ - String_morbid_sense_of_humor
+ - String_gentle_spirit
+ - String_what_makes_a_good_person
+ - String_mischieveous_sense_of_humor
+ - String_challenging_me
+ - String_infectious_smile
+ - String_taste_in_music
+ - String_appreciation_for_small_things
+ - String_cracking_knuckles
+ - String_optimistic_outlook_on_life
+ - String_innocence
+ - String_jaded_view_of_romance
+# GetEmpressEmperor
+ - String_empress
+ - String_emperor
+# GetEmpressEmperorCap
+ - String_Empress
+ - String_Emperor
+# GetChineseConvoTopic
+ - String_such_a_wealthy_realm
+ - String_such_white_papers
+ - String_so_full_of_life
+ - String_the_street_jugglers
+ - String_the_many_festivals
+ - String_crowded_water_routes
+ - String_artisan_potters
+ - String_the_melody_of_Chinese_language
+ - String_the_magnificent_architecture
+ - String_a_religious_ceremony
+ - String_a_pleasure_trip_on_a_lake
+ - String_the_construction_of_Chinese_boats
+ - String_the_Chinese_food
+ - String_the_intricacies_of_Chinese_government
+ - String_the_artistic_sensibility
+ - String_friendly_to_outsiders
+# GetNegativeChineseConvoTopic
+ - String_too_much_people
+ - String_firecrackers
+ - String_bad_weather_and_language_barrier
+# GetRootMatchingPersonalityStreak
+ - String_personality_benevolent
+ - String_personality_evil
+ - String_personality_pious
+ - String_personality_impious
+ - String_personality_pleasant
+ - String_personality_unpleasant
+ - String_personality_attractive
+ - String_personality_unattractive
+ - String_personality_smart_0
+ - String_personality_smart_1
+ - String_personality_smart_2
+ - String_personality_dumb
+ - String_personality_strong
+ - String_personality_weak
+ - String_personality_disease_symptom
+ - String_personality_disease
+ - String_personality_injury
+ - String_personality_medium_disability
+ - String_personality_stressed_depressed
+ - String_personality_top_education
+ - String_personality_same_top_education
+ - String_personality_education_diplomacy
+ - String_personality_education_martial
+ - String_personality_education_stewardship
+ - String_personality_education_intrigue
+ - String_personality_education_learning
+ - String_personality_gardener
+ - String_personality_hunter
+ - String_personality_poet
+ - String_personality_falconer
+ - String_personality_mystic
+ - String_personality_learned
+ - String_personality_council_member
+ - String_personality_council_member_same_liege
+ - String_personality_old_and_wistful
+ - String_personality_young_cynics
+ - String_personality_same_society
+ - String_personality_same_culture
+ - String_personality_same_religion
+ - String_personality_landscape
+ - String_personality_artifacts
+ - String_personality_focus_war
+ - String_personality_focus_hunting
+ - String_personality_focus_seduction
+ - String_personality_focus_intrigue
+ - String_personality_focus_carousing
+ - String_personality_focus_family
+ - String_personality_focus_theology
+ - String_personality_focus_scholarship
+ - String_personality_focus_rulership
+ - String_personality_focus_business
+ - String_personality_fallback
+# GetMediumDisabilityDesc
+ - String_GetMediumDisabilityDesc_one_legged
+ - String_GetMediumDisabilityDesc_one_handed
+ - String_GetMediumDisabilityDesc_one_eyed
+ - String_GetMediumDisabilityDesc_clubfooted
+ - String_GetMediumDisabilityDesc_hunchback
+ - String_GetMediumDisabilityDesc_dwarf
+# GetImpressionOfTribute
+ - String_negative_impression_eunuch
+ - String_decent_impression_eunuch
+ - String_positive_impression_eunuch
+ - String_negative_impression_concubine
+ - String_decent_impression_concubine
+ - String_positive_impression_concubine
+ - String_tribute_impression_fallback
+# GetNegativeImpressionOfEunuch
+ - String_eunuch_is_dumb
+ - String_eunuch_is_ugly
+ - String_eunuch_is_uncharming
+ - String_eunuch_has_bad_education
+ - String_eunuch_has_bad_stats_adult
+ - String_eunuch_has_bad_stats_child
+ - String_eunuch_fallback_bad
+# GetDecentImpressionOfEunuch
+ - String_eunuch_has_decent_education
+ - String_eunuch_is_close_relative_decent
+ - String_eunuch_has_decent_diplo
+ - String_eunuch_has_decent_martial
+ - String_eunuch_has_decent_stewardship
+ - String_eunuch_has_decent_intrigue
+ - String_eunuch_has_decent_learning
+ - String_eunuch_is_strong_decent
+ - String_eunuch_is_smart_decent
+ - String_eunuch_is_attractive_decent
+ - String_eunuch_is_architect_decent
+ - String_eunuch_is_strategist_decent
+ - String_eunuch_is_scholar_decent
+ - String_eunuch_is_faqih_decent
+ - String_eunuch_fallback_decent
+# GetPositiveImpressionOfEunuch
+ - String_eunuch_has_top_education
+ - String_eunuch_is_close_relative
+ - String_eunuch_has_high_diplo
+ - String_eunuch_has_high_martial
+ - String_eunuch_has_high_stewardship
+ - String_eunuch_has_high_intrigue
+ - String_eunuch_has_high_learning
+ - String_eunuch_is_strong
+ - String_eunuch_is_smart
+ - String_eunuch_is_attractive
+ - String_eunuch_is_architect
+ - String_eunuch_is_strategist
+ - String_eunuch_is_scholar
+ - String_eunuch_is_faqih
+ - String_eunuch_fallback_great
+# GetNegativeImpressionOfConcubine
+ - String_concubine_is_dumb
+ - String_concubine_is_ugly
+ - String_concubine_is_uncharming
+ - String_concubine_has_bad_education
+ - String_concubine_has_bad_stats_adult
+ - String_concubine_has_bad_stats_child
+ - String_concubine_fallback_bad
+# GetDecentImpressionOfConcubine
+ - String_concubine_has_decent_education
+ - String_concubine_is_close_relative_decent
+ - String_concubine_has_decent_diplo
+ - String_concubine_has_decent_martial
+ - String_concubine_has_decent_stewardship
+ - String_concubine_has_decent_intrigue
+ - String_concubine_has_decent_learning
+ - String_concubine_is_strong_decent
+ - String_concubine_is_smart_decent
+ - String_concubine_is_attractive_decent
+ - String_concubine_is_architect_decent
+ - String_concubine_is_strategist_decent
+ - String_concubine_is_scholar_decent
+ - String_concubine_is_faqih_decent
+ - String_concubine_fallback_decent
+# GetPositiveImpressionOfConcubine
+ - String_concubine_has_top_education
+ - String_concubine_is_close_relative
+ - String_concubine_has_high_diplo
+ - String_concubine_has_high_martial
+ - String_concubine_has_high_stewardship
+ - String_concubine_has_high_intrigue
+ - String_concubine_has_high_learning
+ - String_concubine_is_strong
+ - String_concubine_is_smart
+ - String_concubine_is_attractive
+ - String_concubine_is_architect
+ - String_concubine_is_strategist
+ - String_concubine_is_scholar
+ - String_concubine_is_faqih
+ - String_concubine_fallback_great
+# GetChinaIsolationPastime
+ - String_Iso_Peach_Gardens
+ - String_Iso_Giant_Mausoleum
+ - String_Iso_Calligraphy
+ - String_Iso_Lao_Tse
+ - String_Iso_I_Ching
+ - String_Iso_Great_Wall
+# GetChinaPreviousStatusEnd
+ - String_End_Stable
+ - String_End_Unrest
+ - String_End_Unrest_Worsened
+ - String_End_Famine
+ - String_End_Plague
+ - String_End_Mongols
+ - String_End_Jurchen
+ - String_End_Civil_War
+ - String_End_Civil_War_to_Invasion
+ - String_End_Golden_Age
+# GetRandomChineseRegion
+ - String_Luoyang
+ - String_Chengdu
+ - String_Datong
+ - String_Guangzhou
+ - String_Hangzhou
+ - String_Kaifeng
+ - String_Nanjing
+ - String_Changan
+# GetRandomChineseFaction
+ - String_Militant_Monks
+ - String_Rogue_Mandarins
+ - String_Ambitious_Eunuchs
+ - String_Disgruntled_Officers
+# GetRandomChineseFocus
+ - String_random_region
+ - String_random_faction
+ - String_current_invasion
+ - String_current_status
+# GetMonth
+ - String_January
+ - String_February
+ - String_March
+ - String_April
+ - String_May
+ - String_June
+ - String_July
+ - String_August
+ - String_September
+ - String_October
+ - String_November
+ - String_December
+# GetChineseProfession
+ - String_administrator
+ - String_engineer
+ - String_strategist
+ - String_physician
+ - String_chinese_profession_fallback
+# GetChineseCharacterRole
+ - String_administrator
+ - String_engineer
+ - String_siege_engineer
+ - String_strategist
+ - String_physician
+ - String_chinese_royalty
+ - String_chinese_character_role_fallback
+# GetRegionalBigAnimal
+ - String_stag
+ - String_bear
+ - String_tiger
+ - String_lion
+ - String_animal_fallback
+# GetRegionalBigAnimalCap
+ - String_Stag
+ - String_Bear
+ - String_Tiger
+ - String_Lion
+ - String_animalCap_fallback
+# GetRegionalFerociousAnimal
+ - String_bear
+ - String_tiger
+ - String_lion
+ - String_animal_fallback
+# GetPublicOpinionOfWork
+ - String_suggestive
+ - String_over_indulgent
+ - String_lackluster
+ - String_stale
+ - String_indignant
+ - String_belligerent
+ - String_pompous
+ - String_dull
+ - String_uninspired
+ - String_too_accommodating
+ - String_too_detailed
+ - String_dreary
+ - String_ceremonious
+ - String_soft_spoken
+ - String_confusing
+ - String_misguided
+ - String_timid
+ - String_bold
+ - String_trite
+ - String_entertaining
+ - String_ambitious
+ - String_mundane
+ - String_random
+ - String_dispassionate
+ - String_contemptuous
+ - String_uptight
+ - String_paranoid
+ - String_naive
+ - String_callous
+ - String_pedantic
+ - String_narrow_minded
+ - String_too_much
+ - String_petty
+ - String_judgmental
+ - String_spiteful
+ - String_convoluted
+ - String_amusing
+ - String_opinion_fallback
+# GetExpectationOfWork
+ - String_disappointed_in_my_scribes
+ - String_pleased_with_scribes
+ - String_in_awe_of_my_scribes_as_well_as_myself
+ - String_disappointed_in_myself_and_my_scribes
+ - String_not_disappointed_in_my_scribes
+ - String_grateful_to_my_scribes
+ - String_having_trouble_understanding_what_I_could_have_done_differently
+ - String_almost_surprised_it_was_finally_finished
+ - String_filled_with_a_sense_of_well_deserved_pride
+ - String_expectation_of_work_fallback
+# GetTimeItTookToWriteBook
+ - String_most_of_my_spare_time
+ - String_several_years
+ - String_years_and_years
+ - String_over_a_decade
+ - String_the_better_part_of_a_lifetime
+ - String_most_of_my_life
+ - String_what_feels_like_forever
+# GetArtifactDescriptor
+ - String_valuable
+ - String_dangerous
+ - String_beautiful
+ - String_lovely
+# GetMourningBehavior
+ - String_still_distraught
+ - String_still_dont_understand
+ - String_done_my_best_to_accept_it
+ - String_hate_to_admit_it
+ - String_feel_angry
+ - String_i_miss_them
+ - String_i_see_them_everywhere
+ - String_still_saddens_me
+# GetCapitalLocation
+ - String_capital_name
+ - String_capital_location
+ - String_capital_province
+# GetHonorific
+ - Imperial_majesty
+ - Majesty
+ - Highness
+ - Excellency
+ - Grace
+ - Lordship
+ - Honorable
+ - Excellency
+# GetCoronationTimer
+ - string_coronation_timer
+# GetBaptismTimer
+ - string_baptism_timer
+# GetCrownedByName
+ - string_from_crowned_by_pope_aliveop
+ - string_from_crowned_by_bishop_aliveop
+ - string_from_crowned_by_priest_aliveop
+ - string_crowned_by_pope_alive
+ - string_crowned_by_pope_dead
+ - string_crowned_by_bishop_alive
+ - string_crowned_by_bishop_dead
+ - string_crowned_by_priest_alive
+ - string_crowned_by_priest_dead
+# GetCrownedByDesc
+ - string_crowned_by_bishop_alive_desc
+ - string_crowned_by_bishop_dead_desc
+# GetHouse
+ - string_longhouse
+ - string_pavillion
+ - string_palace
+# GetWildernessWeather
+ - string_violent_sandstorm_paragraph
+ - string_violent_storm_paragraph
+# GetExcomAtBehest
+ - EXCOM_AT_BEHEST
+# GetTroubledHelpA522
+ - string_mother_physician_helps_522
+# GetTroubledHelpB522
+ - string_spouse_physician_helps_522
+# GetTroubledHelpC522
+ - string_regent_physician_helps_522
+# GetTroubledHelpE522
+ - string_priest_comfort_522
+# GetTroubledHelpD522
+ - string_generic_physician_helps_522
+# GetTroubledHelpF522
+ - string_shaman_comfort_522
+# GetTroubledHelpG522
+ - string_spouse_comfort_522
+# GetTroubledHelpA523
+ - string_mother_physician_helps_523
+# GetTroubledHelpB523
+ - string_spouse_physician_helps_523
+# GetTroubledHelpC523
+ - string_regent_physician_helps_523
+# GetTroubledHelpD523
+ - string_generic_physician_helps_523
+# GetTroubledHelpE523
+ - string_priest_comfort_523
+# GetTroubledHelpF523
+ - string_shaman_comfort_523
+# GetTroubledHelpG523
+ - string_spouse_comfort_523
+# GetTroubledHelpA524
+ - string_mother_physician_helps_524
+# GetTroubledHelpB524
+ - string_spouse_physician_helps_524
+# GetTroubledHelpC524
+ - string_regent_physician_helps_524
+# GetTroubledHelpD524
+ - string_generic_physician_helps_524
+# GetTroubledHelpE524
+ - string_priest_comfort_524
+# GetTroubledHelpF524
+ - string_shaman_comfort_524
+# GetTroubledHelpG524
+ - string_spouse_comfort_524
+# GetTroubledHelpA525
+ - string_mother_physician_helps_525
+# GetTroubledHelpB525
+ - string_spouse_physician_helps_525
+# GetTroubledHelpC525
+ - string_regent_physician_helps_525
+# GetTroubledHelpD525
+ - string_generic_physician_helps_525
+# GetTroubledHelpE525
+ - string_priest_comfort_525
+# GetTroubledHelpF525
+ - string_shaman_comfort_525
+# GetTroubledHelpG525
+ - string_spouse_comfort_525
+# GetTroubledHelpA526
+ - string_mother_physician_helps_526
+# GetTroubledHelpB526
+ - string_spouse_physician_helps_526
+# GetTroubledHelpC526
+ - string_regent_physician_helps_526
+# GetTroubledHelpD526
+ - string_generic_physician_helps_526
+# GetTroubledHelpE526
+ - string_priest_comfort_526
+# GetTroubledHelpF526
+ - string_shaman_comfort_526
+# GetTroubledHelpG526
+ - string_spouse_comfort_526
+# GetTroubledHelpA527
+ - string_mother_physician_helps_527
+# GetTroubledHelpB527
+ - string_spouse_physician_helps_527
+# GetTroubledHelpC527
+ - string_regent_physician_helps_527
+# GetTroubledHelpD527
+ - string_generic_physician_helps_527
+# GetTroubledHelpE527
+ - string_priest_comfort_527
+# GetTroubledHelpF527
+ - string_shaman_comfort_527
+# GetTroubledHelpG527
+ - string_spouse_comfort_527
+# GetTroubledHelpA528
+ - string_mother_physician_helps_528
+# GetTroubledHelpB528
+ - string_spouse_physician_helps_528
+# GetTroubledHelpC528
+ - string_regent_physician_helps_528
+# GetTroubledHelpD528
+ - string_generic_physician_helps_528
+# GetTroubledHelpE528
+ - string_priest_comfort_528
+# GetTroubledHelpF528
+ - string_shaman_comfort_528
+# GetTroubledHelpG528
+ - string_spouse_comfort_528
+# GetTroubledHelpA529
+ - string_mother_physician_helps_529
+# GetTroubledHelpB529
+ - string_spouse_physician_helps_529
+# GetTroubledHelpC529
+ - string_regent_physician_helps_529
+# GetTroubledHelpD529
+ - string_generic_physician_helps_529
+# GetTroubledHelpE529
+ - string_priest_comfort_529
+# GetTroubledHelpF529
+ - string_shaman_comfort_529
+# GetTroubledHelpG529
+ - string_spouse_comfort_529
+# GetTroubledHelpA530
+ - string_mother_physician_helps_530
+# GetTroubledHelpB530
+ - string_spouse_physician_helps_530
+# GetTroubledHelpC530
+ - string_regent_physician_helps_530
+# GetTroubledHelpD530
+ - string_generic_physician_helps_530
+# GetTroubledHelpE530
+ - string_priest_comfort_530
+# GetTroubledHelpF530
+ - string_shaman_comfort_530
+# GetTroubledHelpG530
+ - string_spouse_comfort_530
+# GetTroubledHelpA531
+ - string_mother_physician_helps_531
+# GetTroubledHelpB531
+ - string_spouse_physician_helps_531
+# GetTroubledHelpC531
+ - string_regent_physician_helps_531
+# GetTroubledHelpD531
+ - string_generic_physician_helps_531
+# GetTroubledHelpE531
+ - string_priest_comfort_531
+# GetTroubledHelpF531
+ - string_shaman_comfort_531
+# GetTroubledHelpG531
+ - string_spouse_comfort_531
+# GetTroubledHelpA532
+ - string_mother_physician_helps_532
+# GetTroubledHelpB532
+ - string_spouse_physician_helps_532
+# GetTroubledHelpC532
+ - string_regent_physician_helps_532
+# GetTroubledHelpD532
+ - string_generic_physician_helps_532
+# GetTroubledHelpE532
+ - string_priest_comfort_532
+# GetTroubledHelpF532
+ - string_shaman_comfort_532
+# GetTroubledHelpG532
+ - string_spouse_comfort_532
+# GetTroubledHelpA533
+ - string_mother_physician_helps_533
+# GetTroubledHelpB533
+ - string_spouse_physician_helps_533
+# GetTroubledHelpC533
+ - string_regent_physician_helps_533
+# GetTroubledHelpD533
+ - string_generic_physician_helps_533
+# GetTroubledHelpE533
+ - string_priest_comfort_533
+# GetTroubledHelpF533
+ - string_shaman_comfort_533
+# GetTroubledHelpG533
+ - string_spouse_comfort_533
+# GetTroubledHelpA534
+ - string_mother_physician_helps_534
+# GetTroubledHelpB534
+ - string_spouse_physician_helps_534
+# GetTroubledHelpC534
+ - string_regent_physician_helps_534
+# GetTroubledHelpD534
+ - string_generic_physician_helps_534
+# GetTroubledHelpE534
+ - string_priest_comfort_534
+# GetTroubledHelpF534
+ - string_shaman_comfort_534
+# GetTroubledHelpG534
+ - string_spouse_comfort_534
+# GetTroubledHelpA535
+ - string_mother_physician_helps_535
+# GetTroubledHelpB535
+ - string_spouse_physician_helps_535
+# GetTroubledHelpC535
+ - string_regent_physician_helps_535
+# GetTroubledHelpD535
+ - string_generic_physician_helps_535
+# GetTroubledHelpE535
+ - string_priest_comfort_535
+# GetTroubledHelpF535
+ - string_shaman_comfort_535
+# GetTroubledHelpG535
+ - string_spouse_comfort_535
+# GetTroubledHelpA541
+ - string_mother_physician_helps_541
+# GetTroubledHelpB541
+ - string_spouse_physician_helps_541
+# GetTroubledHelpC541
+ - string_regent_physician_helps_541
+# GetTroubledHelpD541
+ - string_generic_physician_helps_541
+# GetTroubledHelpE541
+ - string_priest_comfort_541
+# GetTroubledHelpF541
+ - string_shaman_comfort_541
+# GetTroubledHelpG541
+ - string_spouse_comfort_541
+# GetTroubledHelpA542
+ - string_mother_physician_helps_542
+# GetTroubledHelpB542
+ - string_spouse_physician_helps_542
+# GetTroubledHelpC542
+ - string_regent_physician_helps_542
+# GetTroubledHelpD542
+ - string_generic_physician_helps_542
+# GetTroubledHelpE542
+ - string_priest_comfort_542
+# GetTroubledHelpF542
+ - string_shaman_comfort_542
+# GetTroubledHelpG542
+ - string_spouse_comfort_542
+# GetPapalOrgyIntro
+ - string_papal_orgy_drunk
+ - string_papal_orgy_lustful
+ - string_papal_orgy_glutton
+# GetFertilityGoddess
+ - string_goddess_freyja
+ - string_goddess_zemyna
+ - string_goddess_akka
+ - string_fallback_old_goddess
+# GetAgeAdjective
+ - String_very_young
+ - String_young
+ - String_middle_aged
+ - String_old
+ - String_elderly
+ - string_fallback_GetAgeAdjective
+# GetCharacterLook
+ - string_ugly
+ - String_handsome
+ - String_well_kept
+ - string_uncouth
+ - string_stunning
+ - string_seasoned
+ - string_staunch
+ - string_big
+ - string_tall
+ - string_tired
+ - string_short
+ - string_malnourished
+ - String_robust
+ - string_smirking
+ - string_smiling
+ - string_menacing
+ - string_crestfallen
+ - string_innocent
+ - String_wounded
+ - String_tough_looking
+ - String_slouching
+ - string_grinning
+# GetRootRomanticWorry
+ - String_they_are_married
+ - String_we_are_married
+ - String_they_prefer_being_alone
+ - String_they_are_older
+ - String_they_are_younger
+ - String_they_already_have_lovers
+ - String_they_are_higher_tier
+ - String_they_are_my_former_lover
+ - String_we_are_friends
+ - String_we_were_enemies_in_war
+ - String_we_have_nothing_in_common
+# GetRomanticObstacle
+ - String_they_are_married_to_someone_else
+ - String_we_are_married_for_practical_reason
+ - String_Im_used_to_being_alone
+ - String_they_might_find_me_young
+ - String_they_might_find_me_old
+ - String_they_are_popular
+ - String_a_lowly_offer
+ - String_we_parted_ways_once
+ - String_could_risk_friendship
+ - String_they_were_my_enemy
+ - String_we_have_little_in_common
+# GetBaptizedByName
+ - string_baptized_by_pope_alive
+ - string_from_baptized_by_pope_aliveop
+ - string_baptized_by_pope_dead
+ - string_baptized_by_patriarch_dead
+ - string_baptized_by_bishop_alive
+ - string_from_baptized_by_bishop_aliveop
+ - string_baptized_by_bishop_dead
+ - string_baptized_by_satan_alive_male
+ - string_from_baptized_by_satan_male_aliveop
+ - string_baptized_by_satan_alive_female
+ - string_from_baptized_by_satan_female_aliveop
+ - string_baptized_by_satan_dead
+# GetHomageReaction
+ - string_homage_play_success
+ - string_homage_play_failure
+ - string_homage_seduce_success
+ - string_homage_seduce_failure
+ - string_homage_mock_success
+ - string_homage_mock_failure
+ - string_homage_formal_success
+ - string_homage_formal_failure
+ - string_homage_informal_success
+ - string_homage_informal_failure
+# GetSwayVisitIntro
+ - string_appease_visit_relative
+ - string_appease_visit_religion
+ - string_appease_visit_inside_hedonist
+ - string_appease_visit_inside_gamer
+ - string_appease_visit_inside_socializer
+ - string_appease_visit_inside_mystic
+ - string_appease_visit_inside_scholar
+ - string_appease_visit_inside_default
+ - string_appease_visit_outside_hunter
+ - string_appease_visit_outside_falconer
+ - string_appease_visit_outside_gardener
+ - string_appease_visit_outside_duelist
+ - string_appease_visit_outside_architect
+ - string_appease_visit_outside_default
+# GetSwayVisitOutro
+ - string_appease_visit_swayed_2
+ - string_appease_visit_swayed_3
+ - string_appease_visit_swayed_1
+ - string_appease_visit_swayed_0
+ - string_appease_visit_failure_1
+# GetLeechRank
+ - string_leech_lord
+ - string_leech_lady
+ - string_leech_ruler
+ - string_leech_ruler
+# GetRandomSlanderDesc
+ - string_antagonized_desc_kinslayer
+ - string_antagonized_desc_excommunicated
+ - string_antagonized_desc_eunuch
+ - string_antagonized_desc_mystic
+ - string_antagonized_desc_seducer
+ - string_antagonized_desc_seductress
+ - string_antagonized_desc_schemer
+ - string_antagonized_desc_impaler
+ - string_antagonized_desc_hedonist
+ - string_antagonized_desc_bastard
+ - string_antagonized_desc_maimed
+ - string_antagonized_desc_infirm
+ - string_antagonized_desc_malnourished
+ - string_antagonized_desc_fat
+ - string_antagonized_desc_depressed
+ - string_antagonized_desc_drunkard
+ - string_antagonized_desc_lunatic
+ - string_antagonized_desc_possessed
+ - string_antagonized_desc_ugly
+ - string_antagonized_desc_chaste
+ - string_antagonized_desc_chaste_f
+ - string_antagonized_desc_temperate
+ - string_antagonized_desc_charitable
+ - string_antagonized_desc_diligent
+ - string_antagonized_desc_patient
+ - string_antagonized_desc_kind
+ - string_antagonized_desc_humble
+ - string_antagonized_desc_lustful
+ - string_antagonized_desc_gluttonous
+ - string_antagonized_desc_greedy
+ - string_antagonized_desc_slothful
+ - string_antagonized_desc_wroth
+ - string_antagonized_desc_envious
+ - string_antagonized_desc_proud
+ - string_antagonized_desc_ambitious
+ - string_antagonized_desc_arbitrary
+ - string_antagonized_desc_brave
+ - string_antagonized_desc_content
+ - string_antagonized_desc_craven
+ - string_antagonized_desc_cruel
+ - string_antagonized_desc_cynical
+ - string_antagonized_desc_deceitful
+ - string_antagonized_desc_erudite
+ - string_antagonized_desc_gregarious
+ - string_antagonized_desc_honest
+ - string_antagonized_desc_just
+ - string_antagonized_desc_paranoid
+ - string_antagonized_desc_shy
+ - string_antagonized_desc_dull
+ - string_antagonized_desc_trusting
+ - string_antagonized_desc_zealous
+ - string_antagonized_desc_hunchback
+ - string_antagonized_desc_relative
+ - string_antagonized_desc_infidel
+ - string_antagonized_desc_heretic
+ - string_antagonized_desc_fallback
+# GetRandomSlanderReactionDesc
+ - string_antagonized_reaction_kinslayer
+ - string_antagonized_reaction_excommunicated
+ - string_antagonized_reaction_eunuch
+ - string_antagonized_reaction_mystic
+ - string_antagonized_reaction_seducer
+ - string_antagonized_reaction_schemer
+ - string_antagonized_reaction_impaler
+ - string_antagonized_reaction_hedonist
+ - string_antagonized_reaction_bastard
+ - string_antagonized_reaction_maimed
+ - string_antagonized_reaction_infirm
+ - string_antagonized_reaction_malnourished
+ - string_antagonized_reaction_fat
+ - string_antagonized_reaction_depressed
+ - string_antagonized_reaction_drunkard
+ - string_antagonized_reaction_lunatic
+ - string_antagonized_reaction_possessed
+ - string_antagonized_reaction_ugly
+ - string_antagonized_reaction_chaste
+ - string_antagonized_reaction_temperate
+ - string_antagonized_reaction_charitable
+ - string_antagonized_reaction_diligent
+ - string_antagonized_reaction_patient
+ - string_antagonized_reaction_kind
+ - string_antagonized_reaction_humble
+ - string_antagonized_reaction_lustful
+ - string_antagonized_reaction_gluttonous
+ - string_antagonized_reaction_greedy
+ - string_antagonized_reaction_slothful
+ - string_antagonized_reaction_wroth
+ - string_antagonized_reaction_envious
+ - string_antagonized_reaction_proud
+ - string_antagonized_reaction_ambitious
+ - string_antagonized_reaction_arbitrary
+ - string_antagonized_reaction_brave
+ - string_antagonized_reaction_content
+ - string_antagonized_reaction_craven
+ - string_antagonized_reaction_cruel
+ - string_antagonized_reaction_cynical
+ - string_antagonized_reaction_deceitful
+ - string_antagonized_reaction_erudite
+ - string_antagonized_reaction_gregarious
+ - string_antagonized_reaction_honest
+ - string_antagonized_reaction_just
+ - string_antagonized_reaction_paranoid
+ - string_antagonized_reaction_shy
+ - string_antagonized_reaction_dull
+ - string_antagonized_reaction_trusting
+ - string_antagonized_reaction_zealous
+ - string_antagonized_reaction_hunchback
+ - string_antagonized_reaction_relative
+ - string_antagonized_reaction_infidel
+ - string_antagonized_reaction_heretic
+ - string_antagonized_reaction_fallback
+# GetHaruspexName
+ - string_named_diviner
+ - string_cheap_diviner
+# GetReformationNature
+ - string_reformed_religion_peaceful
+ - string_reformed_religion_warlike
+ - string_reformed_religion_defensive
+ - string_reformed_religion_proselytizing
+ - string_reformed_religion_dogmatic
+ - string_reformed_religion_cosmopolitan
+# GetReformationReligion
+ - string_reformed_religion_norse
+ - string_reformed_religion_norse_equal
+ - string_reformed_religion_tengri
+ - string_reformed_religion_slavic
+ - string_reformed_religion_baltic
+ - string_reformed_religion_finnish
+ - string_reformed_religion_west_african
+ - string_reformed_religion_zunist
+ - string_reformed_religion_bon
+ - string_reformed_religion_aztec
+ - string_reformed_religion_hellenic
+# GetReformationLeadership
+ - string_reformed_religion_temporal_head
+ - string_reformed_religion_theocratic_head
+ - string_reformed_religion_autocephaly
+ - string_reformed_religion_no_leader
+# GetReformationOutro
+ - string_reformed_religion_default_outro
+ - string_reformed_religion_aztec_outro
+ - string_reformed_religion_hellenic_outro
+ - string_reformed_religion_eastern_outro
+# GoldOwedToJews
+ - string_friendly_jewish_amount
+ - string_unfriendly_jewish_amount
+# JewishGoldInterests
+ - string_friendly_jewish_interest
+ - string_unfriendly_jewish_interest
+# GetMiracleShort
+ - ShortMiracle01
+ - ShortMiracle02
+ - ShortMiracle03
+ - ShortMiracle04
+ - ShortMiracle05
+ - ShortMiracle06
+ - ShortMiracle07
+ - ShortMiracle08
+ - ShortMiracle09
+ - ShortMiracle10
+ - ShortMiracle11
+ - ShortMiracle12
+ - ShortMiracle13
+ - ShortMiracle14
+ - ShortMiracle15
+ - ShortMiracle16
+# RandomSaintMiracle
+ - random_miracle_01
+ - random_miracle_02
+ - random_miracle_03
+ - random_miracle_04
+ - random_miracle_05
+ - random_miracle_06
+ - random_miracle_07
+ - random_miracle_08
+ - random_miracle_09
+ - random_miracle_10
+ - random_miracle_11
+ - random_miracle_12
+ - random_miracle_13
+ - random_miracle_14
+ - random_miracle_15
+ - random_miracle_16
+# GetTerrain
+ - string_forest
+ - string_hills
+ - string_mountains
+ - string_plains
+ - string_farmlands
+ - string_steppe
+ - string_desert
+ - string_jungle
+ - string_arctic
+ - string_terrain
+# GetTerrainCap
+ - string_Forest
+ - string_Hills
+ - string_Mountains
+ - string_Plains
+ - string_Farmlands
+ - string_Steppe
+ - string_Desert
+ - string_Jungle
+ - string_Arctic
+ - string_Terrain
+# GetInOn
+ - string_in
+ - string_in
+ - string_in
+ - string_on
+ - string_on
+ - string_on
+ - string_in
+ - string_in
+ - string_in
+ - string_in
+# GetInOnCap
+ - string_In
+ - string_In
+ - string_In
+ - string_On
+ - string_On
+ - string_On
+ - string_In
+ - string_In
+ - string_In
+ - string_In
+# GetThroughOver
+ - string_through
+ - string_over
+ - string_through
+ - string_over
+ - string_through
+ - string_through
+ - string_through
+ - string_through
+ - string_through
+ - string_through
+# GetTreeRockFence
+ - string_tree
+ - string_fallen_tree
+ - string_hollow_tree
+ - string_fallen_tree
+ - string_dried_up_tree
+ - string_fallen_tree
+ - string_large_rock
+ - string_old_fence
+ - string_fallen_tree
+ - string_dried_up_tree
+ - string_dried_up_tree
+ - string_dead_tree
+ - string_tree_trunk
+ - string_frozen_rock
+ - string_rock
+# GetNature
+ - GetNatureKind
+ - GetNatureHumble
+ - GetNatureTemperate
+ - GetNatureChaste
+ - GetNatureDiligent
+ - GetNaturePatient
+ - GetNatureCharitable
+ - GetNatureLunatic
+ - GetNatureZealous
+ - GetNatureHonest
+ - GetGenericNature
+# GetConsortSex
+ - string_concubine
+ - string_consort
+ - string_fallback_consort
+# GetConsortSexCap
+ - string_concubine_cap
+ - string_consort_cap
+ - string_fallback_consort
+# GetOppositeConsortSex
+ - string_concubine
+ - string_consort
+ - string_fallback_consort
+# GetOppositeConsortSexCap
+ - string_concubine_cap
+ - string_consort_cap
+ - string_fallback_consort
+# GetPreferredReformationAttribute
+ - tooltip_religion_feature_martial
+ - tooltip_religion_feature_diplomacy
+ - tooltip_religion_feature_intrigue
+ - tooltip_religion_feature_stewardship
+ - tooltip_religion_feature_learning
+# GetRandomMythologicalCreature
+ - random_mythological_creature_dragon
+ - random_mythological_creature_giant_snail
+ - random_mythological_creature_hydra
+ - random_mythological_creature_gorgon
+ - random_mythological_creature_harpy
+ - random_mythological_creature_siren
+ - random_mythological_creature_giant
+ - random_mythological_creature_kraken
+ - random_mythological_creature_griffin
+ - random_mythological_creature_basilisk
+ - random_mythological_creature_manticore
+ - random_mythological_creature_cyclops
+ - random_mythological_creature_sleipnir
+ - random_mythological_creature_fenrir
+ - random_mythological_creature_j
+ - random_mythological_creature_nidhogg
+ - random_mythological_creature_draugr
+ - random_mythological_creature_chimera
+ - random_mythological_creature_dryad
+# GetJizyaName
+ - key_jizya
+ - key_infidel
+# GetJizyaNameCap
+ - key_jizya
+ - key_infidel_cap
+# GetJizyaDesc
+ - key_jizya_desc
+ - key_jizya_pagan_desc
+# GetByzCrownDesc
+ - key_real_byz_crown_desc
+ - key_random_byz_crown_desc
+# GetHRECrownDesc
+ - key_real_hre_crown_desc
+ - key_random_hre_crown_desc
+# GetReformPaganismDesc
+ - key_old_pagan_reformation_desc
+ - key_new_pagan_reformation_desc
+# GetMonkOrder
+ - string_getmonk_benedictine
+ - string_getmonk_orthodox
+ - string_getmonk_nestorian
+ - string_getmonk_monophysite
+ - string_getmonk_generic
+# GetCrusaderWeaponName
+ - string_crusader_culture_weapon_cross
+ - string_crusader_positive_weapon_cross
+ - string_crusader_culture_weapon_crusader
+ - string_crusader_positive_weapon_crusader
+ - string_crusader_culture_weapon_cross_pope
+ - string_crusader_culture_weapon_crusader_pope
+# GetAlternateCrusaderWeaponName
+ - string_alternate_weapon
+# GetAlternateCrusadeNameForArtifacts
+ - string_alternate_teutonic_crusade
+# GetWeaponName
+ - string_culture_weapon
+ - string_dynasty_weapon
+ - string_silver_weapon
+ - string_first_name_weapon
+ - string_royal_title_weapon
+# GetPositiveWeaponAttribute
+ - string_royal
+ - string_majestic
+ - string_magnificent
+ - string_impervious
+ - string_illustrious
+ - string_august
+ - string_regal
+ - string_renowned
+ - string_imposing
+ - string_noble
+ - string_exalted
+ - string_elegant
+ - string_supreme
+# GetWeaponType
+ - string_sword
+ - string_blade
+ - string_falchion
+ - string_longsword
+ - string_greatsword
+ - string_scimitar
+ - string_shamshir
+ - string_lance
+ - string_spear
+ - string_axe
+ - string_battleaxe
+ - string_waraxe
+ - string_mace
+ - string_warhammer
+ - string_bow
+ - string_longbow
+ - string_compositebow
+ - string_armor
+# GetSeaQueenKing
+ - string_seaqueen
+ - string_seaking
+# GetJesus
+ - string_jesus_christ
+ - string_not_jesus_christ
+# GetDogName
+ - string_Faithful
+ - string_Hunter
+ - string_Tricky
+ - string_Lucifer
+ - string_Shaytan
+ - String_Fenrir
+ - string_Erlik
+ - string_Velnias
+ - string_Tuoni
+ - string_Xolotl
+ - string_Veles
+ - string_Guruhi
+ - string_Darkness
+ - string_ahriman
+ - String_Satan
+ - string_Vinayaka
+ - string_Mara
+ - string_Punisher
+ - string_sweetpea
+# GetAltStartDefaultReformationHeadDesc
+ - tooltip_religion_feature_default_head_catholic
+ - tooltip_religion_feature_default_head_eastern
+ - tooltip_religion_feature_default_head_eastern_pacifist
+ - tooltip_religion_feature_default_head_muslim
+ - tooltip_religion_feature_default_head_jewish
+ - tooltip_religion_feature_default_head_zoroastrian
+ - tooltip_religion_feature_default_head_pagan
+# GetAltStartDefaultReformationAutocephalyDesc
+ - tooltip_religion_feature_default_autocephaly
+# GetAltStartDefaultReformationExcommunicationDesc
+ - tooltip_religion_feature_default_excommunication
+# GetAltStartDefaultReformationDivorceDesc
+ - tooltip_religion_feature_default_divorce
+# GetAltStartDefaultReformationInvasionDesc
+ - tooltip_religion_feature_default_invasion
+# GetAltStartDefaultReformationClaimDesc
+ - tooltip_religion_feature_default_claim
+# GetRandomWeapon
+ - String_sword
+ - String_axe
+ - String_mace
+ - String_spear
+ - String_dagger
+ - String_war_hammer
+ - String_great_sword
+ - String_flail
+# GetBeautifulHandsome
+ - String_beautiful
+ - String_handsome
+# GetAlcohol
+ - string_ale
+ - string_airag
+ - string_beer
+ - string_wine
+ - string_beer
+# GetRegionalSmallGameAnimal
+ - String_rabbit
+ - String_hare
+ - String_small_deer
+ - String_small_animal_fallback
+# GetCulturalPirate
+ - tooltip_cultural_pirate_viking
+ - tooltip_cultural_pirate_pirate
+# GetPiratingFeature
+ - tooltip_religion_feature_pirating_desc
+# GetSocietyLeaderDesc
+ - society_leader_desc
+# GetCrusadeReligionDescription
+ - string_crusade_christian_description
+ - string_crusade_muslim_description
+ - string_crusade_jewish_description
+ - string_crusade_other_description
+# GetCrusadeLaunchAnother
+ - string_crusade_another
+ - string_crusade_first
+# GetCrusadeLaunchFirstPart
+ - string_crusade_firstpart_inherently_christian_1
+ - string_crusade_firstpart_inherently_christian_2
+ - string_crusade_firstpart_fringe_christian_1
+ - string_crusade_firstpart_fringe_christian_2
+ - string_crusade_firstpart_outside_christian_1
+ - string_crusade_firstpart_outside_christian_2
+ - string_crusade_firstpart_fallback
+# GetCrusadeLaunchSecondPart
+ - string_crusade_secondpart_christian
+ - string_crusade_secondpart_muslim
+ - string_crusade_secondpart_jewish
+ - string_crusade_secondpart_other
+# GetRandomSaintName
+ - string_saint_paul
+ - string_saint_christopher
+ - string_saint_valentine
+ - string_saint_joseph
+ - string_saint_cecilia
+# GetCurrentCrusadeStance
+ - string_crusade_papal_stance
+ - string_crusade_beneficiary_stance
+ - string_crusade_selfish_stance
+ - string_crusade_receiver_stance
+# GetRandomCrusaderStateName
+ - string_dynasty_crusader_state_name
+ - string_culture_crusader_state_name
+ - string_adjective_crusader_state_name
+# GetWLDieName
+ - string_warrior_lodge_die_is_apollo
+ - string_warrior_lodge_die_is_krita
+ - string_warrior_lodge_die_is_athena
+ - string_warrior_lodge_die_is_treta
+ - string_warrior_lodge_die_is_hermes
+ - string_warrior_lodge_die_is_dwapara
+ - string_warrior_lodge_die_is_dionysus
+ - string_warrior_lodge_die_is_kali
+# GetWLDieBetName
+ - string_warrior_lodge_die_is_apollo
+ - string_warrior_lodge_die_is_krita
+ - string_warrior_lodge_die_is_athena
+ - string_warrior_lodge_die_is_treta
+ - string_warrior_lodge_die_is_hermes
+ - string_warrior_lodge_die_is_dwapara
+ - string_warrior_lodge_die_is_dionysus
+ - string_warrior_lodge_die_is_kali
+# GetMassBaptismTribalAuthorityHint
+ - string_baptism_low_tribal_authority
+ - String_empty_space
+# GetByzantineRefugeeText
+ - string_42120_extra_text
+# GetLadiesLords
+ - string_ladies
+ - string_lords
+# GetOppositeBoyGirl
+ - string_boy
+ - string_girl
+ - string_kid
+# GetOppositeBoysGirls
+ - string_boys
+ - string_girls
+ - string_kids
+# GetBoysGirls
+ - string_boys
+ - string_girls
+ - string_kids
+# GetOppositeManWoman
+ - String_man
+ - String_woman
+ - string_people
+# GetOppositeMenWomen
+ - String_men
+ - String_women
+ - string_people
+# GetCrusadeSelfishOrNot
+ - string_selfish_participant
+ - string_selfless_participant
+# GetCrusadeReligiousMinorityGroup
+ - string_crusade_miaphysite_group
+ - string_crusade_nestorian_group
+ - string_crusade_root_group
+ - string_crusade_root_group
+# GetPatriarchalMatriarchal
+ - string_Matriarchal
+ - string_Patriarchal
+# GetCultureArmyNamePlural
+ - Culture_Army_Andalusian
+ - Culture_Army_Jurchen
+ - Culture_Army_Altaic
+ - Culture_Army_Bedouin
+ - Culture_Army_Baltic
+ - Culture_Army_Berber
+ - Culture_Army_Byzantine
+ - Culture_Army_Dutch
+ - Culture_Army_EastSlavic
+ - Culture_Army_English
+ - Culture_Army_Ethiopian
+ - Culture_Army_Frankish
+ - Culture_Army_Scottish
+ - Culture_Army_Han
+ - Culture_Army_Hungarian
+ - Culture_Army_Iberian
+ - Culture_Army_IndoAryan
+ - Culture_Army_Italian
+ - Culture_Army_Lombard
+ - Culture_Army_Israelite
+ - Culture_Army_Nahua
+ - Culture_Army_NorthGermanic
+ - Culture_Army_Nubian
+ - Culture_Army_Pictish
+ - Culture_Army_Somali
+ - Culture_Army_SouthSlavic
+ - Culture_Army_Suebi
+ - Culture_Army_Tibetan
+ - Culture_Army_WestAfrica
+ - Culture_Army_European
+ - Culture_Army_Irish
+# GetHolyOrderName
+ - Holy_Order_Catholic
+ - Holy_Order_Orthodox
+ - Holy_Order_Miaphysite
+ - Holy_Order_Nestorian
+ - Holy_Order_Jewish
+ - Holy_Order_Zoroastrians
+ - Holy_Order_Manichean
+ - Holy_Order_Germanic
+ - Holy_Order_ReformedTengri
+ - Holy_Order_ReformedWestAfrica
+ - Holy_Order_ReformedSlavic
+ - Holy_Order_ReformedRomuva
+ - Holy_Order_ReformedSuomenusko
+ - Holy_Order_ReformedAztec
+# GetDukeDuchess
+ - string_duke_duchess_male
+ - string_duke_duchess_female
+# GetDukeDuchessCap
+ - string_duke_duchess_male_cap
+ - string_duke_duchess_female_cap
+# GetArchdukeArchduchess
+ - string_archduke_archduchess_male
+ - string_archduke_archduchess_female
+# GetArchdukeArchduchessCap
+ - string_archduke_archduchess_male_cap
+ - string_archduke_archduchess_female_cap
+# GetFoundBloodlineKillCounter
+ - string_found_bloodline_kill_counter
+ - String_empty_space
+# GetFoundBloodlineWarCounter
+ - string_found_bloodline_war_counter
+ - String_empty_space
+# GetFoundBloodlinePeaceCounter
+ - string_found_bloodline_peace_counter
+ - String_empty_space
+# GetFoundBloodlineCityCounter
+ - string_found_bloodline_city_counter
+ - String_empty_space
+# GetFoundBloodlineCastleCounter
+ - string_found_bloodline_castle_counter
+ - String_empty_space
+# GetFoundBloodlineTempleCounter
+ - string_found_bloodline_temple_counter
+ - String_empty_space
+# GetFoundBloodlineExecTooltip
+ - string_found_bloodline_exec_tooltip
+ - String_empty_space
+# GetSaintReligionTitle
+ - string_saint_in_heaven
+ - string_blessed_ancestor
+# GetSaintViewTitle
+ - string_saint_view_title_christian
+ - string_saint_view_title_pagan
+# GetIberianFeatures
+# reconquista
+ - string_reconquista_feature
+ - string_no_feature
+# GetBasqueFeatures
+# reconquista
+ - string_basque_feature
+ - string_basque_feature_no_HF
+# GetBornInPurpleDesc
+ - string_born_in_the_purple_desc
+ - string_born_in_the_purple_altstart_desc
+ - string_born_in_the_purple_desc
+# GetRestoreRomanEmpireDesc
+ - string_restore_roman_empire_desc
+ - string_restore_roman_empire_altstart_desc
+ - string_restore_roman_empire_desc
+# GetZeusJupiterName
+ - GOD_GREEK_JUPITER
+ - GOD_JUPITER
+ - GOD_JUPITER
+# GetPoseidonNeptuneName
+ - GOD_POSEIDON
+ - GOD_NEPTUNE
+ - GOD_NEPTUNE
+# GetHadesPlutoName
+ - GOD_HADES
+ - GOD_PLUTO
+ - GOD_PLUTO
+# GetHeraJunoName
+ - GOD_HERA
+ - GOD_JUNO
+ - GOD_JUNO
+# GetDemetraCeresName
+ - GOD_DEMETRA
+ - GOD_CERES
+ - GOD_CERES
+# GetAthenaMinervaName
+ - GOD_ATHENA
+ - GOD_MINERVA
+ - GOD_MINERVA
+# GetAresMarsName
+ - GOD_ARES
+ - GOD_MARS
+ - GOD_MARS
+# GetHephaestusVulcanName
+ - GOD_HEPHAESTUS
+ - GOD_VULCAN
+ - GOD_VULCAN
+# GetAphroditeVenusName
+ - GOD_APHRODITE
+ - GOD_VENUS
+ - GOD_VENUS
+# GetArtemisDianaName
+ - GOD_ARTEMIS
+ - GOD_DIANA
+ - GOD_DIANA
+# GetHestiaVestaName
+ - GOD_HESTIA
+ - GOD_VESTA
+ - GOD_VESTA
+# GetKronosSaturnName
+ - GOD_KRONOS
+ - GOD_SATURN
+ - GOD_SATURN
+# GetDionysusBacchusName
+ - GOD_DIONYSUS
+ - GOD_BACCHUS
+ - GOD_BACCHUS
+# GetHermesMercuryName
+ - GOD_HERMES
+ - GOD_MERCURY
+ - GOD_MERCURY
+# GetAltAugustusName
+ - string_vanilla_augustus_desc
+ - string_altstart_augustus_desc
+ - string_vanilla_augustus_desc
+# GetPrincelyElectorsList
+ - string_princely_elective_elector_list_desc
+ - String_empty_space
+# GetGirlWomanBoyMan
+ - String_girl
+ - String_woman
+ - String_boy
+ - String_man
+# GetArtifactStorage
+ - String_library
+ - String_armory
+ - String_old_armory
+ - String_treasury
+ - String_temple
+ - String_temple
+ - String_treasury
+ - String_treasury
+# Getderdie
+ - string_DE_der
+ - string_DE_die
+ - string_DE_derdie
+# GetDerDie
+ - string_DE_Der
+ - string_DE_Die
+ - string_DE_DerDie
+# Getderdas
+ - string_DE_der
+ - string_DE_das
+ - string_DE_derdas
+# GetDerDas
+ - string_DE_Der
+ - string_DE_Das
+ - string_DE_DerDas
+# Getdendie
+ - string_DE_den
+ - string_DE_die
+ - string_DE_dendie
+# GetDenDie
+ - string_DE_Den
+ - string_DE_Die
+ - string_DE_DenDie
+# Geteineine
+ - string_DE_ein
+ - string_DE_eine
+ - string_DE_eineine
+# GetEinEine
+ - string_DE_Ein
+ - string_DE_Eine
+ - string_DE_EinEine
+# GetDesDer
+ - string_DE_Des
+ - string_DE_Der
+ - string_DE_DesDer
+# Getdesder
+ - string_DE_des
+ - string_DE_der
+ - string_DE_desder
+# Getunseresunserer
+ - string_DE_unseres
+ - string_DE_unserer
+ - string_DE_unseresunserer
+# GetUnseresUnserer
+ - string_DE_Unseres
+ - string_DE_Unserer
+ - string_DE_UnseresUnserer
+# Getunserunsere
+ - string_DE_unser
+ - string_DE_unsere
+ - string_DE_unserunsere
+# GetUnserUnsere
+ - string_DE_Unser
+ - string_DE_Unsere
+ - string_DE_UnserUnsere
+# Getunsermunserer
+ - string_DE_unserem
+ - string_DE_unserer
+ - string_DE_unseremunserer
+# GetUnseremUnserer
+ - string_DE_Unserem
+ - string_DE_Unserer
+ - string_DE_UnseremUnserer
+# Geteineseiner
+ - string_DE_eines
+ - string_DE_einer
+ - string_DE_eineseiner
+# GetEinesEiner
+ - string_DE_Eines
+ - string_DE_Einer
+ - string_DE_EinesEiner
+# Geteineneine
+ - string_DE_einen
+ - string_DE_eine
+ - string_DE_eineneine
+# GetEinenEine
+ - string_DE_Einen
+ - string_DE_Eine
+ - string_DE_EinenEinen
+# Geteinemeiner
+ - string_DE_einem
+ - string_DE_einer
+ - string_DE_einemeiner
+# GetEinemEiner
+ - string_DE_Einem
+ - string_DE_Einer
+ - string_DE_EinemEiner
+# Getkeinkeine
+ - string_DE_kein
+ - string_DE_keine
+ - string_DE_keinkeine
+# GetKeinKeine
+ - string_DE_Kein
+ - string_DE_Keine
+ - string_DE_KeinKeine
+# Getirgendeinirgendeine
+ - string_DE_irgendein
+ - string_DE_irgendeine
+ - string_DE_irgendeinirgendeine
+# GetIrgendeinIrgendeine
+ - string_DE_Irgendein
+ - string_DE_Irgendeine
+ - string_DE_IrgendeinIrgendeine
+# Getkeinemkeiner
+ - string_DE_keinem
+ - string_DE_keiner
+ - string_DE_keinemkeiner
+# GetKeinemKeiner
+ - string_DE_Keinem
+ - string_DE_Keiner
+ - string_DE_KeinemKeiner
+# Getdieserdiese
+ - string_DE_dieser
+ - string_DE_diese
+ - string_DE_dieserdiese
+# GetDieserDiese
+ - string_DE_Dieser
+ - string_DE_Diese
+ - string_DE_DieserDiese
+# Getdiesesdieser
+ - string_DE_dieses
+ - string_DE_dieser
+ - string_DE_diesesdieser
+# GetDiesesDieser
+ - string_DE_Dieses
+ - string_DE_Dieser
+ - string_DE_DiesesDieser
+# Getdiesemdieser
+ - string_DE_diesem
+ - string_DE_dieser
+ - string_DE_diesemdieser
+# GetDiesemDieser
+ - string_DE_Diesem
+ - string_DE_Dieser
+ - string_DE_DiesemDieser
+# Getihmihr
+ - string_DE_ihm
+ - string_DE_ihr
+ - string_DE_ihmihr
+# GetIhmIhr
+ - string_DE_Ihm
+ - string_DE_Ihr
+ - string_DE_IhmIhr
+# Getdemder
+ - string_DE_dem
+ - string_DE_der
+ - string_DE_demder
+# GetDemDer
+ - string_DE_Dem
+ - string_DE_Der
+ - string_DE_DemDer
+# Getmeinemmeiner
+ - string_DE_meinem
+ - string_DE_meiner
+ - string_DE_meinemmeiner
+# GetMeinemMeiner
+ - string_DE_Meinem
+ - string_DE_Meiner
+ - string_DE_MeinemMeiner
+# Geteuereure
+ - string_DE_euer
+ - string_DE_eure
+ - string_DE_euereure
+# GetEuerEure
+ - string_DE_Euer
+ - string_DE_Eure
+ - string_DE_EuerEure
+# Geteuremeurer
+ - string_DE_eurem
+ - string_DE_eurer
+ - string_DE_euremeurer
+# GetEuremEurer
+ - string_DE_Eurem
+ - string_DE_Eurer
+ - string_DE_EuremEurer
+# Getihnsie
+ - string_DE_ihn
+ - string_DE_sie
+ - string_DE_ihnsie
+# GetIhnSie
+ - string_DE_Ihn
+ - string_DE_Sie
+ - string_DE_IhnSie
+# Geteureneure
+ - string_DE_euren
+ - string_DE_eure
+ - string_DE_eureneure
+# GetEurenEure
+ - string_DE_Euren
+ - string_DE_Eure
+ - string_DE_EurenEure
+# Getzumzur
+ - string_DE_zum
+ - string_DE_zur
+ - string_DE_zumzur
+# Getihresihrer
+ - string_DE_ihres
+ - string_DE_ihrer
+ - string_DE_ihresihrer
+# Getihremihrer
+ - string_DE_ihrem
+ - string_DE_ihrer
+ - string_DE_ihremihrer
+# Getdessenderen
+ - string_DE_dessen
+ - string_DE_deren
+ - string_DE_dessenderen
+# GeteineineOpp
+ - string_DE_eine
+ - string_DE_ein
+ - string_DE_eineine
+# GetEinEineOpp
+ - string_DE_Eine
+ - string_DE_Ein
+ - string_DE_EinEine
+# GeteinemeinerOpp
+ - string_DE_einer
+ - string_DE_einem
+ - string_DE_einemeiner
+# GetEinemEinerOpp
+ - string_DE_Einer
+ - string_DE_Einem
+ - string_DE_EinemEiner
+# GeteineseinerOpp
+ - string_DE_einer
+ - string_DE_eines
+ - string_DE_eineseiner
+# GetEinesEinerOpp
+ - string_DE_Einer
+ - string_DE_Eines
+ - string_DE_EinesEiner
+# GetEuresEurerOpp
+ - string_DE_Eures
+ - string_DE_Eurer
+ - string_DE_EuresEurer
+# GetihmihrOpp
+ - string_DE_ihr
+ - string_DE_ihm
+ - string_DE_ihmihr
+# GetIhmIhrOpp
+ - string_DE_Ihr
+ - string_DE_Ihm
+ - string_DE_IhmIhr
+# GetdendieOpp
+ - string_DE_die
+ - string_DE_den
+ - string_DE_dendie
+# GetDenDieOpp
+ - string_DE_Die
+ - string_DE_Den
+ - string_DE_DenDie
+# GetEurenEureOpp
+ - string_DE_Eure
+ - string_DE_Euren
+ - string_DE_EureEuren
+# GeteineneineOpp
+ - string_DE_eine
+ - string_DE_einen
+ - string_DE_eineneine
+# GetderdieOpp
+ - string_DE_die
+ - string_DE_der
+ - string_DE_derdie
+# GetsMale
+ - string_DE_endingS
+ - string_DE_FB_endingS
+# GeteFemale
+ - string_DE_endingE
+ - string_DE_FB_endingE
+# GetnMale
+ - string_DE_endingN
+ - string_DE_FB_endingN
+# GeteMale
+ - string_DE_endingE
+ - string_DE_FB_endingE
+# GetrMale
+ - string_DE_endingR
+ - string_DE_FB_endingR
+# GetinFemale
+ - string_DE_endingIN
+ - string_DE_FB_endingIN
+# GetemMale
+ - string_DE_endingEM
+ - string_DE_FB_endingEM
+# GeterFemale
+ - string_DE_endingER
+ - string_DE_FB_endingER
+# GetaFemale
+ - string_DE_endinga
+ - string_DE_FB_endinga
+# GetenMale
+ - string_DE_endingEN
+ - string_DE_FB_endingEN
+# GetsMaleOpp
+ - string_DE_endingS
+ - string_DE_FB_endingS
+# GeteFemaleOpp
+ - string_DE_endingE
+ - string_DE_FB_endingE
+# GetnMaleOpp
+ - string_DE_endingN
+ - string_DE_FB_endingN
+# GetrMaleOpp
+ - string_DE_endingR
+ - string_DE_FB_endingR
+# GetinFemaleOpp
+ - string_DE_endingIN
+ - string_DE_FB_endingIN
+# GetemMaleOpp
+ - string_DE_endingEM
+ - string_DE_FB_endingEM
+# GeterFemaleOpp
+ - string_DE_endingER
+ - string_DE_FB_endingER
+# GetaFemaleOpp
+ - string_DE_endinga
+ - string_DE_FB_endinga
+# GetHouseOfWorshipeineine
+ - string_DE_GetHouseOfWorship_Christian_eineine
+ - string_DE_GetHouseOfWorship_Muslim_eineine
+ - string_DE_GetHouseOfWorship_Pagan_eineine
+ - string_DE_GetHouseOfWorship_Zoroastrian_eineine
+ - string_DE_GetHouseOfWorship_Jewish_eineine
+ - string_DE_GetHouseOfWorship_Hindu_eineine
+ - string_DE_GetHouseOfWorship_Buddhist_eineine
+ - string_DE_GetHouseOfWorship_Jain_eineine
+ - string_DE_GetHouseOfWorship_Taoist_eineine
+ - string_DE_FB_GetHouseOfWorshipeineine
+# GetHouseOfWorshipEinEine
+ - string_DE_GetHouseOfWorship_Christian_EinEine
+ - string_DE_GetHouseOfWorship_Muslim_EinEine
+ - string_DE_GetHouseOfWorship_Pagan_EinEine
+ - string_DE_GetHouseOfWorship_Zoroastrian_EinEine
+ - string_DE_GetHouseOfWorship_Jewish_EinEine
+ - string_DE_GetHouseOfWorship_Hindu_EinEine
+ - string_DE_GetHouseOfWorship_Buddhist_EinEine
+ - string_DE_GetHouseOfWorship_Jain_EinEine
+ - string_DE_GetHouseOfWorship_Taoist_EinEine
+ - string_DE_FB_GetHouseOfWorshipEinEine
+# GetHouseOfWorshipeineneine
+ - string_DE_GetHouseOfWorship_Christian_eineneine
+ - string_DE_GetHouseOfWorship_Muslim_eineneine
+ - string_DE_GetHouseOfWorship_Pagan_eineneine
+ - string_DE_GetHouseOfWorship_Zoroastrian_eineneine
+ - string_DE_GetHouseOfWorship_Jewish_eineneine
+ - string_DE_GetHouseOfWorship_Hindu_eineneine
+ - string_DE_GetHouseOfWorship_Buddhist_eineneine
+ - string_DE_GetHouseOfWorship_Jain_eineneine
+ - string_DE_GetHouseOfWorship_Taoist_eineneine
+ - string_DE_FB_GetHouseOfWorshipeineneine
+# GetHouseOfWorshipeinemeiner
+ - string_DE_GetHouseOfWorship_Christian_einemeiner
+ - string_DE_GetHouseOfWorship_Muslim_einemeiner
+ - string_DE_GetHouseOfWorship_Pagan_einemeiner
+ - string_DE_GetHouseOfWorship_Zoroastrian_einemeiner
+ - string_DE_GetHouseOfWorship_Jewish_einemeiner
+ - string_DE_GetHouseOfWorship_Hindu_einemeiner
+ - string_DE_GetHouseOfWorship_Buddhist_einemeiner
+ - string_DE_GetHouseOfWorship_Jain_einemeiner
+ - string_DE_GetHouseOfWorship_Taoist_einemeiner
+ - string_DE_FB_GetHouseOfWorshipeinemeiner
+# GetHouseOfWorshipzumzur
+ - string_DE_GetHouseOfWorship_Christian_zumzur
+ - string_DE_GetHouseOfWorship_Muslim_zumzur
+ - string_DE_GetHouseOfWorship_Pagan_zumzur
+ - string_DE_GetHouseOfWorship_Zoroastrian_zumzur
+ - string_DE_GetHouseOfWorship_Jewish_zumzur
+ - string_DE_GetHouseOfWorship_Hindu_zumzur
+ - string_DE_GetHouseOfWorship_Buddhist_zumzur
+ - string_DE_GetHouseOfWorship_Jain_zumzur
+ - string_DE_GetHouseOfWorship_Taoist_zumzur
+ - string_DE_FB_GetHouseOfWorshipzumzur
+# GetHouseOfWorshipiminder
+ - string_DE_GetHouseOfWorship_Christian_iminder
+ - string_DE_GetHouseOfWorship_Muslim_iminder
+ - string_DE_GetHouseOfWorship_Pagan_iminder
+ - string_DE_GetHouseOfWorship_Zoroastrian_iminder
+ - string_DE_GetHouseOfWorship_Jewish_iminder
+ - string_DE_GetHouseOfWorship_Hindu_iminder
+ - string_DE_GetHouseOfWorship_Buddhist_iminder
+ - string_DE_GetHouseOfWorship_Jain_iminder
+ - string_DE_GetHouseOfWorship_Taoist_iminder
+ - string_DE_FB_GetHouseOfWorshipiminder
+# GetHouseOfWorshipdesder
+ - string_DE_GetHouseOfWorship_Christian_desder
+ - string_DE_GetHouseOfWorship_Muslim_desder
+ - string_DE_GetHouseOfWorship_Pagan_desder
+ - string_DE_GetHouseOfWorship_Zoroastrian_desder
+ - string_DE_GetHouseOfWorship_Jewish_desder
+ - string_DE_GetHouseOfWorship_Hindu_desder
+ - string_DE_GetHouseOfWorship_Buddhist_desder
+ - string_DE_GetHouseOfWorship_Jain_desder
+ - string_DE_GetHouseOfWorship_Taoist_desder
+ - string_DE_FB_GetHouseOfWorshipdesder
+# GetMOCodedemder
+ - string_DE_the_Rule_of_Saint_Benedict_demder
+ - string_DE_the_Rule_of_Saint_Augustine_demder
+ - string_DE_the_Rule_of_Saint_Basil_demder
+ - string_DE_the_Rule_of_Saint_Abraham_demder
+ - string_DE_the_Rule_of_Saint_Anthony_demder
+ - string_DE_the_Noble_Eightfold_Path_demder
+ - string_DE_the_four_Purusartha_demder
+ - string_DE_the_Anuvrata_demder
+ - string_DE_FB_GetMOCode_demder
+# GetMOCodedieden
+ - string_DE_the_Rule_of_Saint_Benedict_dieden
+ - string_DE_the_Rule_of_Saint_Augustine_dieden
+ - string_DE_the_Rule_of_Saint_Basil_dieden
+ - string_DE_the_Rule_of_Saint_Abraham_dieden
+ - string_DE_the_Rule_of_Saint_Anthony_dieden
+ - string_DE_the_Noble_Eightfold_Path_dieden
+ - string_DE_the_four_Purusartha_dieden
+ - string_DE_the_Anuvrata_dieden
+ - string_DE_FB_GetMOCode_dieden
+# GetHoldingdiedasden
+ - string_DE_GetHolding_Castle_1_diedasden
+ - string_DE_GetHolding_Castle_2_diedasden
+ - string_DE_GetHolding_Castle_3_diedasden
+ - string_DE_GetHolding_Temple_1_diedasden
+ - string_DE_GetHolding_Nomad_1_diedasden
+ - string_DE_GetHolding_Nomad_2_diedasden
+ - string_DE_GetHolding_Nomad_3_diedasden
+ - string_DE_GetHolding_Tribal_1_diedasden
+ - string_DE_GetHolding_Tribal_2_diedasden
+ - string_DE_GetHolding_Tribal_3_diedasden
+ - string_DE_GetHolding_City_1_diedasden
+ - string_DE_GetHolding_City_2_diedasden
+ - string_DE_GetHolding_City_3_diedasden
+ - string_DE_settlement_diedasden
+ - string_DE_FB_GetHolding_diedasden
+# GetHoldingdieserdieses
+ - string_DE_GetHolding_Castle_1_dieserdieses
+ - string_DE_GetHolding_Castle_2_dieserdieses
+ - string_DE_GetHolding_Castle_3_dieserdieses
+ - string_DE_GetHolding_Temple_1_dieserdieses
+ - string_DE_GetHolding_Nomad_1_dieserdieses
+ - string_DE_GetHolding_Nomad_2_dieserdieses
+ - string_DE_GetHolding_Nomad_3_dieserdieses
+ - string_DE_GetHolding_Tribal_1_dieserdieses
+ - string_DE_GetHolding_Tribal_2_dieserdieses
+ - string_DE_GetHolding_Tribal_3_dieserdieses
+ - string_DE_GetHolding_City_1_dieserdieses
+ - string_DE_GetHolding_City_2_dieserdieses
+ - string_DE_GetHolding_City_3_dieserdieses
+ - string_DE_settlement_dieserdieses
+ - string_DE_FB_GetHolding_dieserdieses
+# GetHoldingderdiedas
+ - string_DE_GetHolding_Castle_1_derdiedas
+ - string_DE_GetHolding_Castle_2_derdiedas
+ - string_DE_GetHolding_Castle_3_derdiedas
+ - string_DE_GetHolding_Temple_1_derdiedas
+ - string_DE_GetHolding_Nomad_1_derdiedas
+ - string_DE_GetHolding_Nomad_2_derdiedas
+ - string_DE_GetHolding_Nomad_3_derdiedas
+ - string_DE_GetHolding_Tribal_1_derdiedas
+ - string_DE_GetHolding_Tribal_2_derdiedas
+ - string_DE_GetHolding_Tribal_3_derdiedas
+ - string_DE_GetHolding_City_1_derdiedas
+ - string_DE_GetHolding_City_2_derdiedas
+ - string_DE_GetHolding_City_3_derdiedas
+ - string_DE_settlement_derdiedas
+ - string_DE_FB_GetHolding_derdiedas
+# GetDWSettlementdiedas
+ - string_DE_town_diedas
+ - string_DE_camp_diedas
+ - string_DE_FB_DWSettlement_diedas
+# GetDWSettlementjedejedes
+ - string_DE_town_jedejedes
+ - string_DE_camp_jedejedes
+ - string_DE_FB_DWSettlement_jedejedes
+# GetArzt
+ - string_DE_Arzt
+ - string_DE_
+# GetKannibaleKannibalin
+ - string_DE_Kannibale
+ - string_DE_Kannibalin
+# GetProphetenProphetin
+ - string_DE_Propheten
+ - string_DE_Prophetin
+# GetMissgestalteterMissgestalt
+ - string_DE_Missgestalteter
+ - string_DE_Missgestalt
+# GetFoltererFolterin
+ - string_DE_Folterer
+ - string_DE_Folterin
+# GetFeiglingMemme
+ - string_DE_Feigling
+ - string_DE_Memme
+# GetNarrN
+ - string_DE_Narr
+ - string_DE_N
+# GetKr
+ - string_DE_Kr
+ - string_DE_Behinderte
+# GetEselZiege
+ - string_DE_Esel
+ - string_DE_Ziege
+# GetStrohmannVogelscheuche
+ - string_DE_Strohmann
+ - string_DE_Vogelscheuche
+# GetDschungelbewohnerDschungelnatter
+ - string_DE_Dschungelbewohner
+ - string_DE_Dschungelnatter
+# GetB
+ - string_DE_B
+ - string_DE_Leseratte
+# GetBengelG
+ - string_DE_Bengel
+ - string_DE_G
+# GetBlutsaugerZecke
+ - string_DE_Blutsauger
+ - string_DE_Zecke
+# GetWurmMade
+ - string_DE_Wurm
+ - string_DE_Made
+# GetW
+ - string_DE_W
+ - string_DE_W
+# GetFieslingVettel
+ - string_DE_Fiesling
+ - string_DE_Vettel
+# GetEselZuchtstute
+ - string_DE_Esel
+ - string_DE_Zuchtstute
+# GetStrohkopfHohlbirne
+ - string_DE_Strohkopf
+ - string_DE_Hohlbirne
+# GetGesichtskrapfenHackfresse
+ - string_DE_Gesichtskrapfen
+ - string_DE_Hackfresse
+# Get
+ - string_DE_
+ - string_DE_Koriph
+# GetHohlkopfPflaume
+ - string_DE_Hohlkopf
+ - string_DE_Pflaume
+# Getbewohnernatter
+ - string_DE_bewohner
+ - string_DE_natter
+# GetZimmererZimmerin
+ - string_DE_Zimmerer
+ - string_DE_Zimmerin
+# GetBluthundBluth
+ - string_DE_Bluthund
+ - string_DE_Bluth
+# GetErobererEroberin
+ - string_DE_Eroberer
+ - string_DE_Eroberin
+# GetBoteBotin
+ - string_DE_Bote
+ - string_DE_Botin
+# GetBardeBardin
+ - string_DE_Barde
+ - string_DE_Bardin
+# GetBeichtvaterBeichtmutter
+ - string_DE_Beichtvater
+ - string_DE_Beichtmutter
+# GetTurmMauer
+ - string_DE_Turm
+ - string_DE_Mauer
+# GetSklaveSklavin
+ - string_DE_Sklave
+ - string_DE_Sklavin
+# GetGemahlenGemahlin
+ - string_DE_Gemahlen
+ - string_DE_Gemahlin
+# GetEberSau
+ - string_DE_Eber
+ - string_DE_Sau
+# GetPrinzenPrinzessin
+ - string_DE_Prinzen
+ - string_DE_Prinzessin
+# Getvomvonder
+ - string_DE_vom
+ - string_DE_vonder
+# GetMannesFrau
+ - string_DE_Mannes
+ - string_DE_Frau
+# GetSauEber
+ - string_DE_Sau
+ - string_DE_Eber
+# GetSchw
+ - string_DE_Schwachling
+ - string_DE_Kruke
+# GetLeichnamLeiche
+ - string_DE_Leichnam
+ - string_DE_Leiche
+# GetWarriorLodgeSymbolDE1
+ - string_DE_norse_symbol_1
+ - string_DE_tengri_symbol_1
+ - string_DE_baltic_symbol_1
+ - string_DE_finnish_symbol_1
+ - string_DE_slavic_symbol_1
+ - string_DE_west_african_symbol_1
+ - string_DE_zun_symbol_1
+ - string_DE_bon_symbol_1
+ - string_DE_hellenic_symbol_1
+ - string_DE_hellenic_symbol_1
+# GetWarriorLodgeSymbolDE2
+ - string_DE_norse_symbol_2
+ - string_DE_tengri_symbol_2
+ - string_DE_baltic_symbol_2
+ - string_DE_finnish_symbol_2
+ - string_DE_slavic_symbol_2
+ - string_DE_west_african_symbol_2
+ - string_DE_zun_symbol_2
+ - string_DE_bon_symbol_2
+ - string_DE_hellenic_symbol_2
+ - string_DE_hellenic_symbol_2
+# GetWarriorLodgeSymbolDE3
+ - string_DE_norse_symbol_3
+ - string_DE_tengri_symbol_3
+ - string_DE_baltic_symbol_3
+ - string_DE_finnish_symbol_3
+ - string_DE_slavic_symbol_3
+ - string_DE_west_african_symbol_3
+ - string_DE_zun_symbol_3
+ - string_DE_bon_symbol_3
+ - string_DE_hellenic_symbol_3
+ - string_DE_hellenic_symbol_3
+# GetWarriorLodgeSymbolDE4
+ - string_DE_norse_symbol_4
+ - string_DE_tengri_symbol_4
+ - string_DE_baltic_symbol_4
+ - string_DE_finnish_symbol_4
+ - string_DE_slavic_symbol_4
+ - string_DE_west_african_symbol_4
+ - string_DE_zun_symbol_4
+ - string_DE_bon_symbol_4
+ - string_DE_hellenic_symbol_4
+ - string_DE_hellenic_symbol_4
+# GetRandomMythologicalCreatureDE
+ - string_DE_random_mythological_creature_dragon
+ - string_DE_random_mythological_creature_giant_snail
+ - string_DE_random_mythological_creature_hydra
+ - string_DE_random_mythological_creature_gorgon
+ - string_DE_random_mythological_creature_harpy
+ - string_DE_random_mythological_creature_siren
+ - string_DE_random_mythological_creature_giant
+ - string_DE_random_mythological_creature_kraken
+ - string_DE_random_mythological_creature_griffin
+ - string_DE_random_mythological_creature_basilisk
+ - string_DE_random_mythological_creature_manticore
+ - string_DE_random_mythological_creature_cyclops
+ - string_DE_random_mythological_creature_sleipnir
+ - string_DE_random_mythological_creature_fenrir
+ - string_DE_random_mythological_creature_jormungandr
+ - string_DE_random_mythological_creature_nidhogg
+ - string_DE_random_mythological_creature_draugr
+ - string_DE_random_mythological_creature_chimera
+ - string_DE_random_mythological_creature_dryad
+# GetWeaponAdjEndingDE
+ - string_DE_WeaponAdjEnding_male
+ - string_DE_WeaponAdjEnding_female
+ - string_DE_WeaponAdjEnding_neutral
+# GetWeaponEinEine
+ - string_DE_Ein
+ - string_DE_Eine
+# GetWeaponTypeDE
+ - string_sword
+ - string_falchion
+ - string_longsword
+ - string_greatsword
+ - string_scimitar
+ - string_shamshir
+ - string_spear
+ - string_axe
+ - string_battleaxe
+ - string_waraxe
+ - string_mace
+ - string_warhammer
+ - string_bow
+ - string_longbow
+ - string_compositebow
+# GetWeaponsmithWeaponEndingsDE
+ - string_DE_WeaponAdjEnding_male
+ - string_DE_WeaponAdjEnding_female
+ - string_DE_WeaponAdjEnding_neutral
+# GetDuelMovement1DE
+ - string_DE_moved_suddenly
+ - string_DE_moved_carefully
+ - string_DE_moved_aggressively
+ - string_DE_moved_gracefully
+ - string_DE_moved_purposefully
+# GetWonderTypeShort_derdiedas
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_der
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_das
+ - string_DE_Wonder_der
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_der
+ - string_DE_Wonder_der
+ - string_DE_Wonder_das
+ - string_DE_Wonder_der
+ - string_DE_Wonder_der
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_das
+ - string_DE_Wonder_die
+ - string_DE_Wonder_der
+ - string_DE_Wonder_die
+ - string_DE_Wonder_die
+ - string_DE_Wonder_das
+# GetTerrainWonderDE
+ - string_DE_forest_Wonder
+ - string_DE_hills_Wonder
+ - string_DE_mountains_Wonder
+ - string_DE_plains_Wonder
+ - string_DE_farmlands_Wonder
+ - string_DE_steppe_Wonder
+ - string_DE_desert_Wonder
+ - string_DE_jungle_Wonder
+ - string_DE_arctic_Wonder
+ - string_DE_terrain_Wonder
+# GetElElla
+ - String_ES_GetElElla_male
+ - String_ES_GetElElla_female
+# GetElEllaCap
+ - String_ES_GetElEllaCap_male
+ - String_ES_GetElEllaCap_female
+# GetElEllaOpp
+ - String_ES_GetElEllaOpp_male
+ - String_ES_GetElEllaOpp_female
+# GetElEllaCapOpp
+ - String_ES_GetElEllaCapOpp_male
+ - String_ES_GetElEllaCapOpp_female
+# GetRleRla
+ - String_ES_GetRleRla_male
+ - String_ES_GetRleRla_female
+# GetElLa
+ - String_ES_GetElLa_male
+ - String_ES_GetElLa_female
+# GetElLaCap
+ - String_ES_GetElLaCap_male
+ - String_ES_GetElLaCap_female
+# GetElLaOpp
+ - String_ES_GetElLaOpp_male
+ - String_ES_GetElLaOpp_female
+# GetElLaCapOpp
+ - String_ES_GetElLaCapOpp_male
+ - String_ES_GetElLaCapOpp_female
+# GetRleRlaCap
+ - String_ES_GetRleRlaCap_male
+ - String_ES_GetRleRlaCap_female
+# GetRleRlaOpp
+ - String_ES_GetRleRlaOpp_male
+ - String_ES_GetRleRlaOpp_female
+# GetRleRlaCapOpp
+ - String_ES_GetRleRlaCapOpp_male
+ - String_ES_GetRleRlaCapOpp_female
+# GetLoLa
+ - String_ES_GetLoLa_male
+ - String_ES_GetLoLa_female
+# GetLoLaCap
+ - String_ES_GetLoLaCap_male
+ - String_ES_GetLoLaCap_female
+# GetLoLaOpp
+ - String_ES_GetLoLaOpp_male
+ - String_ES_GetLoLaOpp_female
+# GetOA
+ - String_ES_GetOA_male
+ - String_ES_GetOA_female
+# GetOAOpp
+ - String_ES_GetOAOpp_male
+ - String_ES_GetOAOpp_female
+# GetEA
+ - String_ES_GetEA_male
+ - String_ES_GetEA_female
+# GetEAOpp
+ - String_ES_GetEAOpp_male
+ - String_ES_GetEAOpp_female
+# GetNnoNna
+ - String_ES_GetNnoNna_male
+ - String_ES_GetNnoNna_female
+# GetNnoNnaOpp
+ - String_ES_GetNnoNnaOpp_male
+ - String_ES_GetNnoNnaOpp_female
+# GetXA
+ - String_ES_GetXA_male
+ - String_ES_GetXA_female
+# GetXAOpp
+ - String_ES_GetXAOpp_male
+ - String_ES_GetXAOpp_female
+# GetOnOna
+ - String_ES_GetOnOna_male
+ - String_ES_GetOnOna_female
+# GetOnOnaOpp
+ - String_ES_GetOnOnaOpp_male
+ - String_ES_GetOnOnaOpp_female
+# GetInoIna
+ - String_ES_GetInoIna_male
+ - String_ES_GetInoIna_female
+# GetAnAna
+ - String_ES_GetAnAna_male
+ - String_ES_GetAnAna_female
+# GetTaTisa
+ - String_ES_GetTaTisa_male
+ - String_ES_GetTaTisa_female
+# GetTeTisa
+ - String_ES_GetTeTisa_male
+ - String_ES_GetTeTisa_female
+# GetEsEsa
+ - String_ES_GetEsEsa_male
+ - String_ES_GetEsEsa_female
+# GetPadrinoMadrina
+ - String_ES_GetPadrinoMadrina_male
+ - String_ES_GetPadrinoMadrina_female
+# GetSenorSenoraCap
+ - String_ES_GetSenorSenoraCap_male
+ - String_ES_GetSenorSenoraCap_female
+# GetAlAla
+ - String_ES_GetAlAla_male
+ - String_ES_GetAlAla_female
+# GetAlAlaCap
+ - String_ES_GetAlAlaCap_male
+ - String_ES_GetAlAlaCap_female
+# GetDelDela
+ - String_ES_GetDelDela_male
+ - String_ES_GetDelDela_female
+# Get_deldela_RealmFull
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_los_
+# Get_el_RealmFull
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_el
+ - String_ES_los_
+# Get_alala_RealmFull
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_a_la_
+ - String_ES_A_la_
+ - String_ES_los_
+# Get_el_PrimaryTitleName
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_los_
+ - String_ES_las_
+# Get_deldela_PrimaryTitleName
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_los_
+ - String_ES_de_las
+# Get_alala_PrimaryTitleName
+ - String_ES_al_
+ - String_ES_al_
+ - String_ES_a_la_
+ - String_ES_a_los_
+ - String_ES_a_las
+# Get_deldela_Society
+ - String_ES_FALLBACK_Get_DelDela_Society
+ - String_ES_de_los_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+ - String_ES_de_los_
+# Get_ella_Society
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_los_
+ - String_ES_el_
+# Get_ElLa_Society
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_La_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_La_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_La_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_Los_
+ - String_ES_El_
+# Get_alala_Society
+ - String_ES_al_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_la_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_la_
+ - String_ES_a_la_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+ - String_ES_a_los_
+# Get_el_SocietyRank
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+# Get_El_SocietyRank
+ - String_ES_El_
+ - String_ES_El_
+ - String_ES_La_
+# Get_alala_SocietyRank
+ - String_ES_al_
+ - String_ES_al_
+ - String_ES_a_la_
+# Get_deldela_SocietyRank
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_la_
+# Get_el_JobTitle
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+# Get_El_Job
+ - String_ES_El_
+ - String_ES_El_
+ - String_ES_La_
+ - String_ES_la
+# Get_deldela_JobTitle
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_del_
+# Get_alala_JobTitle
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_l_
+# Get_el_JobTitle
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+# Get_deldela_SelectedIngredient_1
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_las_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_los_
+ - String_ES_de_las_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_de_los_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+# Get_deldela_SelectedIngredient_2
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_de_las_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_de_los_
+ - String_ES_de_las_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_de_los_
+ - String_ES_de_la_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_del_
+# Get_ella_SelectedIngredient_1
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_las_
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_las_
+ - String_ES_los_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_el
+ - String_ES_el
+ - String_ES_el_
+ - String_ES_el
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el
+# Get_ella_SelectedIngredient_2
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_las_
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_las_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_el
+ - String_ES_el
+ - String_ES_el_
+ - String_ES_el
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el
+# Get_e_SelectedIngredient_e1
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_las
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_el
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_las_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+# Get_el_SelectedIngredient_2
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_las_
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_las_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_los_
+ - String_ES_la_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_el_
+# Get_DelDela_HighGod
+ - String_ES_de_
+ - String_ES_de_
+ - String_ES_del_
+ - String_ES_de_los_
+# Get_AlAla_HighGod
+ - String_ES_al_
+ - String_ES_al_
+ - String_ES_a_los_
+# Get_ella_HighGod
+ - String_ES_el_
+ - String_ES_los_
+# Get_ElLa_HighGod
+ - String_ES_El
+ - String_ES_Los_
+# Get_el_Scripture
+ - String_ES_el_
+ - String_ES_el_
+ - String_ES_la_
+ - String_ES_los_
+ - String_ES_las_
+# Get_deldela_Scripture
+ - String_ES_del_
+ - String_ES_del_
+ - String_ES_de_la_
+ - String_ES_de_los_
+ - String_ES_de_las_
+# GetReligiousGroupMasFemen
+ - String_ES_ReligionGroups_christian_Mas
+ - String_ES_ReligionGroups_indian_group_Mas
+ - String_ES_ReligionGroups_jewish_group_Mas
+ - String_ES_ReligionGroups_muslim_Mas
+ - String_ES_ReligionGroups_pagan_group_Mas
+ - String_ES_ReligionGroups_zoroastrian_group_Mas
+ - String_ES_ReligionGroups_christian_Femen
+ - String_ES_ReligionGroups_indian_group_Femen
+ - String_ES_ReligionGroups_jewish_group_Femen
+ - String_ES_ReligionGroups_muslim_Femen
+ - String_ES_ReligionGroups_pagan_group_Femen
+ - String_ES_ReligionGroups_zoroastrian_group_Femen
+ - String_ES_FALLBACK_GetReligiousGroupMasFemen
+# GetReligiousGroupFemen
+ - String_ES_ReligionGroups_christian_Femen
+ - String_ES_ReligionGroups_indian_group_Femen
+ - String_ES_ReligionGroups_jewish_group_Femen
+ - String_ES_ReligionGroups_muslim_Femen
+ - String_ES_ReligionGroups_pagan_group_Femen
+ - String_ES_ReligionGroups_zoroastrian_group_Femen
+ - String_ES_FALLBACK_GetReligiousGroupFemen
+# GetReligionMasFemen
+ - String_ES_Religion_aztec_Mas
+ - String_ES_Religion_aztec_reformed_Mas
+ - String_ES_Religion_baltic_pagan_Mas
+ - String_ES_Religion_baltic_pagan_reformed_Mas
+ - String_ES_Religion_bogomilist_Mas
+ - String_ES_Religion_bon_Mas
+ - String_ES_Religion_buddhist_Mas
+ - String_ES_Religion_cathar_Mas
+ - String_ES_Religion_catholic_Mas
+ - String_ES_Religion_druze_Mas
+ - String_ES_Religion_finnish_pagan_Mas
+ - String_ES_Religion_finnish_pagan_reformed_Mas
+ - String_ES_Religion_fraticelli_Mas
+ - String_ES_Religion_hellenic_pagan_Mas
+ - String_ES_Religion_hindu_Mas
+ - String_ES_Religion_hurufi_Mas
+ - String_ES_Religion_ibadi_Mas
+ - String_ES_Religion_iconoclast_Mas
+ - String_ES_Religion_jain_Mas
+ - String_ES_Religion_jewish_Mas
+ - String_ES_Religion_karaite_Mas
+ - String_ES_Religion_kharijite_Mas
+ - String_ES_Religion_khurmazta_Mas
+ - String_ES_Religion_lollard_Mas
+ - String_ES_Religion_manichean_Mas
+ - String_ES_Religion_mazdaki_Mas
+ - String_ES_Religion_messalian_Mas
+ - String_ES_Religion_miaphysite_Mas
+ - String_ES_Religion_monophysite_Mas
+ - String_ES_Religion_monothelite_Mas
+ - String_ES_Religion_nestorian_Mas
+ - String_ES_Religion_norse_pagan_Mas
+ - String_ES_Religion_norse_pagan_reformed_Mas
+ - String_ES_Religion_orthodox_Mas
+ - String_ES_Religion_pagan_Mas
+ - String_ES_Religion_paulician_Mas
+ - String_ES_Religion_samaritan_Mas
+ - String_ES_Religion_shiite_Mas
+ - String_ES_Religion_slavic_pagan_Mas
+ - String_ES_Religion_slavic_pagan_reformed_Mas
+ - String_ES_Religion_sunni_Mas
+ - String_ES_Religion_taoist_Mas
+ - String_ES_Religion_tengri_pagan_Mas
+ - String_ES_Religion_tengri_pagan_reformed_Mas
+ - String_ES_Religion_waldensian_Mas
+ - String_ES_Religion_west_african_pagan_Mas
+ - String_ES_Religion_west_african_pagan_reformed_Mas
+ - String_ES_Religion_yazidi_Mas
+ - String_ES_Religion_zikri_Mas
+ - String_ES_Religion_zoroastrian_Mas
+ - String_ES_Religion_zun_pagan_Mas
+ - String_ES_Religion_zun_pagan_reformed_Mas
+ - String_ES_Religion_aztec_Femen
+ - String_ES_Religion_aztec_reformed_Femen
+ - String_ES_Religion_baltic_pagan_Femen
+ - String_ES_Religion_baltic_pagan_reformed_Femen
+ - String_ES_Religion_bogomilist_Femen
+ - String_ES_Religion_bon_Femen
+ - String_ES_Religion_buddhist_Femen
+ - String_ES_Religion_cathar_Femen
+ - String_ES_Religion_catholic_Femen
+ - String_ES_Religion_druze_Femen
+ - String_ES_Religion_finnish_pagan_Femen
+ - String_ES_Religion_finnish_pagan_reformed_Femen
+ - String_ES_Religion_fraticelli_Femen
+ - String_ES_Religion_hellenic_pagan_Femen
+ - String_ES_Religion_hindu_Femen
+ - String_ES_Religion_hurufi_Femen
+ - String_ES_Religion_ibadi_Femen
+ - String_ES_Religion_iconoclast_Femen
+ - String_ES_Religion_jain_Femen
+ - String_ES_Religion_jewish_Femen
+ - String_ES_Religion_karaite_Femen
+ - String_ES_Religion_kharijite_Femen
+ - String_ES_Religion_khurmazta_Femen
+ - String_ES_Religion_lollard_Femen
+ - String_ES_Religion_manichean_Femen
+ - String_ES_Religion_mazdaki_Femen
+ - String_ES_Religion_messalian_Femen
+ - String_ES_Religion_miaphysite_Femen
+ - String_ES_Religion_monophysite_Femen
+ - String_ES_Religion_monothelite_Femen
+ - String_ES_Religion_nestorian_Femen
+ - String_ES_Religion_norse_pagan_Femen
+ - String_ES_Religion_norse_pagan_reformed_Femen
+ - String_ES_Religion_orthodox_Femen
+ - String_ES_Religion_pagan_Femen
+ - String_ES_Religion_paulician_Femen
+ - String_ES_Religion_samaritan_Femen
+ - String_ES_Religion_shiite_Femen
+ - String_ES_Religion_slavic_pagan_Femen
+ - String_ES_Religion_slavic_pagan_reformed_Femen
+ - String_ES_Religion_sunni_Femen
+ - String_ES_Religion_taoist_Femen
+ - String_ES_Religion_tengri_pagan_Femen
+ - String_ES_Religion_tengri_pagan_reformed_Femen
+ - String_ES_Religion_waldensian_Femen
+ - String_ES_Religion_west_african_pagan_Femen
+ - String_ES_Religion_west_african_pagan_reformed_Femen
+ - String_ES_Religion_yazidi_Femen
+ - String_ES_Religion_zikri_Femen
+ - String_ES_Religion_zoroastrian_Femen
+ - String_ES_Religion_zun_pagan_Femen
+ - String_ES_Religion_zun_pagan_reformed_Femen
+ - String_ES_FALLBACK_GetReligionMasFemen
+# GetReligionMasPl
+ - String_ES_Religion_aztec_PlMas
+ - String_ES_Religion_aztec_reformed_PlMas
+ - String_ES_Religion_baltic_pagan_PlMas
+ - String_ES_Religion_baltic_pagan_reformed_PlMas
+ - String_ES_Religion_bogomilist_PlMas
+ - String_ES_Religion_bon_PlMas
+ - String_ES_Religion_buddhist_PlMas
+ - String_ES_Religion_cathar_PlMas
+ - String_ES_Religion_catholic_PlMas
+ - String_ES_Religion_druze_PlMas
+ - String_ES_Religion_finnish_pagan_PlMas
+ - String_ES_Religion_finnish_pagan_reformed_PlMas
+ - String_ES_Religion_fraticelli_PlMas
+ - String_ES_Religion_hellenic_pagan_PlMas
+ - String_ES_Religion_hindu_PlMas
+ - String_ES_Religion_hurufi_PlMas
+ - String_ES_Religion_ibadi_PlMas
+ - String_ES_Religion_iconoclast_PlMas
+ - String_ES_Religion_jain_PlMas
+ - String_ES_Religion_jewish_PlMas
+ - String_ES_Religion_karaite_PlMas
+ - String_ES_Religion_kharijite_PlMas
+ - String_ES_Religion_khurmazta_PlMas
+ - String_ES_Religion_lollard_PlMas
+ - String_ES_Religion_manichean_PlMas
+ - String_ES_Religion_mazdaki_PlMas
+ - String_ES_Religion_messalian_PlMas
+ - String_ES_Religion_miaphysite_PlMas
+ - String_ES_Religion_monophysite_PlMas
+ - String_ES_Religion_monothelite_PlMas
+ - String_ES_Religion_nestorian_PlMas
+ - String_ES_Religion_norse_pagan_PlMas
+ - String_ES_Religion_norse_pagan_reformed_PlMas
+ - String_ES_Religion_orthodox_PlMas
+ - String_ES_Religion_pagan_PlMas
+ - String_ES_Religion_paulician_PlMas
+ - String_ES_Religion_samaritan_PlMas
+ - String_ES_Religion_shiite_PlMas
+ - String_ES_Religion_slavic_pagan_PlMas
+ - String_ES_Religion_slavic_pagan_reformed_PlMas
+ - String_ES_Religion_sunni_PlMas
+ - String_ES_Religion_taoist_PlMas
+ - String_ES_Religion_tengri_pagan_PlMas
+ - String_ES_Religion_tengri_pagan_reformed_PlMas
+ - String_ES_Religion_waldensian_PlMas
+ - String_ES_Religion_west_african_pagan_PlMas
+ - String_ES_Religion_west_african_pagan_reformed_PlMas
+ - String_ES_Religion_yazidi_PlMas
+ - String_ES_Religion_zikri_PlMas
+ - String_ES_Religion_zoroastrian_PlMas
+ - String_ES_Religion_zun_pagan_PlMas
+ - String_ES_Religion_zun_pagan_reformed_PlMas
+ - String_ES_FALLBACK_GetReligionMasPl
+# GetReligionFemenPl
+ - String_ES_Religion_aztec_PlFemen
+ - String_ES_Religion_aztec_reformed_PlFemen
+ - String_ES_Religion_baltic_pagan_PlFemen
+ - String_ES_Religion_baltic_pagan_reformed_PlFemen
+ - String_ES_Religion_bogomilist_PlFemen
+ - String_ES_Religion_bon_PlFemen
+ - String_ES_Religion_buddhist_PlFemen
+ - String_ES_Religion_cathar_PlFemen
+ - String_ES_Religion_catholic_PlFemen
+ - String_ES_Religion_druze_PlFemen
+ - String_ES_Religion_finnish_pagan_PlFemen
+ - String_ES_Religion_finnish_pagan_reformed_PlFemen
+ - String_ES_Religion_fraticelli_PlFemen
+ - String_ES_Religion_hellenic_pagan_PlFemen
+ - String_ES_Religion_hindu_PlFemen
+ - String_ES_Religion_hurufi_PlFemen
+ - String_ES_Religion_ibadi_PlFemen
+ - String_ES_Religion_iconoclast_PlFemen
+ - String_ES_Religion_jain_PlFemen
+ - String_ES_Religion_jewish_PlFemen
+ - String_ES_Religion_karaite_PlFemen
+ - String_ES_Religion_kharijite_PlFemen
+ - String_ES_Religion_khurmazta_PlFemen
+ - String_ES_Religion_lollard_PlFemen
+ - String_ES_Religion_manichean_PlFemen
+ - String_ES_Religion_mazdaki_PlFemen
+ - String_ES_Religion_messalian_PlFemen
+ - String_ES_Religion_miaphysite_PlFemen
+ - String_ES_Religion_monophysite_PlFemen
+ - String_ES_Religion_monothelite_PlFemen
+ - String_ES_Religion_nestorian_PlFemen
+ - String_ES_Religion_norse_pagan_PlFemen
+ - String_ES_Religion_norse_pagan_reformed_PlFemen
+ - String_ES_Religion_orthodox_PlFemen
+ - String_ES_Religion_pagan_PlFemen
+ - String_ES_Religion_paulician_PlFemen
+ - String_ES_Religion_samaritan_PlFemen
+ - String_ES_Religion_shiite_PlFemen
+ - String_ES_Religion_slavic_pagan_PlFemen
+ - String_ES_Religion_slavic_pagan_reformed_PlFemen
+ - String_ES_Religion_sunni_PlFemen
+ - String_ES_Religion_taoist_PlFemen
+ - String_ES_Religion_tengri_pagan_PlFemen
+ - String_ES_Religion_tengri_pagan_reformed_PlFemen
+ - String_ES_Religion_waldensian_PlFemen
+ - String_ES_Religion_west_african_pagan_PlFemen
+ - String_ES_Religion_west_african_pagan_reformed_PlFemen
+ - String_ES_Religion_yazidi_PlFemen
+ - String_ES_Religion_zikri_PlFemen
+ - String_ES_Religion_zoroastrian_PlFemen
+ - String_ES_Religion_zun_pagan_PlFemen
+ - String_ES_Religion_zun_pagan_reformed_PlFemen
+ - String_ES_FALLBACK_GetReligionFemenPl
+# GetReligionMas
+ - String_ES_Religion_aztec_Mas
+ - String_ES_Religion_aztec_reformed_Mas
+ - String_ES_Religion_baltic_pagan_Mas
+ - String_ES_Religion_baltic_pagan_reformed_Mas
+ - String_ES_Religion_bogomilist_Mas
+ - String_ES_Religion_bon_Mas
+ - String_ES_Religion_buddhist_Mas
+ - String_ES_Religion_cathar_Mas
+ - String_ES_Religion_catholic_Mas
+ - String_ES_Religion_druze_Mas
+ - String_ES_Religion_finnish_pagan_Mas
+ - String_ES_Religion_finnish_pagan_reformed_Mas
+ - String_ES_Religion_fraticelli_Mas
+ - String_ES_Religion_hellenic_pagan_Mas
+ - String_ES_Religion_hindu_Mas
+ - String_ES_Religion_hurufi_Mas
+ - String_ES_Religion_ibadi_Mas
+ - String_ES_Religion_iconoclast_Mas
+ - String_ES_Religion_jain_Mas
+ - String_ES_Religion_jewish_Mas
+ - String_ES_Religion_karaite_Mas
+ - String_ES_Religion_kharijite_Mas
+ - String_ES_Religion_khurmazta_Mas
+ - String_ES_Religion_lollard_Mas
+ - String_ES_Religion_manichean_Mas
+ - String_ES_Religion_mazdaki_Mas
+ - String_ES_Religion_messalian_Mas
+ - String_ES_Religion_miaphysite_Mas
+ - String_ES_Religion_monophysite_Mas
+ - String_ES_Religion_monothelite_Mas
+ - String_ES_Religion_nestorian_Mas
+ - String_ES_Religion_norse_pagan_Mas
+ - String_ES_Religion_norse_pagan_reformed_Mas
+ - String_ES_Religion_orthodox_Mas
+ - String_ES_Religion_pagan_Mas
+ - String_ES_Religion_paulician_Mas
+ - String_ES_Religion_samaritan_Mas
+ - String_ES_Religion_shiite_Mas
+ - String_ES_Religion_slavic_pagan_Mas
+ - String_ES_Religion_slavic_pagan_reformed_Mas
+ - String_ES_Religion_sunni_Mas
+ - String_ES_Religion_taoist_Mas
+ - String_ES_Religion_tengri_pagan_Mas
+ - String_ES_Religion_tengri_pagan_reformed_Mas
+ - String_ES_Religion_waldensian_Mas
+ - String_ES_Religion_west_african_pagan_Mas
+ - String_ES_Religion_west_african_pagan_reformed_Mas
+ - String_ES_Religion_yazidi_Mas
+ - String_ES_Religion_zikri_Mas
+ - String_ES_Religion_zoroastrian_Mas
+ - String_ES_Religion_zun_pagan_Mas
+ - String_ES_Religion_zun_pagan_reformed_Mas
+ - String_ES_FALLBACK_GetReligionMas
+# GetEvilGodDelDelaDelos
+ - String_ES_FALLBACK_GetEvilGodDelDelaDelos
+ - String_ES_GetEvilGodDeDel_TLAZOLTEOTL
+ - String_ES_GetEvilGodDeDel_TLAZOLTEOTL
+ - String_ES_GetEvilGodDeDel_VELNIAS
+ - String_ES_GetEvilGodDeDel_VELNIAS
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_MARA
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_TUONI
+ - String_ES_GetEvilGodDeDel_TUONI
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_PLUTO
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_SATAN
+ - String_ES_GetEvilGodDeDel_SATAN
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_AHRIMAN
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_AHRIMAN
+ - String_ES_GetEvilGodDeDel_AHRIMAN
+ - String_ES_GetEvilGodDeDel_THE_DEMIURGE
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_LOKI
+ - String_ES_GetEvilGodDeDel_LOKI
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_SATAN
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_GOD_VELES
+ - String_ES_GetEvilGodDeDel_GOD_VELES
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_KING_YAN
+ - String_ES_GetEvilGodDeDel_ERLIK
+ - String_ES_GetEvilGodDeDel_ERLIK
+ - String_ES_GetEvilGodDeDel_THE_DEVIL
+ - String_ES_GetEvilGodDeDel_IBLIS
+ - String_ES_GetEvilGodDeDel_AHRIMAN
+# GetEvilGodDelaDelos
+ - String_ES_FALLBACK_GetEvilGodDelaDelos
+ - String_ES_GetEvilGodDelaDelos_GOD_THE_EVIL_ONES
+ - String_ES_GetEvilGodDelaDelos_THE_VINAYAKAS
+ - String_ES_GetEvilGodDelaDelos_THE_PUNISHERS
+ - String_ES_GetEvilGodDelaDelos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodDelaDelos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodDelaDelos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodDelaDelos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodDelaDelos_THE_DARKNESS
+ - String_ES_GetEvilGodDelaDelos_THE_DARKNESS
+# GetEvilGodLaLos
+ - String_ES_FALLBACK_GetEvilGodLaLos
+ - String_ES_GetEvilGodLaLos_GOD_THE_EVIL_ONES
+ - String_ES_GetEvilGodLaLos_THE_VINAYAKAS
+ - String_ES_GetEvilGodLaLos_THE_PUNISHERS
+ - String_ES_GetEvilGodLaLos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodLaLos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodLaLos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodLaLos_THE_DARK_SPIRITS
+ - String_ES_GetEvilGodLaLos_THE_DARKNESS
+ - String_ES_GetEvilGodLaLos_THE_DARKNESS
+# GetCultureMas
+ - String_ES_FALLBACK_GetCultureMas
+ - String_ES_Culture_afghan_Mas
+ - String_ES_Culture_alan_Mas
+ - String_ES_Culture_andalusian_arabic_Mas
+ - String_ES_Culture_armenian_Mas
+ - String_ES_Culture_ashkenazi_Mas
+ - String_ES_Culture_assamese_Mas
+ - String_ES_Culture_assyrian_Mas
+ - String_ES_Culture_avar_Mas
+ - String_ES_Culture_baloch_Mas
+ - String_ES_Culture_basque_Mas
+ - String_ES_Culture_bear_Mas
+ - String_ES_Culture_bedouin_arabic_Mas
+ - String_ES_Culture_bengali_Mas
+ - String_ES_Culture_bodpa_Mas
+ - String_ES_Culture_bohemian_Mas
+ - String_ES_Culture_bolghar_Mas
+ - String_ES_Culture_breton_Mas
+ - String_ES_Culture_bulgarian_Mas
+ - String_ES_Culture_castillan_Mas
+ - String_ES_Culture_cat_Mas
+ - String_ES_Culture_catalan_Mas
+ - String_ES_Culture_croatian_Mas
+ - String_ES_Culture_cuman_Mas
+ - String_ES_Culture_danish_Mas
+ - String_ES_Culture_dutch_Mas
+ - String_ES_Culture_egyptian_arabic_Mas
+ - String_ES_Culture_english_Mas
+ - String_ES_Culture_ethiopian_Mas
+ - String_ES_Culture_finnish_Mas
+ - String_ES_Culture_frankish_Mas
+ - String_ES_Culture_frisian_Mas
+ - String_ES_Culture_georgian_Mas
+ - String_ES_Culture_german_Mas
+ - String_ES_Culture_greek_Mas
+ - String_ES_Culture_gujurati_Mas
+ - String_ES_Culture_han_Mas
+ - String_ES_Culture_hindustani_Mas
+ - String_ES_Culture_horse_Mas
+ - String_ES_Culture_hungarian_Mas
+ - String_ES_Culture_ilmenian_Mas
+ - String_ES_Culture_irish_Mas
+ - String_ES_Culture_italian_Mas
+ - String_ES_Culture_jurchen_Mas
+ - String_ES_Culture_kannada_Mas
+ - String_ES_Culture_karluk_Mas
+ - String_ES_Culture_khanty_Mas
+ - String_ES_Culture_khazar_Mas
+ - String_ES_Culture_khitan_Mas
+ - String_ES_Culture_kirghiz_Mas
+ - String_ES_Culture_komi_Mas
+ - String_ES_Culture_kurdish_Mas
+ - String_ES_Culture_lappish_Mas
+ - String_ES_Culture_lettigallish_Mas
+ - String_ES_Culture_levantine_arabic_Mas
+ - String_ES_Culture_lithuanian_Mas
+ - String_ES_Culture_lombard_Mas
+ - String_ES_Culture_maghreb_arabic_Mas
+ - String_ES_Culture_manden_Mas
+ - String_ES_Culture_marathi_Mas
+ - String_ES_Culture_mongol_Mas
+ - String_ES_Culture_mordvin_Mas
+ - String_ES_Culture_nahuatl_Mas
+ - String_ES_Culture_nepali_Mas
+ - String_ES_Culture_norman_Mas
+ - String_ES_Culture_norse_Mas
+ - String_ES_Culture_norwegian_Mas
+ - String_ES_Culture_nubian_Mas
+ - String_ES_Culture_occitan_Mas
+ - String_ES_Culture_old_frankish_Mas
+ - String_ES_Culture_old_saxon_Mas
+ - String_ES_Culture_oriya_Mas
+ - String_ES_Culture_panjabi_Mas
+ - String_ES_Culture_pecheneg_Mas
+ - String_ES_Culture_persian_Mas
+ - String_ES_Culture_pictish_Mas
+ - String_ES_Culture_polish_Mas
+ - String_ES_Culture_pommeranian_Mas
+ - String_ES_Culture_portuguese_Mas
+ - String_ES_Culture_prussian_Mas
+ - String_ES_Culture_rajput_Mas
+ - String_ES_Culture_roman_Mas
+ - String_ES_Culture_romanian_Mas
+ - String_ES_Culture_russian_Mas
+ - String_ES_Culture_saka_Mas
+ - String_ES_Culture_samoyed_Mas
+ - String_ES_Culture_saxon_Mas
+ - String_ES_Culture_scottish_Mas
+ - String_ES_Culture_sephardi_Mas
+ - String_ES_Culture_serbian_Mas
+ - String_ES_Culture_severian_Mas
+ - String_ES_Culture_sindhi_Mas
+ - String_ES_Culture_sinhala_Mas
+ - String_ES_Culture_sogdian_Mas
+ - String_ES_Culture_somali_Mas
+ - String_ES_Culture_suebi_Mas
+ - String_ES_Culture_sumpa_Mas
+ - String_ES_Culture_swedish_Mas
+ - String_ES_Culture_tamil_Mas
+ - String_ES_Culture_tangut_Mas
+ - String_ES_Culture_telugu_Mas
+ - String_ES_Culture_tocharian_Mas
+ - String_ES_Culture_turkish_Mas
+ - String_ES_Culture_ugricbaltic_Mas
+ - String_ES_Culture_uyghur_Mas
+ - String_ES_Culture_visigothic_Mas
+ - String_ES_Culture_volhynian_Mas
+ - String_ES_Culture_welsh_Mas
+ - String_ES_Culture_zhangzhung_Mas
+# GetCultureFemen
+ - String_ES_FALLBACK_GetCultureFemen
+ - String_ES_Culture_afghan_Femen
+ - String_ES_Culture_alan_Femen
+ - String_ES_Culture_andalusian_arabic_Femen
+ - String_ES_Culture_armenian_Femen
+ - String_ES_Culture_ashkenazi_Femen
+ - String_ES_Culture_assamese_Femen
+ - String_ES_Culture_assyrian_Femen
+ - String_ES_Culture_avar_Femen
+ - String_ES_Culture_baloch_Femen
+ - String_ES_Culture_basque_Femen
+ - String_ES_Culture_bear_Femen
+ - String_ES_Culture_bedouin_arabic_Femen
+ - String_ES_Culture_bengali_Femen
+ - String_ES_Culture_bodpa_Femen
+ - String_ES_Culture_bohemian_Femen
+ - String_ES_Culture_bolghar_Femen
+ - String_ES_Culture_breton_Femen
+ - String_ES_Culture_bulgarian_Femen
+ - String_ES_Culture_castillan_Femen
+ - String_ES_Culture_cat_Femen
+ - String_ES_Culture_catalan_Femen
+ - String_ES_Culture_croatian_Femen
+ - String_ES_Culture_cuman_Femen
+ - String_ES_Culture_danish_Femen
+ - String_ES_Culture_dutch_Femen
+ - String_ES_Culture_egyptian_arabic_Femen
+ - String_ES_Culture_english_Femen
+ - String_ES_Culture_ethiopian_Femen
+ - String_ES_Culture_finnish_Femen
+ - String_ES_Culture_frankish_Femen
+ - String_ES_Culture_frisian_Femen
+ - String_ES_Culture_georgian_Femen
+ - String_ES_Culture_german_Femen
+ - String_ES_Culture_greek_Femen
+ - String_ES_Culture_gujurati_Femen
+ - String_ES_Culture_han_Femen
+ - String_ES_Culture_hindustani_Femen
+ - String_ES_Culture_horse_Femen
+ - String_ES_Culture_hungarian_Femen
+ - String_ES_Culture_ilmenian_Femen
+ - String_ES_Culture_irish_Femen
+ - String_ES_Culture_italian_Femen
+ - String_ES_Culture_jurchen_Femen
+ - String_ES_Culture_kannada_Femen
+ - String_ES_Culture_karluk_Femen
+ - String_ES_Culture_khanty_Femen
+ - String_ES_Culture_khazar_Femen
+ - String_ES_Culture_khitan_Femen
+ - String_ES_Culture_kirghiz_Femen
+ - String_ES_Culture_komi_Femen
+ - String_ES_Culture_kurdish_Femen
+ - String_ES_Culture_lappish_Femen
+ - String_ES_Culture_lettigallish_Femen
+ - String_ES_Culture_levantine_arabic_Femen
+ - String_ES_Culture_lithuanian_Femen
+ - String_ES_Culture_lombard_Femen
+ - String_ES_Culture_maghreb_arabic_Femen
+ - String_ES_Culture_manden_Femen
+ - String_ES_Culture_marathi_Femen
+ - String_ES_Culture_mongol_Femen
+ - String_ES_Culture_mordvin_Femen
+ - String_ES_Culture_nahuatl_Femen
+ - String_ES_Culture_nepali_Femen
+ - String_ES_Culture_norman_Femen
+ - String_ES_Culture_norse_Femen
+ - String_ES_Culture_norwegian_Femen
+ - String_ES_Culture_nubian_Femen
+ - String_ES_Culture_occitan_Femen
+ - String_ES_Culture_old_frankish_Femen
+ - String_ES_Culture_old_saxon_Femen
+ - String_ES_Culture_oriya_Femen
+ - String_ES_Culture_panjabi_Femen
+ - String_ES_Culture_pecheneg_Femen
+ - String_ES_Culture_persian_Femen
+ - String_ES_Culture_pictish_Femen
+ - String_ES_Culture_polish_Femen
+ - String_ES_Culture_pommeranian_Femen
+ - String_ES_Culture_portuguese_Femen
+ - String_ES_Culture_prussian_Femen
+ - String_ES_Culture_rajput_Femen
+ - String_ES_Culture_roman_Femen
+ - String_ES_Culture_romanian_Femen
+ - String_ES_Culture_russian_Femen
+ - String_ES_Culture_saka_Femen
+ - String_ES_Culture_samoyed_Femen
+ - String_ES_Culture_saxon_Femen
+ - String_ES_Culture_scottish_Femen
+ - String_ES_Culture_sephardi_Femen
+ - String_ES_Culture_serbian_Femen
+ - String_ES_Culture_severian_Femen
+ - String_ES_Culture_sindhi_Femen
+ - String_ES_Culture_sinhala_Femen
+ - String_ES_Culture_sogdian_Femen
+ - String_ES_Culture_somali_Femen
+ - String_ES_Culture_suebi_Femen
+ - String_ES_Culture_sumpa_Femen
+ - String_ES_Culture_swedish_Femen
+ - String_ES_Culture_tamil_Femen
+ - String_ES_Culture_tangut_Femen
+ - String_ES_Culture_telugu_Femen
+ - String_ES_Culture_tocharian_Femen
+ - String_ES_Culture_turkish_Femen
+ - String_ES_Culture_ugricbaltic_Femen
+ - String_ES_Culture_uyghur_Femen
+ - String_ES_Culture_visigothic_Femen
+ - String_ES_Culture_volhynian_Femen
+ - String_ES_Culture_welsh_Femen
+ - String_ES_Culture_zhangzhung_Femen
+# GetCulturePlFemen
+ - String_ES_FALLBACK_GetCulturePlFemen
+ - String_ES_Culture_afghan_PlFemen
+ - String_ES_Culture_alan_PlFemen
+ - String_ES_Culture_andalusian_arabic_PlFemen
+ - String_ES_Culture_armenian_PlFemen
+ - String_ES_Culture_ashkenazi_PlFemen
+ - String_ES_Culture_assamese_PlFemen
+ - String_ES_Culture_assyrian_PlFemen
+ - String_ES_Culture_avar_PlFemen
+ - String_ES_Culture_baloch_PlFemen
+ - String_ES_Culture_basque_PlFemen
+ - String_ES_Culture_bear_PlFemen
+ - String_ES_Culture_bedouin_arabic_PlFemen
+ - String_ES_Culture_bengali_PlFemen
+ - String_ES_Culture_bodpa_PlFemen
+ - String_ES_Culture_bohemian_PlFemen
+ - String_ES_Culture_bolghar_PlFemen
+ - String_ES_Culture_breton_PlFemen
+ - String_ES_Culture_bulgarian_PlFemen
+ - String_ES_Culture_castillan_PlFemen
+ - String_ES_Culture_cat_PlFemen
+ - String_ES_Culture_catalan_PlFemen
+ - String_ES_Culture_croatian_PlFemen
+ - String_ES_Culture_cuman_PlFemen
+ - String_ES_Culture_danish_PlFemen
+ - String_ES_Culture_dutch_PlFemen
+ - String_ES_Culture_egyptian_arabic_PlFemen
+ - String_ES_Culture_english_PlFemen
+ - String_ES_Culture_ethiopian_PlFemen
+ - String_ES_Culture_finnish_PlFemen
+ - String_ES_Culture_frankish_PlFemen
+ - String_ES_Culture_frisian_PlFemen
+ - String_ES_Culture_georgian_PlFemen
+ - String_ES_Culture_german_PlFemen
+ - String_ES_Culture_greek_PlFemen
+ - String_ES_Culture_gujurati_PlFemen
+ - String_ES_Culture_han_PlFemen
+ - String_ES_Culture_hindustani_PlFemen
+ - String_ES_Culture_horse_PlFemen
+ - String_ES_Culture_hungarian_PlFemen
+ - String_ES_Culture_ilmenian_PlFemen
+ - String_ES_Culture_irish_PlFemen
+ - String_ES_Culture_italian_PlFemen
+ - String_ES_Culture_jurchen_PlFemen
+ - String_ES_Culture_kannada_PlFemen
+ - String_ES_Culture_karluk_PlFemen
+ - String_ES_Culture_khanty_PlFemen
+ - String_ES_Culture_khazar_PlFemen
+ - String_ES_Culture_khitan_PlFemen
+ - String_ES_Culture_kirghiz_PlFemen
+ - String_ES_Culture_komi_PlFemen
+ - String_ES_Culture_kurdish_PlFemen
+ - String_ES_Culture_lappish_PlFemen
+ - String_ES_Culture_lettigallish_PlFemen
+ - String_ES_Culture_levantine_arabic_PlFemen
+ - String_ES_Culture_lithuanian_PlFemen
+ - String_ES_Culture_lombard_PlFemen
+ - String_ES_Culture_maghreb_arabic_PlFemen
+ - String_ES_Culture_manden_PlFemen
+ - String_ES_Culture_marathi_PlFemen
+ - String_ES_Culture_mongol_PlFemen
+ - String_ES_Culture_mordvin_PlFemen
+ - String_ES_Culture_nahuatl_PlFemen
+ - String_ES_Culture_nepali_PlFemen
+ - String_ES_Culture_norman_PlFemen
+ - String_ES_Culture_norse_PlFemen
+ - String_ES_Culture_norwegian_PlFemen
+ - String_ES_Culture_nubian_PlFemen
+ - String_ES_Culture_occitan_PlFemen
+ - String_ES_Culture_old_frankish_PlFemen
+ - String_ES_Culture_old_saxon_PlFemen
+ - String_ES_Culture_oriya_PlFemen
+ - String_ES_Culture_panjabi_PlFemen
+ - String_ES_Culture_pecheneg_PlFemen
+ - String_ES_Culture_persian_PlFemen
+ - String_ES_Culture_pictish_PlFemen
+ - String_ES_Culture_polish_PlFemen
+ - String_ES_Culture_pommeranian_PlFemen
+ - String_ES_Culture_portuguese_PlFemen
+ - String_ES_Culture_prussian_PlFemen
+ - String_ES_Culture_rajput_PlFemen
+ - String_ES_Culture_roman_PlFemen
+ - String_ES_Culture_romanian_PlFemen
+ - String_ES_Culture_russian_PlFemen
+ - String_ES_Culture_saka_PlFemen
+ - String_ES_Culture_samoyed_PlFemen
+ - String_ES_Culture_saxon_PlFemen
+ - String_ES_Culture_scottish_PlFemen
+ - String_ES_Culture_sephardi_PlFemen
+ - String_ES_Culture_serbian_PlFemen
+ - String_ES_Culture_severian_PlFemen
+ - String_ES_Culture_sindhi_PlFemen
+ - String_ES_Culture_sinhala_PlFemen
+ - String_ES_Culture_sogdian_PlFemen
+ - String_ES_Culture_somali_PlFemen
+ - String_ES_Culture_suebi_PlFemen
+ - String_ES_Culture_sumpa_PlFemen
+ - String_ES_Culture_swedish_PlFemen
+ - String_ES_Culture_tamil_PlFemen
+ - String_ES_Culture_tangut_PlFemen
+ - String_ES_Culture_telugu_PlFemen
+ - String_ES_Culture_tocharian_PlFemen
+ - String_ES_Culture_turkish_PlFemen
+ - String_ES_Culture_ugricbaltic_PlFemen
+ - String_ES_Culture_uyghur_PlFemen
+ - String_ES_Culture_visigothic_PlFemen
+ - String_ES_Culture_volhynian_PlFemen
+ - String_ES_Culture_welsh_PlFemen
+ - String_ES_Culture_zhangzhung_PlFemen
+# GetCulturePlMas
+ - String_ES_FALLBACK_GetCulturePlMas
+ - String_ES_Culture_afghan_PlMas
+ - String_ES_Culture_alan_PlMas
+ - String_ES_Culture_andalusian_arabic_PlMas
+ - String_ES_Culture_armenian_PlMas
+ - String_ES_Culture_ashkenazi_PlMas
+ - String_ES_Culture_assamese_PlMas
+ - String_ES_Culture_assyrian_Mas
+ - String_ES_Culture_avar_PlMas
+ - String_ES_Culture_baloch_PlMas
+ - String_ES_Culture_basque_PlMas
+ - String_ES_Culture_basque_PlMas
+ - String_ES_Culture_bedouin_arabic_PlMas
+ - String_ES_Culture_bengali_PlMas
+ - String_ES_Culture_bodpa_PlMas
+ - String_ES_Culture_bohemian_PlMas
+ - String_ES_Culture_bolghar_PlMas
+ - String_ES_Culture_breton_PlMas
+ - String_ES_Culture_bulgarian_PlMas
+ - String_ES_Culture_castillan_PlMas
+ - String_ES_Culture_cat_PlMas
+ - String_ES_Culture_catalan_PlMas
+ - String_ES_Culture_croatian_PlMas
+ - String_ES_Culture_cuman_PlMas
+ - String_ES_Culture_danish_PlMas
+ - String_ES_Culture_dutch_PlMas
+ - String_ES_Culture_egyptian_arabic_PlMas
+ - String_ES_Culture_english_PlMas
+ - String_ES_Culture_ethiopian_PlMas
+ - String_ES_Culture_finnish_PlMas
+ - String_ES_Culture_frankish_PlMas
+ - String_ES_Culture_frisian_PlMas
+ - String_ES_Culture_georgian_PlMas
+ - String_ES_Culture_german_PlMas
+ - String_ES_Culture_greek_PlMas
+ - String_ES_Culture_gujurati_PlMas
+ - String_ES_Culture_han_PlMas
+ - String_ES_Culture_hindustani_PlMas
+ - String_ES_Culture_horse_PlMas
+ - String_ES_Culture_hungarian_PlMas
+ - String_ES_Culture_ilmenian_PlMas
+ - String_ES_Culture_irish_PlMas
+ - String_ES_Culture_italian_PlMas
+ - String_ES_Culture_jurchen_PlMas
+ - String_ES_Culture_kannada_PlMas
+ - String_ES_Culture_karluk_PlMas
+ - String_ES_Culture_khanty_PlMas
+ - String_ES_Culture_khazar_PlMas
+ - String_ES_Culture_khitan_PlMas
+ - String_ES_Culture_kirghiz_PlMas
+ - String_ES_Culture_komi_PlMas
+ - String_ES_Culture_kurdish_PlMas
+ - String_ES_Culture_lappish_PlMas
+ - String_ES_Culture_lettigallish_PlMas
+ - String_ES_Culture_levantine_arabic_PlMas
+ - String_ES_Culture_lithuanian_PlMas
+ - String_ES_Culture_lombard_PlMas
+ - String_ES_Culture_maghreb_arabic_PlMas
+ - String_ES_Culture_manden_PlMas
+ - String_ES_Culture_marathi_PlMas
+ - String_ES_Culture_mongol_PlMas
+ - String_ES_Culture_mordvin_PlMas
+ - String_ES_Culture_nahuatl_PlMas
+ - String_ES_Culture_nepali_PlMas
+ - String_ES_Culture_norman_PlMas
+ - String_ES_Culture_norse_PlMas
+ - String_ES_Culture_norwegian_PlMas
+ - String_ES_Culture_nubian_PlMas
+ - String_ES_Culture_occitan_PlMas
+ - String_ES_Culture_old_frankish_PlMas
+ - String_ES_Culture_old_saxon_PlMas
+ - String_ES_Culture_oriya_PlMas
+ - String_ES_Culture_panjabi_PlMas
+ - String_ES_Culture_pecheneg_PlMas
+ - String_ES_Culture_persian_PlMas
+ - String_ES_Culture_pictish_PlMas
+ - String_ES_Culture_polish_PlMas
+ - String_ES_Culture_pommeranian_PlMas
+ - String_ES_Culture_portuguese_PlMas
+ - String_ES_Culture_prussian_PlMas
+ - String_ES_Culture_rajput_PlMas
+ - String_ES_Culture_roman_PlMas
+ - String_ES_Culture_romanian_PlMas
+ - String_ES_Culture_russian_PlMas
+ - String_ES_Culture_saka_PlMas
+ - String_ES_Culture_samoyed_PlMas
+ - String_ES_Culture_saxon_PlMas
+ - String_ES_Culture_scottish_PlMas
+ - String_ES_Culture_sephardi_PlMas
+ - String_ES_Culture_serbian_PlMas
+ - String_ES_Culture_severian_PlMas
+ - String_ES_Culture_sindhi_PlMas
+ - String_ES_Culture_sinhala_PlMas
+ - String_ES_Culture_sogdian_PlMas
+ - String_ES_Culture_somali_PlMas
+ - String_ES_Culture_suebi_PlMas
+ - String_ES_Culture_sumpa_PlMas
+ - String_ES_Culture_swedish_PlMas
+ - String_ES_Culture_tamil_PlMas
+ - String_ES_Culture_tangut_PlMas
+ - String_ES_Culture_telugu_PlMas
+ - String_ES_Culture_tocharian_PlMas
+ - String_ES_Culture_turkish_PlMas
+ - String_ES_Culture_ugricbaltic_PlMas
+ - String_ES_Culture_uyghur_PlMas
+ - String_ES_Culture_visigothic_PlMas
+ - String_ES_Culture_volhynian_PlMas
+ - String_ES_Culture_welsh_PlMas
+ - String_ES_Culture_zhangzhung_PlMas
+# GovernmentMas
+ - String_ES_FALLBACK_GetGovernmentMas
+ - String_ES_GovernmentMas_chinese_imperial_government
+ - String_ES_GovernmentMas_confucian_bureaucracy
+ - String_ES_GovernmentMas_feudal_government
+ - String_ES_GovernmentMas_merchant_republic_government
+ - String_ES_GovernmentMas_muslim_government
+ - String_ES_GovernmentMas_nomadic_government
+ - String_ES_GovernmentMas_republic_government
+ - String_ES_GovernmentMas_theocracy_government
+ - String_ES_GovernmentMas_theocratic_feudal_government
+ - String_ES_GovernmentMas_tribal_government
+# GetGovernmentElLaCap
+ - String_ES_FALLBACK_GetGovernmentElLaCap
+ - String_ES_GovernmentElLaCap_chinese_imperial_government
+ - String_ES_GovernmentElLaCap_confucian_bureaucracy
+ - String_ES_GovernmentElLaCap_feudal_government
+ - String_ES_GovernmentElLaCap_merchant_republic_government
+ - String_ES_GovernmentElLaCap_muslim_government
+ - String_ES_GovernmentElLaCap_nomadic_government
+ - String_ES_GovernmentElLaCap_republic_government
+ - String_ES_GovernmentElLaCap_theocracy_government
+ - String_ES_GovernmentElLaCap_theocratic_feudal_government
+ - String_ES_GovernmentElLaCap_tribal_government
+# GetCapitalHoldingDelDela
+ - String_ES_FALLBACK_GetCapitalHoldingDelDela
+ - String_ES_GetHoldingDelDela_Castle_1
+ - String_ES_GetHoldingDelDela_Castle_2
+ - String_ES_GetHoldingDelDela_Castle_3
+ - String_ES_GetHoldingDelDela_Temple_1
+ - String_ES_GetHoldingDelDela_Nomad_1
+ - String_ES_GetHoldingDelDela_Nomad_2
+ - String_ES_GetHoldingDelDela_Nomad_3
+ - String_ES_GetHoldingDelDela_Tribal_1
+ - String_ES_GetHoldingDelDela_Tribal_2
+ - String_ES_GetHoldingDelDela_Tribal_3
+ - String_ES_GetHoldingDelDela_City_1
+ - String_ES_GetHoldingDelDela_City_2
+ - String_ES_GetHoldingDelDela_City_3
+ - String_ES_GetHoldingDelDela_Fallback_1
+# GetCapitalHoldingAlAla
+ - String_ES_FALLBACK_GetCapitalHoldingAlAla
+ - String_ES_GetHoldingAlAla_Castle_1
+ - String_ES_GetHoldingAlAla_Castle_2
+ - String_ES_GetHoldingAlAla_Castle_3
+ - String_ES_GetHoldingAlAla_Temple_1
+ - String_ES_GetHoldingAlAla_Nomad_1
+ - String_ES_GetHoldingAlAla_Nomad_2
+ - String_ES_GetHoldingAlAla_Nomad_3
+ - String_ES_GetHoldingAlAla_Tribal_1
+ - String_ES_GetHoldingAlAla_Tribal_2
+ - String_ES_GetHoldingAlAla_Tribal_3
+ - String_ES_GetHoldingAlAla_City_1
+ - String_ES_GetHoldingAlAla_City_2
+ - String_ES_GetHoldingAlAla_City_3
+ - String_ES_GetHoldingAlAla_Fallback_1
+# GetHoldingDelDela
+ - String_ES_FALLBACK_GetHoldingDelDela
+ - String_ES_GetHoldingDelDela_Castle_1
+ - String_ES_GetHoldingDelDela_Castle_2
+ - String_ES_GetHoldingDelDela_Castle_3
+ - String_ES_GetHoldingDelDela_Temple_1
+ - String_ES_GetHoldingDelDela_Nomad_1
+ - String_ES_GetHoldingDelDela_Nomad_2
+ - String_ES_GetHoldingDelDela_Nomad_3
+ - String_ES_GetHoldingDelDela_Tribal_1
+ - String_ES_GetHoldingDelDela_Tribal_2
+ - String_ES_GetHoldingDelDela_Tribal_3
+ - String_ES_GetHoldingDelDela_City_1
+ - String_ES_GetHoldingDelDela_City_2
+ - String_ES_GetHoldingDelDela_City_3
+ - String_ES_GetHoldingDelDela_settlement
+# GetHouseOfWorshipDelDela
+ - String_ES_FALLBACK_GetHouseOfWorshipDelDela
+ - String_ES_GetHouseOfWorshipDelDela_Christian
+ - String_ES_GetHouseOfWorshipDelDela_Muslim
+ - String_ES_GetHouseOfWorshipDelDela_Pagan
+ - String_ES_GetHouseOfWorshipDelDela_Zoroastrian
+ - String_ES_GetHouseOfWorshipDelDela_Jewish
+ - String_ES_GetHouseOfWorshipDelDela_Hindu
+ - String_ES_GetHouseOfWorshipDelDela_Buddhist
+ - String_ES_GetHouseOfWorshipDelDela_Jain
+ - String_ES_GetHouseOfWorshipDelDela_Taoist
+# GetHouseOfWorshipUnUna
+ - String_ES_FALLBACK_GetHouseOfWorshipUnUna
+ - String_ES_GetHouseOfWorshipUnUna_Christian
+ - String_ES_GetHouseOfWorshipUnUna_Muslim
+ - String_ES_GetHouseOfWorshipUnUna_Pagan
+ - String_ES_GetHouseOfWorshipUnUna_Zoroastrian
+ - String_ES_GetHouseOfWorshipUnUna_Jewish
+ - String_ES_GetHouseOfWorshipUnUna_Hindu
+ - String_ES_GetHouseOfWorshipUnUna_Buddhist
+ - String_ES_GetHouseOfWorshipUnUna_Jain
+ - String_ES_GetHouseOfWorshipUnUna_Taoist
+# GetReligiousPersonMasFemen
+ - String_ES_FALLBACK_GetReligiousPersonMasFemen
+ - String_ES_Religion_catholic_Mas
+ - String_ES_ReligionGroups_christian_Mas
+ - String_ES_ReligionGroups_muslim_Mas
+ - String_ES_ReligionGroups_jewish_group_Mas
+ - String_ES_ReligionGroups_zoroastrian_group_Mas
+ - String_ES_Religion_buddhist_Mas
+ - String_ES_Religion_jain_Mas
+ - String_ES_Religion_hindu_Mas
+ - String_ES_Religion_taoist_Mas
+ - String_ES_Religion_norse_pagan_Mas
+ - String_ES_Religion_slavic_pagan_Mas
+ - String_ES_Religion_baltic_pagan_Mas
+ - String_ES_Religion_finnish_pagan_Mas
+ - String_ES_Religion_west_african_pagan_Mas
+ - String_ES_Religion_tengri_pagan_Mas
+ - String_ES_Religion_zun_pagan_Mas
+ - String_ES_Religion_catholic_Femen
+ - String_ES_ReligionGroups_christian_Femen
+ - String_ES_ReligionGroups_muslim_Femen
+ - String_ES_ReligionGroups_jewish_group_Femen
+ - String_ES_ReligionGroups_zoroastrian_group_Femen
+ - String_ES_Religion_buddhist_Femen
+ - String_ES_Religion_jain_Femen
+ - String_ES_Religion_hindu_Femen
+ - String_ES_Religion_taoist_Femen
+ - String_ES_Religion_norse_pagan_Femen
+ - String_ES_Religion_slavic_pagan_Femen
+ - String_ES_Religion_baltic_pagan_Femen
+ - String_ES_Religion_finnish_pagan_Femen
+ - String_ES_Religion_west_african_pagan_Femen
+ - String_ES_Religion_tengri_pagan_Femen
+ - String_ES_Religion_zun_pagan_Femen
+# GetTrueReligionScriptureNameDelDela
+ - String_ES_FALLBACK_GetTrueReligionScriptureNameDelDela
+ - String_ES_ScriptureDelDela_Bible
+ - String_ES_ScriptureDelDela_Asceticus
+ - String_ES_ScriptureDelDela_Koran
+ - String_ES_ScriptureDelDela_Book_Of_Illumination
+ - String_ES_ScriptureDelDela_Epistles_Of_Wisdom
+ - String_ES_ScriptureDelDela_Torah
+ - String_ES_ScriptureDelDela_Gathas
+ - String_ES_ScriptureDelDela_Great_Secret
+ - String_ES_ScriptureDelDela_Mahabharata
+ - String_ES_ScriptureDelDela_Buddhacavana
+ - String_ES_ScriptureDelDela_Mahabharata
+ - String_ES_ScriptureDelDela_Sagas
+ - String_ES_ScriptureDelDela_Legends
+ - String_ES_ScriptureDelDela_Gathas
+ - String_ES_ScriptureDelDela_MDODUS
+ - String_ES_ScriptureDelDela_TAO_TE_CHING
+# GetDWSettlementAlAla
+ - String_ES_FALLBACK_GetDWSettlementAlAla
+ - String_ES_town_AlAla
+ - String_ES_camp_AlAla
+# GetComplimentAdjectiveMasFemen
+ - String_ES_FALLBACK_GetComplimentAdjectiveMasFemen
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_CLEVER_Mas
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_ELOQUENT_Mas
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_THRIFTY_Mas
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_LEARNED_Mas
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_CLEVER_Femen
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_ELOQUENT_Femen
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_THRIFTY_Femen
+ - String_ES_GetComplimentAdjectiveMasFemen_COMPL_LEARNED_Femen
+# GetDWReasonToJoinAlterna
+ - String_ES_GetDWReasonToJoinAlterna_ill_lover
+ - String_ES_GetDWReasonToJoinAlterna_ill_spouse
+ - String_ES_GetDWReasonToJoinAlterna_ill_child
+ - String_ES_GetDWReasonToJoinAlterna_money_troubles
+ - String_ES_GetDWReasonToJoinAlterna_has_a_rival
+ - String_ES_GetDWReasonToJoinAlterna_illness
+ - String_ES_GetDWReasonToJoinAlterna_battle_luck
+ - String_ES_GetDWReasonToJoinAlterna_GetDWReasonToJoin_fallback
+# GetHouseElLa
+ - String_ES_longhouse_ella
+ - String_ES_pavillion_ella
+ - String_ES_palace_ella
+# GetHouseDelDela
+ - String_ES_longhouse_deldela
+ - String_ES_pavillion_deldela
+ - String_ES_palace_deldela
+# GetRealmDelDela
+ - String_ES_GetRealmDelDela_Empire
+ - String_ES_GetRealmDelDela_Kingdom
+ - String_ES_GetRealmDelDela_Duchy
+ - String_ES_GetRealmDelDela_County
+# GetVegetalIncapaz
+ - String_ES_GetVegetalIncapaz_male
+ - String_ES_GetVegetalIncapaz_female
+# GetPiojoPulga
+ - String_ES_GetPiojoPulga_male
+ - String_ES_GetPiojoPulga_female
+# GetIlElle
+ - String_FR_GetIlElle_male
+ - String_FR_GetIlElle_female
+# GetIlElleCap
+ - String_FR_GetIlElleCap_male
+ - String_FR_GetIlElleCap_female
+# GetIlElleOpp
+ - String_FR_GetIlElleOpp_male
+ - String_FR_GetIlElleOpp_female
+# GetIlElleCapOpp
+ - String_FR_GetIlElleCapOpp_male
+ - String_FR_GetIlElleCapOpp_female
+# GetLeLa
+ - String_FR_GetLeLa_male
+ - String_FR_GetLeLa_female
+# GetLeLaCap
+ - String_FR_GetLeLaCap_male
+ - String_FR_GetLeLaCap_female
+# GetLeLaOpp
+ - String_FR_GetLeLaOpp_male
+ - String_FR_GetLeLaOpp_female
+# GetLeLaCapOpp
+ - String_FR_GetLeLaCapOpp_male
+ - String_FR_GetLeLaCapOpp_female
+# GetLuiElle
+ - String_FR_GetLuiElle_male
+ - String_FR_GetLuiElle_female
+# GetLuiElleCap
+ - String_FR_GetLuiElleCap_male
+ - String_FR_GetLuiElleCap_female
+# GetLuiElleOpp
+ - String_FR_GetLuiElleOpp_male
+ - String_FR_GetLuiElleOpp_female
+# GetCeluiCelle
+ - String_FR_GetCeluiCelle_male
+ - String_FR_GetCeluiCelle_female
+# GetCeluiCelleCap
+ - String_FR_GetCeluiCelleCap_male
+ - String_FR_GetCeluiCelleCap_female
+# GetOnA
+ - String_FR_GetOnA_male
+ - String_FR_GetOnA_female
+# GetOnAOpp
+ - String_FR_GetOnAOpp_male
+ - String_FR_GetOnAOpp_female
+# GetErEre
+ - String_FR_GetErEre_male
+ - String_FR_GetErEre_female
+# GetErEreOpp
+ - String_FR_GetErEreOpp_male
+ - String_FR_GetErEreOpp_female
+# GetEEtte
+ - String_FR_GetEEtte_male
+ - String_FR_GetEEtte_female
+# GetEEtteOpp
+ - String_FR_GetEEtte_male
+ - String_FR_GetEEtte_female
+# GetEtEtte
+ - String_FR_GetEtEtte_male
+ - String_FR_GetEtEtte_female
+# GetXSe
+ - String_FR_GetXSe_male
+ - String_FR_GetXSe_female
+# GetLLle
+ - String_FR_GetLLle_male
+ - String_FR_GetLLle_female
+# GetEurRice
+ - String_FR_GetEurRice_male
+ - String_FR_GetEurRice_female
+# GetEurRiceOpp
+ - String_FR_GetEurRiceOpp_male
+ - String_FR_GetEurRiceOpp_female
+# GetXCe
+ - String_FR_GetXCe_male
+ - String_FR_GetXCe_female
+# GetNNne
+ - String_FR_GetNNne_male
+ - String_FR_GetNNne_female
+# GetRSe
+ - String_FR_GetRSe_male
+ - String_FR_GetRSe_female
+# GetFVe
+ - String_FR_GetFVe_male
+ - String_FR_GetFVe_female
+# GetEtEte
+ - String_FR_GetEtEte_male
+ - String_FR_GetEtEte_female
+# GetEurEresse
+ - String_FR_GetEurEresse_male
+ - String_FR_GetEurEresse_female
+# GetOuOlle
+ - String_FR_GetOuOlle_male
+ - String_FR_GetOuOlle_female
+# GetOuOlleOpp
+ - String_FR_GetOuOlle_male
+ - String_FR_GetOuOlle_female
+# GetEauElle
+ - String_FR_GetEauElle_male
+ - String_FR_GetEauElle_female
+# GetSSse
+ - String_FR_GetSSse_male
+ - String_FR_GetSSse_female
+# GetEEsse
+ - String_FR_GetEEsse_male
+ - String_FR_GetEEsse_female
+# GetIeuxIeille
+ - String_FR_GetIeuxIeille_male
+ - String_FR_GetIeuxIeille_female
+# Get_E
+ - String_FR_Get_E_female
+# Get_EOpp
+ - String_FR_Get_EOpp_male
+# Get_EPreference
+ - String_FR_Get_E_female
+# GetNNnePreference
+ - String_FR_GetNNne_male
+ - String_FR_GetNNne_female
+# GetEteEtesse
+ - String_FR_GetEteEtesse_male
+ - String_FR_GetEteEtesse_female
+# GetXSse
+ - String_FR_GetXSse_male
+ - String_FR_GetXSse_female
+# GetTTte
+ - String_FR_GetTTte_male
+ - String_FR_GetTTte_female
+# GetAuxAles
+ - String_FR_GetAuxAles_male
+ - String_FR_GetAuxAles_female
+# Get_Eresse
+ - String_FR_Get_Eresse_female
+# GetLLa
+ - String_FR_GetLLa_male
+ - String_FR_GetLLa_female
+# GetLLaOpp
+ - String_FR_GetLLaOpp_male
+ - String_FR_GetLLaOpp_female
+# GetLLaCap
+ - String_FR_GetLLaCap_male
+ - String_FR_GetLLaCap_female
+# GetDDe
+ - String_FR_GetDDe_male
+ - String_FR_GetDDe_female
+# GetSilSielle
+ - String_FR_GetSilSielle_male
+ - String_FR_GetSilSielle_female
+# GetSilSielleCap
+ - String_FR_GetSilSielleCap_male
+ - String_FR_GetSilSielleCap_female
+# GetEluiElle
+ - String_FR_GetEluiElle_male
+ - String_FR_GetEluiElle_female
+# GetAuAla
+ - String_FR_GetAuAla_male
+ - String_FR_GetAuAla_female
+# GetAuAlaCap
+ - String_FR_GetAuAlaCap_male
+ - String_FR_GetAuAlaCap_female
+# GetDuDela
+ - String_FR_GetDuDela_male
+ - String_FR_GetDuDela_female
+# GetParrainMarraine
+ - String_FR_GetParrainMarraine_male
+ - String_FR_GetParrainMarraine_female
+# GetSeigneurDameCap
+ - String_FR_GetSeigneurDameCap_male
+ - String_FR_GetSeigneurDameCap_female
+# GetHerosHeroine
+ - String_FR_GetHerosHeroine_male
+ - String_FR_GetHerosHeroine_female
+# GetGrecGrecqueOpp
+ - String_FR_GetGrecGrecqueOpp_male
+ - String_FR_GetGrecGrecqueOpp_female
+# Get_only_du_RealmFull
+ - String_FR_de_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_de_
+# Get_only_en_RealmFull
+ - String_FR_en_
+ - String_FR_dans_le_
+ - String_FR_au_
+ - String_FR_dans_la_
+ - String_FR_dans_l
+ - String_FR_chez_les_
+ - String_FR_dans_les_
+ - String_FR_dans_le_
+ - String_FR_dans_la_
+ - String_FR_dans_l
+ - String_FR_en_
+# Get_only_le_RealmFull
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_les_
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_l
+# Get_only_au_RealmFull
+ - String_FR_a_ACCENT
+ - String_FR_au_
+ - String_FR_a_la_
+ - String_FR_a_l
+ - String_FR_aux_
+ - String_FR_au_
+ - String_FR_a_la_
+ - String_FR_a_l
+ - String_FR_a_ACCENT
+# Get_only_du_Realm
+ - String_FR_de_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_d
+ - String_FR_des_
+ - String_FR_de_l
+ - String_FR_de_
+# Get_only_le_Realm
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_les_
+# Get_only_en_Realm
+ - String_FR_en_
+ - String_FR_dans_le_
+ - String_FR_dans_la_
+ - String_FR_dans_l
+ - String_FR_dans_les_
+ - String_FR_chez_les_
+ - String_FR_au_
+ - String_FR_en_
+# Get_only_du_Title
+ - String_FR_de_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_de_
+ - String_FR_de_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_la_
+# Get_only_le_Title
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_la_
+# Get_only_Le_Title
+ - String_FR_Le_
+ - String_FR_La_
+ - String_FR_L
+ - String_FR_Le_
+ - String_FR_La_
+ - String_FR_Le_
+ - String_FR_L
+ - String_FR_La_
+ - String_FR_L
+ - String_FR_L
+ - String_FR_Le_
+ - String_FR_La_
+# Get_only_au_Title
+ - String_FR_a_ACCENT
+ - String_FR_au_
+ - String_FR_a_la_
+ - String_FR_a_l
+ - String_FR_au_
+ - String_FR_a_la_
+ - String_FR_au_
+ - String_FR_a_l
+ - String_FR_a_la_
+ - String_FR_a_l
+ - String_FR_a_ACCENT
+ - String_FR_a_ACCENT
+ - String_FR_a_l
+ - String_FR_au_
+ - String_FR_a_la_
+# Get_only_Au_Title
+ - String_FR_A_ACCENT
+ - String_FR_Au_
+ - String_FR_A_la_
+ - String_FR_A_l
+ - String_FR_Au_
+ - String_FR_A_la_
+ - String_FR_Au_
+ - String_FR_A_l
+ - String_FR_A_la_
+ - String_FR_A_l
+ - String_FR_A_ACCENT
+ - String_FR_A_ACCENT
+ - String_FR_A_l
+ - String_FR_Au_
+ - String_FR_A_la_
+# Get_only_e_Title
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+# Get_only_du_Society
+ - String_FR_des_
+ - String_FR_de_la_
+ - String_FR_des_
+ - String_FR_de_la_
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_de_
+# Get_only_le_Society
+ - String_FR_les_
+ - String_FR_la_
+ - String_FR_les_
+ - String_FR_la_
+ - String_FR_le_
+ - String_FR_l
+# Get_only_Le_Society
+ - String_FR_Les_
+ - String_FR_La_
+ - String_FR_Les_
+ - String_FR_La_
+ - String_FR_Le_
+ - String_FR_L
+# Get_only_au_Society
+ - String_FR_aux_
+ - String_FR_a_la_
+ - String_FR_aux_
+ - String_FR_a_la_
+ - String_FR_au_
+ - String_FR_a_l
+ - String_FR_a_ACCENT
+# Get_only_le_SocietyRank
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_la_
+# Get_only_Le_SocietyRank
+ - String_FR_L
+ - String_FR_Le_
+ - String_FR_La_
+# Get_only_au_SocietyRank
+ - String_FR_a_l
+ - String_FR_au_
+ - String_FR_a_la_
+# Get_only_du_SocietyRank
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_la_
+# Get_only_e_SocietyRank
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+# Get_only_le_JobTitle
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_l
+# Get_only_Le_JobTitle
+ - String_FR_Le_
+ - String_FR_Le_
+ - String_FR_La_
+ - String_FR_L
+# Get_only_du_JobTitle
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_de_l
+# Get_only_au_JobTitle
+ - String_FR_au_
+ - String_FR_au_
+ - String_FR_a_la_
+ - String_FR_a_l
+# Get_only_on_JobTitle
+ - String_FR_on_
+ - String_FR_on_
+ - String_FR_a_
+ - String_FR_on_
+# Get_only_e_JobTitle
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+# Get_only_du_SelectedIngredient_1
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_des_
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_du_
+ - String_FR_des_
+ - String_FR_des_
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_des_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_de_l
+# Get_only_du_SelectedIngredient_2
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_des_
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_de_la_
+ - String_FR_de_l
+ - String_FR_de_la_
+ - String_FR_du_
+ - String_FR_des_
+ - String_FR_des_
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_des_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_de_l
+ - String_FR_du_
+ - String_FR_du_
+ - String_FR_de_l
+# Get_only_le_SelectedIngredient_1
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_le_
+ - String_FR_les_
+ - String_FR_les_
+ - String_FR_les_
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_l
+# Get_only_le_SelectedIngredient_2
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_la_
+ - String_FR_l
+ - String_FR_la_
+ - String_FR_le_
+ - String_FR_les_
+ - String_FR_les_
+ - String_FR_les_
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_le_
+ - String_FR_le_
+ - String_FR_l
+# Get_only_e_SelectedIngredient_1
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+# Get_only_e_SelectedIngredient_2
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+ - String_FR_e_
+ - String_FR_e_
+ - String_FR_APOSTROPHE
+# Get_only_du_HighGod
+ - String_FR_du_
+ - String_FR_de_
+ - String_FR_d
+ - String_FR_de_l
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_
+# Get_only_au_HighGod
+ - String_FR_au_
+ - String_FR_a_ACCENT
+ - String_FR_a_ACCENT
+ - String_FR_a_l
+ - String_FR_aux_
+ - String_FR_au_
+ - String_FR_a_ACCENT
+# Get_only_le_HighGod
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_les_
+ - String_FR_le_
+# Get_only_Le_HighGod
+ - String_FR_Le_
+ - String_FR_L
+ - String_FR_Les_
+ - String_FR_Le_
+# Get_only_du_HighGodTrue
+ - String_FR_du_
+ - String_FR_de_
+ - String_FR_d
+ - String_FR_de_l
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_
+# Get_only_au_HighGodTrue
+ - String_FR_au_
+ - String_FR_a_ACCENT
+ - String_FR_a_ACCENT
+ - String_FR_a_l
+ - String_FR_aux_
+ - String_FR_au_
+ - String_FR_a_ACCENT
+# Get_only_le_HighGodTrue
+ - String_FR_le_
+ - String_FR_l
+ - String_FR_les_
+ - String_FR_le_
+# Get_only_du_HighGodSecret
+ - String_FR_du_
+ - String_FR_de_
+ - String_FR_d
+ - String_FR_de_l
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_
+# Get_only_le_Scripture
+ - String_FR_les_
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_le_
+# Get_only_du_Scripture
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_des_
+ - String_FR_d
+ - String_FR_de_
+# Get_only_du_ScriptureSecret
+ - String_FR_des_
+ - String_FR_du_
+ - String_FR_de_la_
+ - String_FR_des_
+ - String_FR_d
+ - String_FR_de_
+# Get_only_le_ScriptureSecret
+ - String_FR_les_
+ - String_FR_le_
+ - String_FR_la_
+ - String_FR_les_
+ - String_FR_l
+ - String_FR_le_
+# GetReligiousGroupMascFem
+ - String_FR_Random_GetReligiousGroupMascFem
+ - String_FR_ReligionGroups_christian_Masc
+ - String_FR_ReligionGroups_indian_group_Masc
+ - String_FR_ReligionGroups_jewish_group_Masc
+ - String_FR_ReligionGroups_muslim_Masc
+ - String_FR_ReligionGroups_pagan_group_Masc
+ - String_FR_ReligionGroups_zoroastrian_group_Masc
+ - String_FR_ReligionGroups_christian_Fem
+ - String_FR_ReligionGroups_indian_group_Fem
+ - String_FR_ReligionGroups_jewish_group_Fem
+ - String_FR_ReligionGroups_muslim_Fem
+ - String_FR_ReligionGroups_pagan_group_Fem
+ - String_FR_ReligionGroups_zoroastrian_group_Fem
+ - String_FR_FALLBACK_GetReligiousGroupMascFem
+# GetReligiousGroupFem
+ - String_FR_Random_GetReligiousGroupFem
+ - String_FR_ReligionGroups_christian_Fem
+ - String_FR_ReligionGroups_indian_group_Fem
+ - String_FR_ReligionGroups_jewish_group_Fem
+ - String_FR_ReligionGroups_muslim_Fem
+ - String_FR_ReligionGroups_pagan_group_Fem
+ - String_FR_ReligionGroups_zoroastrian_group_Fem
+ - String_FR_FALLBACK_GetReligiousGroupFem
+# GetReligiousGroupMascPl
+ - String_FR_Random_GetReligiousGroupMascPl
+ - String_FR_ReligionGroups_christian_PlMasc
+ - String_FR_ReligionGroups_indian_group_PlMasc
+ - String_FR_ReligionGroups_jewish_group_PlMasc
+ - String_FR_ReligionGroups_muslim_PlMasc
+ - String_FR_ReligionGroups_pagan_group_PlMasc
+ - String_FR_ReligionGroups_zoroastrian_group_PlMasc
+ - String_FR_FALLBACK_GetReligiousGroupMascPl
+# GetReligionMascFem
+ - String_FR_Random_GetReligionMascFem
+ - String_FR_Religion_aztec_Masc
+ - String_FR_Religion_old_aztec_Masc
+ - String_FR_Religion_aztec_reformed_Masc
+ - String_FR_Religion_baltic_pagan_Masc
+ - String_FR_Religion_old_baltic_pagan_Masc
+ - String_FR_Religion_baltic_pagan_reformed_Masc
+ - String_FR_Religion_bogomilist_Masc
+ - String_FR_Religion_bon_Masc
+ - String_FR_Religion_old_bon_Masc
+ - String_FR_Religion_bon_reformed_Masc
+ - String_FR_Religion_buddhist_Masc
+ - String_FR_Religion_cathar_Masc
+ - String_FR_Religion_catholic_Masc
+ - String_FR_Religion_druze_Masc
+ - String_FR_Religion_finnish_pagan_Masc
+ - String_FR_Religion_old_finnish_pagan_Masc
+ - String_FR_Religion_finnish_pagan_reformed_Masc
+ - String_FR_Religion_fraticelli_Masc
+ - String_FR_Religion_hellenic_pagan_Masc
+ - String_FR_Religion_old_hellenic_pagan_Masc
+ - String_FR_Religion_hellenic_pagan_reformed_Masc
+ - String_FR_Religion_hindu_Masc
+ - String_FR_Religion_hurufi_Masc
+ - String_FR_Religion_ibadi_Masc
+ - String_FR_Religion_iconoclast_Masc
+ - String_FR_Religion_jain_Masc
+ - String_FR_Religion_jewish_Masc
+ - String_FR_Religion_karaite_Masc
+ - String_FR_Religion_kharijite_Masc
+ - String_FR_Religion_khurmazta_Masc
+ - String_FR_Religion_lollard_Masc
+ - String_FR_Religion_manichean_Masc
+ - String_FR_Religion_mazdaki_Masc
+ - String_FR_Religion_messalian_Masc
+ - String_FR_Religion_miaphysite_Masc
+ - String_FR_Religion_monophysite_Masc
+ - String_FR_Religion_monothelite_Masc
+ - String_FR_Religion_nestorian_Masc
+ - String_FR_Religion_norse_pagan_Masc
+ - String_FR_Religion_old_norse_pagan_Masc
+ - String_FR_Religion_norse_pagan_reformed_Masc
+ - String_FR_Religion_orthodox_Masc
+ - String_FR_Religion_pagan_Masc
+ - String_FR_Religion_paulician_Masc
+ - String_FR_Religion_samaritan_Masc
+ - String_FR_Religion_shiite_Masc
+ - String_FR_Religion_slavic_pagan_Masc
+ - String_FR_Religion_old_slavic_pagan_Masc
+ - String_FR_Religion_slavic_pagan_reformed_Masc
+ - String_FR_Religion_sunni_Masc
+ - String_FR_Religion_taoist_Masc
+ - String_FR_Religion_tengri_pagan_Masc
+ - String_FR_Religion_old_tengri_pagan_Masc
+ - String_FR_Religion_tengri_pagan_reformed_Masc
+ - String_FR_Religion_waldensian_Masc
+ - String_FR_Religion_west_african_pagan_Masc
+ - String_FR_Religion_old_west_african_pagan_Masc
+ - String_FR_Religion_west_african_pagan_reformed_Masc
+ - String_FR_Religion_yazidi_Masc
+ - String_FR_Religion_zikri_Masc
+ - String_FR_Religion_zoroastrian_Masc
+ - String_FR_Religion_zun_pagan_Masc
+ - String_FR_Religion_old_zun_pagan_Masc
+ - String_FR_Religion_zun_pagan_reformed_Masc
+ - String_FR_Religion_aztec_Fem
+ - String_FR_Religion_old_aztec_Fem
+ - String_FR_Religion_aztec_reformed_Fem
+ - String_FR_Religion_baltic_pagan_Fem
+ - String_FR_Religion_old_baltic_pagan_Fem
+ - String_FR_Religion_baltic_pagan_reformed_Fem
+ - String_FR_Religion_bogomilist_Fem
+ - String_FR_Religion_bon_Fem
+ - String_FR_Religion_old_bon_Fem
+ - String_FR_Religion_bon_reformed_Fem
+ - String_FR_Religion_buddhist_Fem
+ - String_FR_Religion_cathar_Fem
+ - String_FR_Religion_catholic_Fem
+ - String_FR_Religion_druze_Fem
+ - String_FR_Religion_finnish_pagan_Fem
+ - String_FR_Religion_old_finnish_pagan_Fem
+ - String_FR_Religion_finnish_pagan_reformed_Fem
+ - String_FR_Religion_fraticelli_Fem
+ - String_FR_Religion_hellenic_pagan_Fem
+ - String_FR_Religion_old_hellenic_pagan_Fem
+ - String_FR_Religion_hellenic_pagan_reformed_Fem
+ - String_FR_Religion_hindu_Fem
+ - String_FR_Religion_hurufi_Fem
+ - String_FR_Religion_ibadi_Fem
+ - String_FR_Religion_iconoclast_Fem
+ - String_FR_Religion_jain_Fem
+ - String_FR_Religion_jewish_Fem
+ - String_FR_Religion_karaite_Fem
+ - String_FR_Religion_kharijite_Fem
+ - String_FR_Religion_khurmazta_Fem
+ - String_FR_Religion_lollard_Fem
+ - String_FR_Religion_manichean_Fem
+ - String_FR_Religion_mazdaki_Fem
+ - String_FR_Religion_messalian_Fem
+ - String_FR_Religion_miaphysite_Fem
+ - String_FR_Religion_monophysite_Fem
+ - String_FR_Religion_monothelite_Fem
+ - String_FR_Religion_nestorian_Fem
+ - String_FR_Religion_norse_pagan_Fem
+ - String_FR_Religion_old_norse_pagan_Fem
+ - String_FR_Religion_norse_pagan_reformed_Fem
+ - String_FR_Religion_orthodox_Fem
+ - String_FR_Religion_pagan_Fem
+ - String_FR_Religion_paulician_Fem
+ - String_FR_Religion_samaritan_Fem
+ - String_FR_Religion_shiite_Fem
+ - String_FR_Religion_slavic_pagan_Fem
+ - String_FR_Religion_old_slavic_pagan_Fem
+ - String_FR_Religion_slavic_pagan_reformed_Fem
+ - String_FR_Religion_sunni_Fem
+ - String_FR_Religion_taoist_Fem
+ - String_FR_Religion_tengri_pagan_Fem
+ - String_FR_Religion_old_tengri_pagan_Fem
+ - String_FR_Religion_tengri_pagan_reformed_Fem
+ - String_FR_Religion_waldensian_Fem
+ - String_FR_Religion_west_african_pagan_Fem
+ - String_FR_Religion_old_west_african_pagan_Fem
+ - String_FR_Religion_west_african_pagan_reformed_Fem
+ - String_FR_Religion_yazidi_Fem
+ - String_FR_Religion_zikri_Fem
+ - String_FR_Religion_zoroastrian_Fem
+ - String_FR_Religion_zun_pagan_Fem
+ - String_FR_Religion_old_zun_pagan_Fem
+ - String_FR_Religion_zun_pagan_reformed_Fem
+ - String_FR_FALLBACK_GetReligionMascFem
+# GetReligionMascPl
+ - String_FR_Random_GetReligionMascPl
+ - String_FR_Religion_aztec_PlMasc
+ - String_FR_Religion_old_aztec_PlMasc
+ - String_FR_Religion_aztec_reformed_PlMasc
+ - String_FR_Religion_baltic_pagan_PlMasc
+ - String_FR_Religion_old_baltic_pagan_PlMasc
+ - String_FR_Religion_baltic_pagan_reformed_PlMasc
+ - String_FR_Religion_bogomilist_PlMasc
+ - String_FR_Religion_bon_PlMasc
+ - String_FR_Religion_old_bon_PlMasc
+ - String_FR_Religion_bon_reformed_PlMasc
+ - String_FR_Religion_buddhist_PlMasc
+ - String_FR_Religion_cathar_PlMasc
+ - String_FR_Religion_catholic_PlMasc
+ - String_FR_Religion_druze_PlMasc
+ - String_FR_Religion_finnish_pagan_PlMasc
+ - String_FR_Religion_old_finnish_pagan_PlMasc
+ - String_FR_Religion_finnish_pagan_reformed_PlMasc
+ - String_FR_Religion_fraticelli_PlMasc
+ - String_FR_Religion_hellenic_pagan_PlMasc
+ - String_FR_Religion_old_hellenic_pagan_PlMasc
+ - String_FR_Religion_hellenic_pagan_reformed_PlMasc
+ - String_FR_Religion_hindu_PlMasc
+ - String_FR_Religion_hurufi_PlMasc
+ - String_FR_Religion_ibadi_PlMasc
+ - String_FR_Religion_iconoclast_PlMasc
+ - String_FR_Religion_jain_PlMasc
+ - String_FR_Religion_jewish_PlMasc
+ - String_FR_Religion_karaite_PlMasc
+ - String_FR_Religion_kharijite_PlMasc
+ - String_FR_Religion_khurmazta_PlMasc
+ - String_FR_Religion_lollard_PlMasc
+ - String_FR_Religion_manichean_PlMasc
+ - String_FR_Religion_mazdaki_PlMasc
+ - String_FR_Religion_messalian_PlMasc
+ - String_FR_Religion_miaphysite_PlMasc
+ - String_FR_Religion_monophysite_PlMasc
+ - String_FR_Religion_monothelite_PlMasc
+ - String_FR_Religion_nestorian_PlMasc
+ - String_FR_Religion_norse_pagan_PlMasc
+ - String_FR_Religion_old_norse_pagan_PlMasc
+ - String_FR_Religion_norse_pagan_reformed_PlMasc
+ - String_FR_Religion_orthodox_PlMasc
+ - String_FR_Religion_pagan_PlMasc
+ - String_FR_Religion_paulician_PlMasc
+ - String_FR_Religion_samaritan_PlMasc
+ - String_FR_Religion_shiite_PlMasc
+ - String_FR_Religion_slavic_pagan_PlMasc
+ - String_FR_Religion_old_slavic_pagan_PlMasc
+ - String_FR_Religion_slavic_pagan_reformed_PlMasc
+ - String_FR_Religion_sunni_PlMasc
+ - String_FR_Religion_taoist_PlMasc
+ - String_FR_Religion_tengri_pagan_PlMasc
+ - String_FR_Religion_old_tengri_pagan_PlMasc
+ - String_FR_Religion_tengri_pagan_reformed_PlMasc
+ - String_FR_Religion_waldensian_PlMasc
+ - String_FR_Religion_west_african_pagan_PlMasc
+ - String_FR_Religion_old_west_african_pagan_PlMasc
+ - String_FR_Religion_west_african_pagan_reformed_PlMasc
+ - String_FR_Religion_yazidi_PlMasc
+ - String_FR_Religion_zikri_PlMasc
+ - String_FR_Religion_zoroastrian_PlMasc
+ - String_FR_Religion_zun_pagan_PlMasc
+ - String_FR_Religion_old_zun_pagan_PlMasc
+ - String_FR_Religion_zun_pagan_reformed_PlMasc
+ - String_FR_FALLBACK_GetReligionMascPl
+# GetReligionMasc
+ - String_FR_Random_GetReligionMasc
+ - String_FR_Religion_aztec_Masc
+ - String_FR_Religion_old_aztec_Masc
+ - String_FR_Religion_aztec_reformed_Masc
+ - String_FR_Religion_baltic_pagan_Masc
+ - String_FR_Religion_old_baltic_pagan_Masc
+ - String_FR_Religion_baltic_pagan_reformed_Masc
+ - String_FR_Religion_bogomilist_Masc
+ - String_FR_Religion_bon_Masc
+ - String_FR_Religion_old_bon_Masc
+ - String_FR_Religion_bon_reformed_Masc
+ - String_FR_Religion_buddhist_Masc
+ - String_FR_Religion_cathar_Masc
+ - String_FR_Religion_catholic_Masc
+ - String_FR_Religion_druze_Masc
+ - String_FR_Religion_finnish_pagan_Masc
+ - String_FR_Religion_old_finnish_pagan_Masc
+ - String_FR_Religion_finnish_pagan_reformed_Masc
+ - String_FR_Religion_fraticelli_Masc
+ - String_FR_Religion_hellenic_pagan_Masc
+ - String_FR_Religion_old_hellenic_pagan_Masc
+ - String_FR_Religion_hellenic_pagan_reformed_Masc
+ - String_FR_Religion_hindu_Masc
+ - String_FR_Religion_hurufi_Masc
+ - String_FR_Religion_ibadi_Masc
+ - String_FR_Religion_iconoclast_Masc
+ - String_FR_Religion_jain_Masc
+ - String_FR_Religion_jewish_Masc
+ - String_FR_Religion_karaite_Masc
+ - String_FR_Religion_kharijite_Masc
+ - String_FR_Religion_khurmazta_Masc
+ - String_FR_Religion_lollard_Masc
+ - String_FR_Religion_manichean_Masc
+ - String_FR_Religion_mazdaki_Masc
+ - String_FR_Religion_messalian_Masc
+ - String_FR_Religion_miaphysite_Masc
+ - String_FR_Religion_monophysite_Masc
+ - String_FR_Religion_monothelite_Masc
+ - String_FR_Religion_nestorian_Masc
+ - String_FR_Religion_norse_pagan_Masc
+ - String_FR_Religion_old_norse_pagan_Masc
+ - String_FR_Religion_norse_pagan_reformed_Masc
+ - String_FR_Religion_orthodox_Masc
+ - String_FR_Religion_pagan_Masc
+ - String_FR_Religion_paulician_Masc
+ - String_FR_Religion_samaritan_Masc
+ - String_FR_Religion_shiite_Masc
+ - String_FR_Religion_slavic_pagan_Masc
+ - String_FR_Religion_old_slavic_pagan_Masc
+ - String_FR_Religion_slavic_pagan_reformed_Masc
+ - String_FR_Religion_sunni_Masc
+ - String_FR_Religion_taoist_Masc
+ - String_FR_Religion_tengri_pagan_Masc
+ - String_FR_Religion_old_tengri_pagan_Masc
+ - String_FR_Religion_tengri_pagan_reformed_Masc
+ - String_FR_Religion_waldensian_Masc
+ - String_FR_Religion_west_african_pagan_Masc
+ - String_FR_Religion_old_west_african_pagan_Masc
+ - String_FR_Religion_west_african_pagan_reformed_Masc
+ - String_FR_Religion_yazidi_Masc
+ - String_FR_Religion_zikri_Masc
+ - String_FR_Religion_zoroastrian_Masc
+ - String_FR_Religion_zun_pagan_Masc
+ - String_FR_Religion_old_zun_pagan_Masc
+ - String_FR_Religion_zun_pagan_reformed_Masc
+ - String_FR_FALLBACK_GetReligionMasc
+# GetEvilGodLeLaLes
+ - String_FR_Random_GetEvilGodLeLaLes
+ - String_FR_GetEvilGodLeLaLes_TLAZOLTEOTL
+ - String_FR_GetEvilGodLeLaLes_TLAZOLTEOTL
+ - String_FR_GetEvilGodLeLaLes_VELNIAS
+ - String_FR_GetEvilGodLeLaLes_VELNIAS
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodLeLaLes_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodLeLaLes_MARA
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_TUONI
+ - String_FR_GetEvilGodLeLaLes_TUONI
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_SATURN
+ - String_FR_GetEvilGodLeLaLes_SATURN
+ - String_FR_GetEvilGodLeLaLes_THE_VINAYAKAS
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_PUNISHERS
+ - String_FR_GetEvilGodLeLaLes_SATAN
+ - String_FR_GetEvilGodLeLaLes_SATAN
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_AHRIMAN
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_AHRIMAN
+ - String_FR_GetEvilGodLeLaLes_AHRIMAN
+ - String_FR_GetEvilGodLeLaLes_THE_DEMIURGE
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_LOKI
+ - String_FR_GetEvilGodLeLaLes_LOKI
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_SATAN
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_GOD_VELES
+ - String_FR_GetEvilGodLeLaLes_GOD_VELES
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_KING_YAN
+ - String_FR_GetEvilGodLeLaLes_ERLIK
+ - String_FR_GetEvilGodLeLaLes_ERLIK
+ - String_FR_GetEvilGodLeLaLes_THE_DEVIL
+ - String_FR_GetEvilGodLeLaLes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodLeLaLes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodLeLaLes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodLeLaLes_IBLIS
+ - String_FR_GetEvilGodLeLaLes_AHRIMAN
+ - String_FR_GetEvilGodLeLaLes_THE_DARKNESS
+ - String_FR_GetEvilGodLeLaLes_THE_DARKNESS
+ - String_FR_FALLBACK_GetEvilGodLeLaLes
+# GetEvilGodDuDelaDes
+ - String_FR_Random_GetEvilGodDuDelaDes
+ - String_FR_GetEvilGodDuDelaDes_TLAZOLTEOTL
+ - String_FR_GetEvilGodDuDelaDes_TLAZOLTEOTL
+ - String_FR_GetEvilGodDuDelaDes_VELNIAS
+ - String_FR_GetEvilGodDuDelaDes_VELNIAS
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodDuDelaDes_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodDuDelaDes_MARA
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_TUONI
+ - String_FR_GetEvilGodDuDelaDes_TUONI
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_SATURN
+ - String_FR_GetEvilGodDuDelaDes_SATURN
+ - String_FR_GetEvilGodDuDelaDes_THE_VINAYAKAS
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_PUNISHERS
+ - String_FR_GetEvilGodDuDelaDes_SATAN
+ - String_FR_GetEvilGodDuDelaDes_SATAN
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_AHRIMAN
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_AHRIMAN
+ - String_FR_GetEvilGodDuDelaDes_AHRIMAN
+ - String_FR_GetEvilGodDuDelaDes_THE_DEMIURGE
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_LOKI
+ - String_FR_GetEvilGodDuDelaDes_LOKI
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_SATAN
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_GOD_VELES
+ - String_FR_GetEvilGodDuDelaDes_GOD_VELES
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_KING_YAN
+ - String_FR_GetEvilGodDuDelaDes_ERLIK
+ - String_FR_GetEvilGodDuDelaDes_ERLIK
+ - String_FR_GetEvilGodDuDelaDes_THE_DEVIL
+ - String_FR_GetEvilGodDuDelaDes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodDuDelaDes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodDuDelaDes_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodDuDelaDes_IBLIS
+ - String_FR_GetEvilGodDuDelaDes_AHRIMAN
+ - String_FR_GetEvilGodDuDelaDes_THE_DARKNESS
+ - String_FR_GetEvilGodDuDelaDes_THE_DARKNESS
+ - String_FR_FALLBACK_GetEvilGodDuDelaDes
+# GetEvilGodAAuAux
+ - String_FR_Random_GetEvilGodAAuAux
+ - String_FR_GetEvilGodAAuAux_TLAZOLTEOTL
+ - String_FR_GetEvilGodAAuAux_TLAZOLTEOTL
+ - String_FR_GetEvilGodAAuAux_VELNIAS
+ - String_FR_GetEvilGodAAuAux_VELNIAS
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodAAuAux_GOD_THE_EVIL_ONES
+ - String_FR_GetEvilGodAAuAux_MARA
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_TUONI
+ - String_FR_GetEvilGodAAuAux_TUONI
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_SATURN
+ - String_FR_GetEvilGodAAuAux_SATURN
+ - String_FR_GetEvilGodAAuAux_THE_VINAYAKAS
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_PUNISHERS
+ - String_FR_GetEvilGodAAuAux_SATAN
+ - String_FR_GetEvilGodAAuAux_SATAN
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_AHRIMAN
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_AHRIMAN
+ - String_FR_GetEvilGodAAuAux_AHRIMAN
+ - String_FR_GetEvilGodAAuAux_THE_DEMIURGE
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_LOKI
+ - String_FR_GetEvilGodAAuAux_LOKI
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_SATAN
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_GOD_VELES
+ - String_FR_GetEvilGodAAuAux_GOD_VELES
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_KING_YAN
+ - String_FR_GetEvilGodAAuAux_ERLIK
+ - String_FR_GetEvilGodAAuAux_ERLIK
+ - String_FR_GetEvilGodAAuAux_THE_DEVIL
+ - String_FR_GetEvilGodAAuAux_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodAAuAux_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodAAuAux_THE_DARK_SPIRITS
+ - String_FR_GetEvilGodAAuAux_IBLIS
+ - String_FR_GetEvilGodAAuAux_AHRIMAN
+ - String_FR_GetEvilGodAAuAux_THE_DARKNESS
+ - String_FR_GetEvilGodAAuAux_THE_DARKNESS
+ - String_FR_FALLBACK_GetEvilGodAAuAux
+# GetCultureMasc
+ - String_FR_Random_GetCultureMasc
+ - String_FR_Culture_afghan_Masc
+ - String_FR_Culture_alan_Masc
+ - String_FR_Culture_andalusian_arabic_Masc
+ - String_FR_Culture_arberian_Masc
+ - String_FR_Culture_armenian_Masc
+ - String_FR_Culture_ashkenazi_Masc
+ - String_FR_Culture_assamese_Masc
+ - String_FR_Culture_assyrian_Masc
+ - String_FR_Culture_avar_Masc
+ - String_FR_Culture_baloch_Masc
+ - String_FR_Culture_basque_Masc
+ - String_FR_Culture_bear_Masc
+ - String_FR_Culture_bedouin_arabic_Masc
+ - String_FR_Culture_bengali_Masc
+ - String_FR_Culture_bodpa_Masc
+ - String_FR_Culture_bohemian_Masc
+ - String_FR_Culture_bolghar_Masc
+ - String_FR_Culture_bosnian_Masc
+ - String_FR_Culture_breton_Masc
+ - String_FR_Culture_bulgarian_Masc
+ - String_FR_Culture_carantanian_Masc
+ - String_FR_Culture_castillan_Masc
+ - String_FR_Culture_cat_Masc
+ - String_FR_Culture_catalan_Masc
+ - String_FR_Culture_coptic_Masc
+ - String_FR_Culture_crimean_gothic_Masc
+ - String_FR_Culture_croatian_Masc
+ - String_FR_Culture_cuman_Masc
+ - String_FR_Culture_daju_Masc
+ - String_FR_Culture_dalmatian_Masc
+ - String_FR_Culture_danish_Masc
+ - String_FR_Culture_dog_culture_Masc
+ - String_FR_Culture_dragon_culture_Masc
+ - String_FR_Culture_duck_culture_Masc
+ - String_FR_Culture_dutch_Masc
+ - String_FR_Culture_egyptian_arabic_Masc
+ - String_FR_Culture_elephant_culture_Masc
+ - String_FR_Culture_english_Masc
+ - String_FR_Culture_ethiopian_Masc
+ - String_FR_Culture_finnish_Masc
+ - String_FR_Culture_frankish_Masc
+ - String_FR_Culture_frisian_Masc
+ - String_FR_Culture_georgian_Masc
+ - String_FR_Culture_german_Masc
+ - String_FR_Culture_greek_Masc
+ - String_FR_Culture_gujurati_Masc
+ - String_FR_Culture_han_Masc
+ - String_FR_Culture_hausa_Masc
+ - String_FR_Culture_hedgehog_culture_Masc
+ - String_FR_Culture_hindustani_Masc
+ - String_FR_Culture_horse_Masc
+ - String_FR_Culture_hungarian_Masc
+ - String_FR_Culture_ilmenian_Masc
+ - String_FR_Culture_irish_Masc
+ - String_FR_Culture_italian_Masc
+ - String_FR_Culture_jurchen_Masc
+ - String_FR_Culture_kannada_Masc
+ - String_FR_Culture_kanuri_Masc
+ - String_FR_Culture_karluk_Masc
+ - String_FR_Culture_khanty_Masc
+ - String_FR_Culture_khazar_Masc
+ - String_FR_Culture_khitan_Masc
+ - String_FR_Culture_kirghiz_Masc
+ - String_FR_Culture_komi_Masc
+ - String_FR_Culture_kurdish_Masc
+ - String_FR_Culture_lappish_Masc
+ - String_FR_Culture_lettigallish_Masc
+ - String_FR_Culture_levantine_arabic_Masc
+ - String_FR_Culture_lithuanian_Masc
+ - String_FR_Culture_lombard_Masc
+ - String_FR_Culture_maghreb_arabic_Masc
+ - String_FR_Culture_manden_Masc
+ - String_FR_Culture_marathi_Masc
+ - String_FR_Culture_meshchera_Masc
+ - String_FR_Culture_mongol_Masc
+ - String_FR_Culture_mordvin_Masc
+ - String_FR_Culture_nahuatl_Masc
+ - String_FR_Culture_nepali_Masc
+ - String_FR_Culture_norman_Masc
+ - String_FR_Culture_norse_Masc
+ - String_FR_Culture_norwegian_Masc
+ - String_FR_Culture_nubian_Masc
+ - String_FR_Culture_occitan_Masc
+ - String_FR_Culture_old_frankish_Masc
+ - String_FR_Culture_old_saxon_Masc
+ - String_FR_Culture_oriya_Masc
+ - String_FR_Culture_outremer_Masc
+ - String_FR_Culture_panjabi_Masc
+ - String_FR_Culture_pecheneg_Masc
+ - String_FR_Culture_persian_Masc
+ - String_FR_Culture_pictish_Masc
+ - String_FR_Culture_polish_Masc
+ - String_FR_Culture_pommeranian_Masc
+ - String_FR_Culture_portuguese_Masc
+ - String_FR_Culture_prussian_Masc
+ - String_FR_Culture_rajput_Masc
+ - String_FR_Culture_red_panda_Masc
+ - String_FR_Culture_roman_Masc
+ - String_FR_Culture_romanian_Masc
+ - String_FR_Culture_russian_Masc
+ - String_FR_Culture_saka_Masc
+ - String_FR_Culture_samoyed_Masc
+ - String_FR_Culture_saxon_Masc
+ - String_FR_Culture_scottish_Masc
+ - String_FR_Culture_sephardi_Masc
+ - String_FR_Culture_serbian_Masc
+ - String_FR_Culture_severian_Masc
+ - String_FR_Culture_sindhi_Masc
+ - String_FR_Culture_sinhala_Masc
+ - String_FR_Culture_sogdian_Masc
+ - String_FR_Culture_somali_Masc
+ - String_FR_Culture_songhay_Masc
+ - String_FR_Culture_soninke_Masc
+ - String_FR_Culture_suebi_Masc
+ - String_FR_Culture_sumpa_Masc
+ - String_FR_Culture_swedish_Masc
+ - String_FR_Culture_tamil_Masc
+ - String_FR_Culture_tangut_Masc
+ - String_FR_Culture_telugu_Masc
+ - String_FR_Culture_tocharian_Masc
+ - String_FR_Culture_turkish_Masc
+ - String_FR_Culture_ugricbaltic_Masc
+ - String_FR_Culture_uyghur_Masc
+ - String_FR_Culture_visigothic_Masc
+ - String_FR_Culture_volhynian_Masc
+ - String_FR_Culture_welsh_Masc
+ - String_FR_Culture_zaghawa_Masc
+ - String_FR_Culture_zhangzhung_Masc
+ - String_FR_FALLBACK_GetCultureMasc
+# GetCultureMascFem
+ - String_FR_Random_GetCultureMascFem
+ - String_FR_Culture_afghan_Masc
+ - String_FR_Culture_alan_Masc
+ - String_FR_Culture_andalusian_arabic_Masc
+ - String_FR_Culture_arberian_Masc
+ - String_FR_Culture_armenian_Masc
+ - String_FR_Culture_ashkenazi_Masc
+ - String_FR_Culture_assamese_Masc
+ - String_FR_Culture_assyrian_Masc
+ - String_FR_Culture_avar_Masc
+ - String_FR_Culture_baloch_Masc
+ - String_FR_Culture_basque_Masc
+ - String_FR_Culture_bear_Masc
+ - String_FR_Culture_bedouin_arabic_Masc
+ - String_FR_Culture_bengali_Masc
+ - String_FR_Culture_bodpa_Masc
+ - String_FR_Culture_bohemian_Masc
+ - String_FR_Culture_bolghar_Masc
+ - String_FR_Culture_bosnian_Masc
+ - String_FR_Culture_breton_Masc
+ - String_FR_Culture_bulgarian_Masc
+ - String_FR_Culture_carantanian_Masc
+ - String_FR_Culture_castillan_Masc
+ - String_FR_Culture_cat_Masc
+ - String_FR_Culture_catalan_Masc
+ - String_FR_Culture_coptic_Masc
+ - String_FR_Culture_crimean_gothic_Masc
+ - String_FR_Culture_croatian_Masc
+ - String_FR_Culture_cuman_Masc
+ - String_FR_Culture_daju_Masc
+ - String_FR_Culture_dalmatian_Masc
+ - String_FR_Culture_danish_Masc
+ - String_FR_Culture_dog_culture_Masc
+ - String_FR_Culture_dragon_culture_Masc
+ - String_FR_Culture_duck_culture_Masc
+ - String_FR_Culture_dutch_Masc
+ - String_FR_Culture_egyptian_arabic_Masc
+ - String_FR_Culture_elephant_culture_Masc
+ - String_FR_Culture_english_Masc
+ - String_FR_Culture_ethiopian_Masc
+ - String_FR_Culture_finnish_Masc
+ - String_FR_Culture_frankish_Masc
+ - String_FR_Culture_frisian_Masc
+ - String_FR_Culture_georgian_Masc
+ - String_FR_Culture_german_Masc
+ - String_FR_Culture_greek_Masc
+ - String_FR_Culture_gujurati_Masc
+ - String_FR_Culture_han_Masc
+ - String_FR_Culture_hausa_Masc
+ - String_FR_Culture_hedgehog_culture_Masc
+ - String_FR_Culture_hindustani_Masc
+ - String_FR_Culture_horse_Masc
+ - String_FR_Culture_hungarian_Masc
+ - String_FR_Culture_ilmenian_Masc
+ - String_FR_Culture_irish_Masc
+ - String_FR_Culture_italian_Masc
+ - String_FR_Culture_jurchen_Masc
+ - String_FR_Culture_kannada_Masc
+ - String_FR_Culture_kanuri_Masc
+ - String_FR_Culture_karluk_Masc
+ - String_FR_Culture_khanty_Masc
+ - String_FR_Culture_khazar_Masc
+ - String_FR_Culture_khitan_Masc
+ - String_FR_Culture_kirghiz_Masc
+ - String_FR_Culture_komi_Masc
+ - String_FR_Culture_kurdish_Masc
+ - String_FR_Culture_lappish_Masc
+ - String_FR_Culture_lettigallish_Masc
+ - String_FR_Culture_levantine_arabic_Masc
+ - String_FR_Culture_lithuanian_Masc
+ - String_FR_Culture_lombard_Masc
+ - String_FR_Culture_maghreb_arabic_Masc
+ - String_FR_Culture_manden_Masc
+ - String_FR_Culture_marathi_Masc
+ - String_FR_Culture_meshchera_Masc
+ - String_FR_Culture_mongol_Masc
+ - String_FR_Culture_mordvin_Masc
+ - String_FR_Culture_nahuatl_Masc
+ - String_FR_Culture_nepali_Masc
+ - String_FR_Culture_norman_Masc
+ - String_FR_Culture_norse_Masc
+ - String_FR_Culture_norwegian_Masc
+ - String_FR_Culture_nubian_Masc
+ - String_FR_Culture_occitan_Masc
+ - String_FR_Culture_old_frankish_Masc
+ - String_FR_Culture_old_saxon_Masc
+ - String_FR_Culture_oriya_Masc
+ - String_FR_Culture_outremer_Masc
+ - String_FR_Culture_panjabi_Masc
+ - String_FR_Culture_pecheneg_Masc
+ - String_FR_Culture_persian_Masc
+ - String_FR_Culture_pictish_Masc
+ - String_FR_Culture_polish_Masc
+ - String_FR_Culture_pommeranian_Masc
+ - String_FR_Culture_portuguese_Masc
+ - String_FR_Culture_prussian_Masc
+ - String_FR_Culture_rajput_Masc
+ - String_FR_Culture_red_panda_Masc
+ - String_FR_Culture_roman_Masc
+ - String_FR_Culture_romanian_Masc
+ - String_FR_Culture_russian_Masc
+ - String_FR_Culture_saka_Masc
+ - String_FR_Culture_samoyed_Masc
+ - String_FR_Culture_saxon_Masc
+ - String_FR_Culture_scottish_Masc
+ - String_FR_Culture_sephardi_Masc
+ - String_FR_Culture_serbian_Masc
+ - String_FR_Culture_severian_Masc
+ - String_FR_Culture_sindhi_Masc
+ - String_FR_Culture_sinhala_Masc
+ - String_FR_Culture_sogdian_Masc
+ - String_FR_Culture_somali_Masc
+ - String_FR_Culture_songhay_Masc
+ - String_FR_Culture_soninke_Masc
+ - String_FR_Culture_suebi_Masc
+ - String_FR_Culture_sumpa_Masc
+ - String_FR_Culture_swedish_Masc
+ - String_FR_Culture_tamil_Masc
+ - String_FR_Culture_tangut_Masc
+ - String_FR_Culture_telugu_Masc
+ - String_FR_Culture_tocharian_Masc
+ - String_FR_Culture_turkish_Masc
+ - String_FR_Culture_ugricbaltic_Masc
+ - String_FR_Culture_uyghur_Masc
+ - String_FR_Culture_visigothic_Masc
+ - String_FR_Culture_volhynian_Masc
+ - String_FR_Culture_welsh_Masc
+ - String_FR_Culture_zaghawa_Masc
+ - String_FR_Culture_zhangzhung_Masc
+ - String_FR_Culture_afghan_Fem
+ - String_FR_Culture_alan_Fem
+ - String_FR_Culture_andalusian_arabic_Fem
+ - String_FR_Culture_arberian_Fem
+ - String_FR_Culture_armenian_Fem
+ - String_FR_Culture_ashkenazi_Fem
+ - String_FR_Culture_assamese_Fem
+ - String_FR_Culture_assyrian_Fem
+ - String_FR_Culture_avar_Fem
+ - String_FR_Culture_baloch_Fem
+ - String_FR_Culture_basque_Fem
+ - String_FR_Culture_bear_Fem
+ - String_FR_Culture_bedouin_arabic_Fem
+ - String_FR_Culture_bengali_Fem
+ - String_FR_Culture_bodpa_Fem
+ - String_FR_Culture_bohemian_Fem
+ - String_FR_Culture_bolghar_Fem
+ - String_FR_Culture_bosnian_Fem
+ - String_FR_Culture_breton_Fem
+ - String_FR_Culture_bulgarian_Fem
+ - String_FR_Culture_carantanian_Fem
+ - String_FR_Culture_castillan_Fem
+ - String_FR_Culture_cat_Fem
+ - String_FR_Culture_catalan_Fem
+ - String_FR_Culture_coptic_Fem
+ - String_FR_Culture_crimean_gothic_Fem
+ - String_FR_Culture_croatian_Fem
+ - String_FR_Culture_cuman_Fem
+ - String_FR_Culture_daju_Fem
+ - String_FR_Culture_dalmatian_Fem
+ - String_FR_Culture_danish_Fem
+ - String_FR_Culture_dog_culture_Fem
+ - String_FR_Culture_dragon_culture_Fem
+ - String_FR_Culture_duck_culture_Fem
+ - String_FR_Culture_dutch_Fem
+ - String_FR_Culture_egyptian_arabic_Fem
+ - String_FR_Culture_elephant_culture_Fem
+ - String_FR_Culture_english_Fem
+ - String_FR_Culture_ethiopian_Fem
+ - String_FR_Culture_finnish_Fem
+ - String_FR_Culture_frankish_Fem
+ - String_FR_Culture_frisian_Fem
+ - String_FR_Culture_georgian_Fem
+ - String_FR_Culture_german_Fem
+ - String_FR_Culture_greek_Fem
+ - String_FR_Culture_gujurati_Fem
+ - String_FR_Culture_han_Fem
+ - String_FR_Culture_hausa_Fem
+ - String_FR_Culture_hedgehog_culture_Fem
+ - String_FR_Culture_hindustani_Fem
+ - String_FR_Culture_horse_Fem
+ - String_FR_Culture_hungarian_Fem
+ - String_FR_Culture_ilmenian_Fem
+ - String_FR_Culture_irish_Fem
+ - String_FR_Culture_italian_Fem
+ - String_FR_Culture_jurchen_Fem
+ - String_FR_Culture_kannada_Fem
+ - String_FR_Culture_kanuri_Fem
+ - String_FR_Culture_karluk_Fem
+ - String_FR_Culture_khanty_Fem
+ - String_FR_Culture_khazar_Fem
+ - String_FR_Culture_khitan_Fem
+ - String_FR_Culture_kirghiz_Fem
+ - String_FR_Culture_komi_Fem
+ - String_FR_Culture_kurdish_Fem
+ - String_FR_Culture_lappish_Fem
+ - String_FR_Culture_lettigallish_Fem
+ - String_FR_Culture_levantine_arabic_Fem
+ - String_FR_Culture_lithuanian_Fem
+ - String_FR_Culture_lombard_Fem
+ - String_FR_Culture_maghreb_arabic_Fem
+ - String_FR_Culture_manden_Fem
+ - String_FR_Culture_marathi_Fem
+ - String_FR_Culture_meshchera_Fem
+ - String_FR_Culture_mongol_Fem
+ - String_FR_Culture_mordvin_Fem
+ - String_FR_Culture_nahuatl_Fem
+ - String_FR_Culture_nepali_Fem
+ - String_FR_Culture_norman_Fem
+ - String_FR_Culture_norse_Fem
+ - String_FR_Culture_norwegian_Fem
+ - String_FR_Culture_nubian_Fem
+ - String_FR_Culture_occitan_Fem
+ - String_FR_Culture_old_frankish_Fem
+ - String_FR_Culture_old_saxon_Fem
+ - String_FR_Culture_oriya_Fem
+ - String_FR_Culture_outremer_Fem
+ - String_FR_Culture_panjabi_Fem
+ - String_FR_Culture_pecheneg_Fem
+ - String_FR_Culture_persian_Fem
+ - String_FR_Culture_pictish_Fem
+ - String_FR_Culture_polish_Fem
+ - String_FR_Culture_pommeranian_Fem
+ - String_FR_Culture_portuguese_Fem
+ - String_FR_Culture_prussian_Fem
+ - String_FR_Culture_rajput_Fem
+ - String_FR_Culture_red_panda_Fem
+ - String_FR_Culture_roman_Fem
+ - String_FR_Culture_romanian_Fem
+ - String_FR_Culture_russian_Fem
+ - String_FR_Culture_saka_Fem
+ - String_FR_Culture_samoyed_Fem
+ - String_FR_Culture_saxon_Fem
+ - String_FR_Culture_scottish_Fem
+ - String_FR_Culture_sephardi_Fem
+ - String_FR_Culture_serbian_Fem
+ - String_FR_Culture_severian_Fem
+ - String_FR_Culture_sindhi_Fem
+ - String_FR_Culture_sinhala_Fem
+ - String_FR_Culture_sogdian_Fem
+ - String_FR_Culture_somali_Fem
+ - String_FR_Culture_songhay_Fem
+ - String_FR_Culture_soninke_Fem
+ - String_FR_Culture_suebi_Fem
+ - String_FR_Culture_sumpa_Fem
+ - String_FR_Culture_swedish_Fem
+ - String_FR_Culture_tamil_Fem
+ - String_FR_Culture_tangut_Fem
+ - String_FR_Culture_telugu_Fem
+ - String_FR_Culture_tocharian_Fem
+ - String_FR_Culture_turkish_Fem
+ - String_FR_Culture_ugricbaltic_Fem
+ - String_FR_Culture_uyghur_Fem
+ - String_FR_Culture_visigothic_Fem
+ - String_FR_Culture_volhynian_Fem
+ - String_FR_Culture_welsh_Fem
+ - String_FR_Culture_zaghawa_Fem
+ - String_FR_Culture_zhangzhung_Fem
+ - String_FR_FALLBACK_GetCultureMascFem
+# GetCultureMascPl
+ - String_FR_Random_GetCultureMascPl
+ - String_FR_Culture_afghan_PlMasc
+ - String_FR_Culture_alan_PlMasc
+ - String_FR_Culture_andalusian_arabic_PlMasc
+ - String_FR_Culture_arberian_PlMasc
+ - String_FR_Culture_armenian_PlMasc
+ - String_FR_Culture_ashkenazi_PlMasc
+ - String_FR_Culture_assamese_PlMasc
+ - String_FR_Culture_assyrian_PlMasc
+ - String_FR_Culture_avar_PlMasc
+ - String_FR_Culture_baloch_PlMasc
+ - String_FR_Culture_basque_PlMasc
+ - String_FR_Culture_bear_PlMasc
+ - String_FR_Culture_bedouin_arabic_PlMasc
+ - String_FR_Culture_bengali_PlMasc
+ - String_FR_Culture_bodpa_PlMasc
+ - String_FR_Culture_bohemian_PlMasc
+ - String_FR_Culture_bolghar_PlMasc
+ - String_FR_Culture_bosnian_PlMasc
+ - String_FR_Culture_breton_PlMasc
+ - String_FR_Culture_bulgarian_PlMasc
+ - String_FR_Culture_carantanian_PlMasc
+ - String_FR_Culture_castillan_PlMasc
+ - String_FR_Culture_cat_PlMasc
+ - String_FR_Culture_catalan_PlMasc
+ - String_FR_Culture_coptic_PlMasc
+ - String_FR_Culture_crimean_gothic_PlMasc
+ - String_FR_Culture_croatian_PlMasc
+ - String_FR_Culture_cuman_PlMasc
+ - String_FR_Culture_daju_PlMasc
+ - String_FR_Culture_dalmatian_PlMasc
+ - String_FR_Culture_danish_PlMasc
+ - String_FR_Culture_dog_culture_PlMasc
+ - String_FR_Culture_dragon_culture_PlMasc
+ - String_FR_Culture_duck_culture_PlMasc
+ - String_FR_Culture_dutch_PlMasc
+ - String_FR_Culture_egyptian_arabic_PlMasc
+ - String_FR_Culture_elephant_culture_PlMasc
+ - String_FR_Culture_english_PlMasc
+ - String_FR_Culture_ethiopian_PlMasc
+ - String_FR_Culture_finnish_PlMasc
+ - String_FR_Culture_frankish_PlMasc
+ - String_FR_Culture_frisian_PlMasc
+ - String_FR_Culture_georgian_PlMasc
+ - String_FR_Culture_german_PlMasc
+ - String_FR_Culture_greek_PlMasc
+ - String_FR_Culture_gujurati_PlMasc
+ - String_FR_Culture_han_PlMasc
+ - String_FR_Culture_hausa_PlMasc
+ - String_FR_Culture_hedgehog_culture_PlMasc
+ - String_FR_Culture_hindustani_PlMasc
+ - String_FR_Culture_horse_PlMasc
+ - String_FR_Culture_hungarian_PlMasc
+ - String_FR_Culture_ilmenian_PlMasc
+ - String_FR_Culture_irish_PlMasc
+ - String_FR_Culture_italian_PlMasc
+ - String_FR_Culture_jurchen_PlMasc
+ - String_FR_Culture_kannada_PlMasc
+ - String_FR_Culture_kanuri_PlMasc
+ - String_FR_Culture_karluk_PlMasc
+ - String_FR_Culture_khanty_PlMasc
+ - String_FR_Culture_khazar_PlMasc
+ - String_FR_Culture_khitan_PlMasc
+ - String_FR_Culture_kirghiz_PlMasc
+ - String_FR_Culture_komi_PlMasc
+ - String_FR_Culture_kurdish_PlMasc
+ - String_FR_Culture_lappish_PlMasc
+ - String_FR_Culture_lettigallish_PlMasc
+ - String_FR_Culture_levantine_arabic_PlMasc
+ - String_FR_Culture_lithuanian_PlMasc
+ - String_FR_Culture_lombard_PlMasc
+ - String_FR_Culture_maghreb_arabic_PlMasc
+ - String_FR_Culture_manden_PlMasc
+ - String_FR_Culture_marathi_PlMasc
+ - String_FR_Culture_meshchera_PlMasc
+ - String_FR_Culture_mongol_PlMasc
+ - String_FR_Culture_mordvin_PlMasc
+ - String_FR_Culture_nahuatl_PlMasc
+ - String_FR_Culture_nepali_PlMasc
+ - String_FR_Culture_norman_PlMasc
+ - String_FR_Culture_norse_PlMasc
+ - String_FR_Culture_norwegian_PlMasc
+ - String_FR_Culture_nubian_PlMasc
+ - String_FR_Culture_occitan_PlMasc
+ - String_FR_Culture_old_frankish_PlMasc
+ - String_FR_Culture_old_saxon_PlMasc
+ - String_FR_Culture_oriya_PlMasc
+ - String_FR_Culture_outremer_PlMasc
+ - String_FR_Culture_panjabi_PlMasc
+ - String_FR_Culture_pecheneg_PlMasc
+ - String_FR_Culture_persian_PlMasc
+ - String_FR_Culture_pictish_PlMasc
+ - String_FR_Culture_polish_PlMasc
+ - String_FR_Culture_pommeranian_PlMasc
+ - String_FR_Culture_portuguese_PlMasc
+ - String_FR_Culture_prussian_PlMasc
+ - String_FR_Culture_rajput_PlMasc
+ - String_FR_Culture_red_panda_PlMasc
+ - String_FR_Culture_roman_PlMasc
+ - String_FR_Culture_romanian_PlMasc
+ - String_FR_Culture_russian_PlMasc
+ - String_FR_Culture_saka_PlMasc
+ - String_FR_Culture_samoyed_PlMasc
+ - String_FR_Culture_saxon_PlMasc
+ - String_FR_Culture_scottish_PlMasc
+ - String_FR_Culture_sephardi_PlMasc
+ - String_FR_Culture_serbian_PlMasc
+ - String_FR_Culture_severian_PlMasc
+ - String_FR_Culture_sindhi_PlMasc
+ - String_FR_Culture_sinhala_PlMasc
+ - String_FR_Culture_sogdian_PlMasc
+ - String_FR_Culture_somali_PlMasc
+ - String_FR_Culture_songhay_PlMasc
+ - String_FR_Culture_soninke_PlMasc
+ - String_FR_Culture_suebi_PlMasc
+ - String_FR_Culture_sumpa_PlMasc
+ - String_FR_Culture_swedish_PlMasc
+ - String_FR_Culture_tamil_PlMasc
+ - String_FR_Culture_tangut_PlMasc
+ - String_FR_Culture_telugu_PlMasc
+ - String_FR_Culture_tocharian_PlMasc
+ - String_FR_Culture_turkish_PlMasc
+ - String_FR_Culture_ugricbaltic_PlMasc
+ - String_FR_Culture_uyghur_PlMasc
+ - String_FR_Culture_visigothic_PlMasc
+ - String_FR_Culture_volhynian_PlMasc
+ - String_FR_Culture_welsh_PlMasc
+ - String_FR_Culture_zaghawa_PlMasc
+ - String_FR_Culture_zhangzhung_PlMasc
+ - String_FR_FALLBACK_GetCultureMascPl
+# GetGovernmentFem
+ - String_FR_FALLBACK_GetGovernmentFem
+ - String_FR_GovernmentFem_chinese_imperial_government
+ - String_FR_GovernmentFem_confucian_bureaucracy
+ - String_FR_GovernmentFem_feudal_government
+ - String_FR_GovernmentFem_merchant_republic_government
+ - String_FR_GovernmentFem_muslim_government
+ - String_FR_GovernmentFem_nomadic_government
+ - String_FR_GovernmentFem_republic_government
+ - String_FR_GovernmentFem_theocracy_government
+ - String_FR_GovernmentFem_theocratic_feudal_government
+ - String_FR_GovernmentFem_tribal_government
+ - String_FR_GovernmentFem_order_government
+# GetGovernmentMasc
+ - String_FR_FALLBACK_GetGovernmentMasc
+ - String_FR_GovernmentMasc_chinese_imperial_government
+ - String_FR_GovernmentMasc_confucian_bureaucracy
+ - String_FR_GovernmentMasc_feudal_government
+ - String_FR_GovernmentMasc_merchant_republic_government
+ - String_FR_GovernmentMasc_muslim_government
+ - String_FR_GovernmentMasc_nomadic_government
+ - String_FR_GovernmentMasc_republic_government
+ - String_FR_GovernmentMasc_theocracy_government
+ - String_FR_GovernmentMasc_theocratic_feudal_government
+ - String_FR_GovernmentMasc_tribal_government
+ - String_FR_GovernmentMasc_order_government
+# GetCapitalHoldingDuDela
+ - String_FR_FALLBACK_GetCapitalHoldingDuDela
+ - String_FR_GetHoldingDuDela_Castle_1
+ - String_FR_GetHoldingDuDela_Castle_2
+ - String_FR_GetHoldingDuDela_Castle_3
+ - String_FR_GetHoldingDuDela_Temple_1
+ - String_FR_GetHoldingDuDela_Nomad_1
+ - String_FR_GetHoldingDuDela_Nomad_2
+ - String_FR_GetHoldingDuDela_Nomad_3
+ - String_FR_GetHoldingDuDela_Tribal_1
+ - String_FR_GetHoldingDuDela_Tribal_2
+ - String_FR_GetHoldingDuDela_Tribal_3
+ - String_FR_GetHoldingDuDela_City_1
+ - String_FR_GetHoldingDuDela_City_2
+ - String_FR_GetHoldingDuDela_City_3
+ - String_FR_GetHoldingDuDela_Fallback_1
+# GetCapitalHoldingAuAla
+ - String_FR_FALLBACK_GetCapitalHoldingAuAla
+ - String_FR_GetHoldingAuAla_Castle_1
+ - String_FR_GetHoldingAuAla_Castle_2
+ - String_FR_GetHoldingAuAla_Castle_3
+ - String_FR_GetHoldingAuAla_Temple_1
+ - String_FR_GetHoldingAuAla_Nomad_1
+ - String_FR_GetHoldingAuAla_Nomad_2
+ - String_FR_GetHoldingAuAla_Nomad_3
+ - String_FR_GetHoldingAuAla_Tribal_1
+ - String_FR_GetHoldingAuAla_Tribal_2
+ - String_FR_GetHoldingAuAla_Tribal_3
+ - String_FR_GetHoldingAuAla_City_1
+ - String_FR_GetHoldingAuAla_City_2
+ - String_FR_GetHoldingAuAla_City_3
+ - String_FR_GetHoldingAuAla_Fallback_1
+# GetHoldingDuDela
+ - String_FR_FALLBACK_GetHoldingDuDela
+ - String_FR_GetHoldingDuDela_Castle_1
+ - String_FR_GetHoldingDuDela_Castle_2
+ - String_FR_GetHoldingDuDela_Castle_3
+ - String_FR_GetHoldingDuDela_Temple_1
+ - String_FR_GetHoldingDuDela_Nomad_1
+ - String_FR_GetHoldingDuDela_Nomad_2
+ - String_FR_GetHoldingDuDela_Nomad_3
+ - String_FR_GetHoldingDuDela_Tribal_1
+ - String_FR_GetHoldingDuDela_Tribal_2
+ - String_FR_GetHoldingDuDela_Tribal_3
+ - String_FR_GetHoldingDuDela_City_1
+ - String_FR_GetHoldingDuDela_City_2
+ - String_FR_GetHoldingDuDela_City_3
+ - String_FR_GetHoldingDuDela_settlement
+# GetHouseOfWorshipDuDela
+ - String_FR_GetHouseOfWorshipDuDela_Pagan
+ - String_FR_GetHouseOfWorshipDuDela_Christian
+ - String_FR_GetHouseOfWorshipDuDela_Muslim
+ - String_FR_GetHouseOfWorshipDuDela_Pagan
+ - String_FR_GetHouseOfWorshipDuDela_Zoroastrian
+ - String_FR_GetHouseOfWorshipDuDela_Jewish
+ - String_FR_GetHouseOfWorshipDuDela_Hindu
+ - String_FR_GetHouseOfWorshipDuDela_Buddhist
+ - String_FR_GetHouseOfWorshipDuDela_Jain
+ - String_FR_GetHouseOfWorshipDuDela_Taoist
+# GetHouseOfWorshipUnUne
+ - String_FR_GetHouseOfWorshipUnUne_Pagan
+ - String_FR_GetHouseOfWorshipUnUne_Christian
+ - String_FR_GetHouseOfWorshipUnUne_Muslim
+ - String_FR_GetHouseOfWorshipUnUne_Pagan
+ - String_FR_GetHouseOfWorshipUnUne_Zoroastrian
+ - String_FR_GetHouseOfWorshipUnUne_Jewish
+ - String_FR_GetHouseOfWorshipUnUne_Hindu
+ - String_FR_GetHouseOfWorshipUnUne_Buddhist
+ - String_FR_GetHouseOfWorshipUnUne_Jain
+ - String_FR_GetHouseOfWorshipUnUne_Taoist
+# GetReligiousPersonMascFem
+ - String_FR_Religion_fidele
+ - String_FR_Religion_catholic_Masc
+ - String_FR_ReligionGroups_christian_Masc
+ - String_FR_ReligionGroups_muslim_Masc
+ - String_FR_ReligionGroups_jewish_group_Masc
+ - String_FR_ReligionGroups_zoroastrian_group_Masc
+ - String_FR_Religion_buddhist_Masc
+ - String_FR_Religion_jain_Masc
+ - String_FR_Religion_hindu_Masc
+ - String_FR_Religion_taoist_Masc
+ - String_FR_Religion_norse_pagan_Masc
+ - String_FR_Religion_slavic_pagan_Masc
+ - String_FR_Religion_baltic_pagan_Masc
+ - String_FR_Religion_finnish_pagan_Masc
+ - String_FR_Religion_west_african_pagan_Masc
+ - String_FR_Religion_tengri_pagan_Masc
+ - String_FR_Religion_zun_pagan_Masc
+ - String_FR_Religion_catholic_Fem
+ - String_FR_ReligionGroups_christian_Fem
+ - String_FR_ReligionGroups_muslim_Fem
+ - String_FR_ReligionGroups_jewish_group_Fem
+ - String_FR_ReligionGroups_zoroastrian_group_Fem
+ - String_FR_Religion_buddhist_Fem
+ - String_FR_Religion_jain_Fem
+ - String_FR_Religion_hindu_Fem
+ - String_FR_Religion_taoist_Fem
+ - String_FR_Religion_norse_pagan_Fem
+ - String_FR_Religion_slavic_pagan_Fem
+ - String_FR_Religion_baltic_pagan_Fem
+ - String_FR_Religion_finnish_pagan_Fem
+ - String_FR_Religion_west_african_pagan_Fem
+ - String_FR_Religion_tengri_pagan_Fem
+ - String_FR_Religion_zun_pagan_Fem
+ - String_FR_FALLBACK_GetReligiousPersonMascFem
+# GetDWSettlementAuAla
+ - String_FR_FALLBACK_GetDWSettlementAuAla
+ - String_FR_town_AuAla
+ - String_FR_camp_AuAla
+# GetDWDevilDuDela
+ - String_FR_DevilGodDuDela_Satan
+ - String_FR_DevilGodDuDela_Iblis
+ - String_FR_DevilGodDuDela_Ahriman
+ - String_FR_DevilGodDuDela_Chernobog
+ - String_FR_DevilGodDuDela_Kali
+ - String_FR_DevilGodDuDela_Erlik
+ - String_FR_DevilGodDuDela_Hel
+ - String_FR_DevilGodDuDela_Bacchus
+ - String_FR_DevilGodDuDela_Cagn
+ - String_FR_FALLBACK_GetDWDevilDuDela
+# GetMatterOfImportanceOnA
+ - String_FR_FALLBACK_GetMatterOfImportanceOnA
+ - String_FR_GetMatterOfImportanceOnA_daughter
+ - String_FR_GetMatterOfImportanceOnA_son
+ - String_FR_GetMatterOfImportanceOnA_GetHusbandWifeOpp
+ - String_FR_GetMatterOfImportanceOnA_investments
+ - String_FR_GetMatterOfImportanceOnA_garden
+ - String_FR_GetMatterOfImportanceOnA_building_plans
+ - String_FR_GetMatterOfImportanceOnA_sword_practice
+ - String_FR_GetMatterOfImportanceOnA_tome_collection
+ - String_FR_GetMatterOfImportanceOnA_friends
+ - String_FR_GetMatterOfImportanceOnA_love
+ - String_FR_GetMatterOfImportanceOnA_dog
+ - String_FR_GetMatterOfImportanceOnA_cat
+ - String_FR_GetMatterOfImportanceOnA_health
+# GetComplimentAdjectiveMascFem
+ - String_FR_FALLBACK_GetComplimentAdjectiveMascFem
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Masc
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Masc
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Masc
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Masc
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Fem
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Fem
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Fem
+ - String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Fem
+# GetDWReasonToJoinVariante
+ - String_FR_GetDWReasonToJoinVariante_ill_lover
+ - String_FR_GetDWReasonToJoinVariante_ill_spouse
+ - String_FR_GetDWReasonToJoinVariante_ill_child
+ - String_FR_GetDWReasonToJoinVariante_money_troubles
+ - String_FR_GetDWReasonToJoinVariante_has_a_rival
+ - String_FR_GetDWReasonToJoinVariante_illness
+ - String_FR_GetDWReasonToJoinVariante_battle_luck
+ - String_FR_GetDWReasonToJoinVariante_GetDWReasonToJoin_fallback
+# GetHouseLeLa
+ - String_FR_longhouse_lela
+ - String_FR_pavillion_lela
+ - String_FR_palace_lela
+# GetHouseDuDela
+ - String_FR_longhouse_dudela
+ - String_FR_pavillion_dudela
+ - String_FR_palace_dudela
+# GetRandomMythologicalCreatureVariante
+ - String_FR_random_mythological_creature_variante_dragon
+ - String_FR_random_mythological_creature_variante_giant_snail
+ - String_FR_random_mythological_creature_variante_hydra
+ - String_FR_random_mythological_creature_variante_gorgon
+ - String_FR_random_mythological_creature_variante_harpy
+ - String_FR_random_mythological_creature_variante_siren
+ - String_FR_random_mythological_creature_variante_giant
+ - String_FR_random_mythological_creature_variante_kraken
+ - String_FR_random_mythological_creature_variante_griffin
+ - String_FR_random_mythological_creature_variante_basilisk
+ - String_FR_random_mythological_creature_variante_manticore
+ - String_FR_random_mythological_creature_variante_cyclops
+ - String_FR_random_mythological_creature_variante_sleipnir
+ - String_FR_random_mythological_creature_variante_fenrir
+ - String_FR_random_mythological_creature_variante_j
+ - String_FR_random_mythological_creature_variante_nidhogg
+ - String_FR_random_mythological_creature_variante_draugr
+ - String_FR_random_mythological_creature_variante_chimera
+ - String_FR_random_mythological_creature_variante_dryad
+# Get_on_DuelWeapon
+ - String_Get_on_DuelWeapon_long_sword
+ - String_Get_on_DuelWeapon_short_sword
+ - String_Get_on_DuelWeapon_great_sword
+ - String_Get_on_DuelWeapon_bastard_sword
+ - String_Get_on_DuelWeapon_jian_sword
+ - String_Get_on_DuelWeapon_jewelled_sword
+ - String_Get_on_DuelWeapon_dagger
+ - String_Get_on_DuelWeapon_wooden_sword
+ - String_Get_on_DuelWeapon_scimitar
+ - String_Get_on_DuelWeapon_axe
+ - String_Get_on_DuelWeapon_battle_axe
+ - String_Get_on_DuelWeapon_mace
+ - String_Get_on_DuelWeapon_flail
+ - String_Get_on_DuelWeapon_flanged_mace
+ - String_Get_on_DuelWeapon_maul
+ - String_Get_on_DuelWeapon_morning_star
+ - String_Get_on_DuelWeapon_wooden_staff
+ - String_Get_on_DuelWeapon_wooden_club
+ - String_Get_on_DuelWeapon_practice_spear
+ - String_Get_on_DuelWeapon_spear
+ - String_Get_on_DuelWeapon_bare_hands
+ - String_Get_on_DuelWeapon_gun
+ - String_Get_on_DuelWeapon_my_artifact_weapon_1
+ - String_Get_on_DuelWeapon_my_artifact_weapon_2
+ - String_Get_on_DuelWeapon_sword
+# Get_on_BodyPartInjured
+ - String_Get_on_BodyPartInjured_eye
+ - String_Get_on_BodyPartInjured_hand
+ - String_Get_on_BodyPartInjured_leg
+ - String_Get_on_BodyPartInjured_face
+ - String_Get_on_BodyPartInjured_chest
+ - String_Get_on_BodyPartInjured_body
+ - String_Get_on_BodyPartInjured_shoulder
+ - String_Get_on_BodyPartInjured_chest
+# Get_au_BodyPartInjured
+ - String_Get_au_BodyPartInjured_eye
+ - String_Get_au_BodyPartInjured_hand
+ - String_Get_au_BodyPartInjured_leg
+ - String_Get_au_BodyPartInjured_face
+ - String_Get_au_BodyPartInjured_chest
+ - String_Get_au_BodyPartInjured_body
+ - String_Get_au_BodyPartInjured_shoulder
+ - String_Get_au_BodyPartInjured_chest
+# GetLegumeIncapable
+ - String_FR_GetLegumeIncapable_male
+ - String_FR_GetLegumeIncapable_female
+# GetLarveVermisseau
+ - String_FR_GetLarveVermisseau_male
+ - String_FR_GetLarveVermisseau_female
+# Get_juifs
+ - String_FR_Get_juifs_normal
+ - String_FR_Get_juifs_random
+# Get_du_RealmFull
+ - String_FR_Get_du_RealmFull
+# Get_en_RealmFull
+ - String_FR_Get_en_RealmFull
+# Get_le_RealmFull
+ - String_FR_Get_le_RealmFull
+# Get_au_RealmFull
+ - String_FR_Get_au_RealmFull
+# Get_le_Realm
+ - String_FR_Get_le_Realm
+# Get_du_Realm
+ - String_FR_Get_du_Realm
+# Get_en_Realm
+ - String_FR_Get_en_Realm
+# Get_du_TitledFirstName
+ - String_FR_Get_du_TitledFirstName
+# Get_le_TitledFirstName
+ - String_FR_Get_le_TitledFirstName
+# Get_Le_TitledFirstName
+ - String_FR_Get_Le_TitledFirstName
+# Get_au_TitledFirstName
+ - String_FR_Get_au_TitledFirstName
+# Get_Au_TitledFirstName
+ - String_FR_Get_Au_TitledFirstName
+# Get_e_TitledFirstName
+ - String_FR_Get_e_TitledFirstName
+# Get_du_TitledName
+ - String_FR_Get_du_TitledName
+# Get_le_TitledName
+ - String_FR_Get_le_TitledName
+# Get_Le_TitledName
+ - String_FR_Get_Le_TitledName
+# Get_au_TitledName
+ - String_FR_Get_au_TitledName
+# Get_Au_TitledName
+ - String_FR_Get_Au_TitledName
+# Get_e_TitledName
+ - String_FR_Get_e_TitledName
+# Get_du_TitledFirstNameJ
+ - String_FR_Get_du_TitledFirstNameJ
+# Get_le_TitledFirstNameJ
+ - String_FR_Get_le_TitledFirstNameJ
+# Get_Le_TitledFirstNameJ
+ - String_FR_Get_Le_TitledFirstNameJ
+# Get_au_TitledFirstNameJ
+ - String_FR_Get_au_TitledFirstNameJ
+# Get_Au_TitledFirstNameJ
+ - String_FR_Get_Au_TitledFirstNameJ
+# Get_e_TitledFirstNameJ
+ - String_FR_Get_e_TitledFirstNameJ
+# Get_du_TitledNameJ
+ - String_FR_Get_du_TitledNameJ
+# Get_le_TitledNameJ
+ - String_FR_Get_le_TitledNameJ
+# Get_Le_TitledNameJ
+ - String_FR_Get_Le_TitledNameJ
+# Get_au_TitledNameJ
+ - String_FR_Get_au_TitledNameJ
+# Get_Au_TitledNameJ
+ - String_FR_Get_Au_TitledNameJ
+# Get_e_TitledNameJ
+ - String_FR_Get_e_TitledNameJ
+# Get_du_Society
+ - String_FR_Get_du_Society
+# Get_le_Society
+ - String_FR_Get_le_Society
+# Get_Le_Society
+ - String_FR_Get_Le_Society
+# Get_au_Society
+ - String_FR_Get_au_Society
+# Get_le_SocietyRank
+ - String_FR_Get_le_SocietyRank
+# Get_Le_SocietyRank
+ - String_FR_Get_Le_SocietyRank
+# Get_au_SocietyRank
+ - String_FR_Get_au_SocietyRank
+# Get_du_SocietyRank
+ - String_FR_Get_du_SocietyRank
+# Get_e_SocietyRank
+ - String_FR_Get_e_SocietyRank
+# Get_le_JobTitle
+ - String_FR_Get_le_JobTitle
+# Get_Le_JobTitle
+ - String_FR_Get_Le_JobTitle
+# Get_du_JobTitle
+ - String_FR_Get_du_JobTitle
+# Get_au_JobTitle
+ - String_FR_Get_au_JobTitle
+# Get_on_JobTitle
+ - String_FR_Get_on_JobTitle
+# Get_e_JobTitle
+ - String_FR_Get_e_JobTitle
+# Get_du_SelectedIngredient_1
+ - String_FR_Get_du_SelectedIngredient_1
+# Get_du_SelectedIngredient_2
+ - String_FR_Get_du_SelectedIngredient_2
+# Get_le_SelectedIngredient_1
+ - String_FR_Get_le_SelectedIngredient_1
+# Get_le_SelectedIngredient_2
+ - String_FR_Get_le_SelectedIngredient_2
+# Get_e_SelectedIngredient_1
+ - String_FR_Get_e_SelectedIngredient_1
+# Get_e_SelectedIngredient_2
+ - String_FR_Get_e_SelectedIngredient_2
+# Get_du_HighGod
+ - String_FR_Get_du_HighGod
+# Get_au_HighGod
+ - String_FR_Get_au_HighGod
+# Get_le_HighGod
+ - String_FR_Get_le_HighGod
+# Get_Le_HighGod
+ - String_FR_Get_Le_HighGod
+# Get_du_HighGodTrue
+ - String_FR_Get_du_HighGodTrue
+# Get_au_HighGodTrue
+ - String_FR_Get_au_HighGodTrue
+# Get_le_HighGodTrue
+ - String_FR_Get_le_HighGodTrue
+# Get_du_HighGodSecret
+ - String_FR_Get_du_HighGodSecret
+# Get_le_Scripture
+ - String_FR_Get_le_Scripture
+# Get_du_Scripture
+ - String_FR_Get_du_Scripture
+# Get_du_ScriptureSecret
+ - String_FR_Get_du_ScriptureSecret
+# Get_le_ScriptureSecret
+ - String_FR_Get_le_ScriptureSecret
+# GetRaidCD
+ - string_raid_cd
+# GetNegotiateCD
+ - string_negotiate_cd
+# GetSmithCD
+ - string_smith_cd
+# GetShatteredInfo
+ - shattered_limited_info
+ - shattered_long_info
+# GetShatteredJadeInfo
+ - shattered_jade_info
+# GetHolyOrderDonationCD
+ - donate_to_holy_order_cd
+# GetCrusadePledgeCD
+ - string_pledged_to_crusade_cooldown
+# GetCrusadeUnpledgeCD
+ - string_unpledged_to_crusade_cooldown
+# GetDharmic
+ - string_Dharmic_alt
+ - string_Dharmic
+# GetGermanic
+ - string_Germanic_alt
+ - string_Germanic
+# GetNubia
+ - string_Nubia_alt
+ - string_Nubia
+# GetLongbowDesc
+ - ca_culture_saxon_english_1_desc_RANDOM
+ - ca_culture_saxon_english_1_desc_REAL
+# GetMoors
+ - ca_culture_moor_alt
+ - ca_culture_moor
+# GetMoorish
+ - ca_culture_moorish_alt
+ - ca_culture_moorish
+# GetHimalayanDesc
+ - ca_culture_tibetan_desc_altered
+ - ca_culture_tibetan_desc_original
+# GetSerbianDesc
+ - ca_culture_group_south_slavic_1_desc_altered
+ - ca_culture_group_south_slavic_1_desc_original
+# GetFlemishDesc
+ - ca_culture_dutch_1_desc_altered
+ - ca_culture_dutch_1_desc_original
+# GetSpanishCatolica
+ - string_catholic_spanish_dynamic
+ - string_catholic_spanish_a
+# GetRandomHREPrefix
+ - hre_holy
+ - hre_divine
+ - hre_hallowed
+ - hre_sacrosanct
+ - hre_blessed
+ - hre_holy
+# GetFrenchCatholicisme
+ - string_catholic_french_dynamic_isme
+ - string_catholic_french_catholicisme
+# GetDharmicOrRandom
+ - string_holywar_random_name
+ - string_holywar_dharmic
+# GetChristendomOrRandom
+ - string_christendom
+ - string_random_group_name
+# GetJewsName
+ - string_jews
+ - string_random_jews_name
+# GetJewryName
+ - string_jewry
+ - string_random_jews_name
+# GetReligiousCommunityName_catholic
+ - alt_start_community_name_catholic
+ - secret_religious_society_REAL_catholic
+# GetReligiousCommunityName_cathar
+ - alt_start_community_name_cathar
+ - secret_religious_society_REAL_cathar
+# GetReligiousCommunityName_fraticelli
+ - alt_start_community_name_fraticelli
+ - secret_religious_society_REAL_fraticelli
+# GetReligiousCommunityName_waldensian
+ - alt_start_community_name_waldensian
+ - secret_religious_society_REAL_waldensian
+# GetReligiousCommunityName_lollard
+ - alt_start_community_name_lollard
+ - secret_religious_society_REAL_lollard
+# GetReligiousCommunityName_orthodox
+ - alt_start_community_name_orthodox
+ - secret_religious_society_REAL_orthodox
+# GetReligiousCommunityName_miaphysite
+ - alt_start_community_name_miaphysite
+ - secret_religious_society_REAL_miaphysite
+# GetReligiousCommunityName_monophysite
+ - alt_start_community_name_monophysite
+ - secret_religious_society_REAL_monophysite
+# GetReligiousCommunityName_bogomilist
+ - alt_start_community_name_bogomilist
+ - secret_religious_society_REAL_bogomilist
+# GetReligiousCommunityName_monothelite
+ - alt_start_community_name_monothelite
+ - secret_religious_society_REAL_monothelite
+# GetReligiousCommunityName_iconoclast
+ - alt_start_community_name_iconoclast
+ - secret_religious_society_REAL_iconoclast
+# GetReligiousCommunityName_paulician
+ - alt_start_community_name_paulician
+ - secret_religious_society_REAL_paulician
+# GetReligiousCommunityName_nestorian
+ - alt_start_community_name_nestorian
+ - secret_religious_society_REAL_nestorian
+# GetReligiousCommunityName_messalian
+ - alt_start_community_name_messalian
+ - secret_religious_society_REAL_messalian
+# GetReligiousCommunityName_sunni
+ - alt_start_community_name_sunni
+ - secret_religious_society_REAL_sunni
+# GetReligiousCommunityName_zikri
+ - alt_start_community_name_zikri
+ - secret_religious_society_REAL_zikri
+# GetReligiousCommunityName_yazidi
+ - alt_start_community_name_yazidi
+ - secret_religious_society_REAL_yazidi
+# GetReligiousCommunityName_ibadi
+ - alt_start_community_name_ibadi
+ - secret_religious_society_REAL_ibadi
+# GetReligiousCommunityName_kharijite
+ - alt_start_community_name_kharijite
+ - secret_religious_society_REAL_kharijite
+# GetReligiousCommunityName_shiite
+ - alt_start_community_name_shiite
+ - secret_religious_society_REAL_shiite
+# GetReligiousCommunityName_druze
+ - alt_start_community_name_druze
+ - secret_religious_society_REAL_druze
+# GetReligiousCommunityName_hurufi
+ - alt_start_community_name_hurufi
+ - secret_religious_society_REAL_hurufi
+# GetReligiousCommunityName_norse_pagan_reformed
+ - alt_start_community_name_norse_pagan_reformed
+ - secret_religious_society_REAL_norse_pagan_reformed
+# GetReligiousCommunityName_norse_pagan
+ - alt_start_community_name_norse_pagan
+ - secret_religious_society_REAL_norse_pagan
+# GetReligiousCommunityName_tengri_pagan
+ - alt_start_community_name_tengri_pagan
+ - secret_religious_society_REAL_tengri_pagan
+# GetReligiousCommunityName_tengri_pagan_reformed
+ - alt_start_community_name_tengri_pagan_reformed
+ - secret_religious_society_REAL_tengri_pagan_reformed
+# GetReligiousCommunityName_baltic_pagan_reformed
+ - alt_start_community_name_baltic_pagan_reformed
+ - secret_religious_society_REAL_baltic_pagan_reformed
+# GetReligiousCommunityName_baltic_pagan
+ - alt_start_community_name_baltic_pagan
+ - secret_religious_society_REAL_baltic_pagan
+# GetReligiousCommunityName_finnish_pagan_reformed
+ - alt_start_community_name_finnish_pagan_reformed
+ - secret_religious_society_REAL_finnish_pagan_reformed
+# GetReligiousCommunityName_finnish_pagan
+ - alt_start_community_name_finnish_pagan
+ - secret_religious_society_REAL_finnish_pagan
+# GetReligiousCommunityName_aztec_reformed
+ - alt_start_community_name_aztec_reformed
+ - secret_religious_society_REAL_aztec_reformed
+# GetReligiousCommunityName_aztec
+ - alt_start_community_name_aztec
+ - secret_religious_society_REAL_aztec
+# GetReligiousCommunityName_slavic_pagan_reformed
+ - alt_start_community_name_slavic_pagan_reformed
+ - secret_religious_society_REAL_slavic_pagan_reformed
+# GetReligiousCommunityName_slavic_pagan
+ - alt_start_community_name_slavic_pagan
+ - secret_religious_society_REAL_slavic_pagan
+# GetReligiousCommunityName_west_african_pagan_reformed
+ - alt_start_community_name_west_african_pagan_reformed
+ - secret_religious_society_REAL_west_african_pagan_reformed
+# GetReligiousCommunityName_west_african_pagan
+ - alt_start_community_name_west_african_pagan
+ - secret_religious_society_REAL_west_african_pagan
+# GetReligiousCommunityName_zun_pagan
+ - alt_start_community_name_zun_pagan
+ - secret_religious_society_REAL_zun_pagan
+# GetReligiousCommunityName_zun_pagan_reformed
+ - alt_start_community_name_zun_pagan_reformed
+ - secret_religious_society_REAL_zun_pagan_reformed
+# GetReligiousCommunityName_bon
+ - alt_start_community_name_bon
+ - secret_religious_society_REAL_bon
+# GetReligiousCommunityName_bon_reformed
+ - alt_start_community_name_bon_reformed
+ - secret_religious_society_REAL_bon_reformed
+# GetReligiousCommunityName_hellenic_pagan_reformed
+ - alt_start_community_name_hellenic_pagan_reformed
+ - secret_religious_society_REAL_hellenic_pagan_reformed
+# GetReligiousCommunityName_hellenic_pagan
+ - alt_start_community_name_hellenic_pagan
+ - secret_religious_society_REAL_hellenic_pagan
+# GetReligiousCommunityName_zoroastrian
+ - alt_start_community_name_zoroastrian
+ - secret_religious_society_REAL_zoroastrian
+# GetReligiousCommunityName_mazdaki
+ - alt_start_community_name_mazdaki
+ - secret_religious_society_REAL_mazdaki
+# GetReligiousCommunityName_manichean
+ - alt_start_community_name_manichean
+ - secret_religious_society_REAL_manichean
+# GetReligiousCommunityName_khurmazta
+ - alt_start_community_name_khurmazta
+ - secret_religious_society_REAL_khurmazta
+# GetReligiousCommunityName_jewish
+ - alt_start_community_name_jewish
+ - secret_religious_society_REAL_jewish
+# GetReligiousCommunityName_samaritan
+ - alt_start_community_name_samaritan
+ - secret_religious_society_REAL_samaritan
+# GetReligiousCommunityName_karaite
+ - alt_start_community_name_karaite
+ - secret_religious_society_REAL_karaite
+# GetReligiousCommunityName_hindu
+ - alt_start_community_name_hindu
+ - secret_religious_society_REAL_hindu
+# GetReligiousCommunityName_buddhist
+ - alt_start_community_name_buddhist
+ - secret_religious_society_REAL_buddhist
+# GetReligiousCommunityName_jain
+ - alt_start_community_name_jain
+ - secret_religious_society_REAL_jain
+# GetReligiousCommunityName_taoist
+ - alt_start_community_name_taoist
+ - secret_religious_society_REAL_taoist
+# GetChinaGermanic
+ - string_germanic_random_like
+ - string_germanic_like
+# GetChinaFinnoMagyar
+ - string_finnomagyar_random_like
+ - string_finnomagyar_like
+# GetChinaBaltoSlavic
+ - string_baltoslavic_random_like
+ - string_baltoslavic_like
+# GetChinaAfrican
+ - string_african_random_like
+ - string_african_like
+# GetChinaZunist
+ - string_zun_random_like
+ - string_zun_like
+# GetChinaJews
+ - string_jew_random_like
+ - string_jew_like
+# GetChristName
+ - string_christ_random
+ - string_christ
+# GetLucifersOwnSocietyName
+ - the_satanists_random
+ - the_satanists_real
+# GetLucifersOwnSocietyDesc
+ - devil_worshiper_desc_random
+ - the_satanists_desc_real
+# GetLucifersOwnRecruit
+ - devil_worshiper_recruit_random
+ - satanists_recruit_real
+# GetLucifersOwnRecruitDesc
+ - devil_worshiper_recruit_desc_random
+ - satanists_recruit_desc_real
+# GetLucifersOwnRecruitBlockDesc
+ - devil_worshipers_recruit_block_tooltip_random
+ - satanists_recruit_block_tooltip_real
+# GetHelSocietyName
+ - the_trollcrafters_random
+ - the_trollcrafters_real
+# GetHelSocietyDesc
+ - devil_worshiper_desc_random
+ - the_trollcrafters_desc_real
+# GetHelRecruit
+ - devil_worshiper_recruit_random
+ - trollcrafters_recruit_real
+# GetHelRecruitDesc
+ - devil_worshiper_recruit_desc_random
+ - trollcrafters_recruit_desc_real
+# GetHelRecruitBlockDesc
+ - devil_worshipers_recruit_block_tooltip_random
+ - trollcrafters_recruit_block_tooltip_real
+# GetKaliSocietyName
+ - the_cult_of_kali_random
+ - the_cult_of_kali_real
+# GetKaliSocietyDesc
+ - devil_worshiper_desc_random
+ - the_cult_of_kali_desc_real
+# GetKaliRecruit
+ - devil_worshiper_recruit_random
+ - cult_of_kali_recruit_real
+# GetKaliRecruitDesc
+ - devil_worshiper_recruit_desc_random
+ - cult_of_kali_recruit_desc_real
+# GetKaliRecruitBlockDesc
+ - devil_worshipers_recruit_block_tooltip_random
+ - cult_of_kali_recruit_block_tooltip_real
+# GetColdOnesSocietyName
+ - the_cold_ones_random
+ - the_cold_ones_real
+# GetColdOnesSocietyDesc
+ - devil_worshiper_desc_random
+ - the_cold_ones_desc_real
+# GetColdOnesRecruit
+ - devil_worshiper_recruit_random
+ - cold_ones_recruit_real
+# GetColdOnesRecruitDesc
+ - devil_worshiper_recruit_desc_random
+ - cold_ones_recruit_desc_real
+# GetColdOnesRecruitBlockDesc
+ - devil_worshipers_recruit_block_tooltip_random
+ - cold_ones_recruit_block_tooltip_real
+# GetPlaguebringersSocietyName
+ - the_plaguebringers_random
+ - the_plaguebringers_real
+# GetPlaguebringersSocietyDesc
+ - devil_worshiper_desc_random
+ - the_plaguebringers_desc_real
+# GetPlaguebringersRecruit
+ - devil_worshiper_recruit_random
+ - plaguebringers_recruit_real
+# GetPlaguebringersRecruitDesc
+ - devil_worshiper_recruit_desc_random
+ - plaguebringers_recruit_desc_real
+# GetPlaguebringersRecruitBlockDesc
+ - devil_worshipers_recruit_block_tooltip_random
+ - plaguebringers_recruit_block_tooltip_real
+# GetAssassinsSocietyDesc
+ - the_assassins_desc_random
+ - the_assassins_desc_real
+# GetBenedictineSocietyName
+ - monastic_order_benedictine_random
+ - monastic_order_benedictine_real
+# GetBenedictineSocietyDesc
+ - monastic_order_benedictine_desc_random
+ - monastic_order_benedictine_desc_real
+# GetDominicanSocietyName
+ - monastic_order_dominican_random
+ - monastic_order_dominican_real
+# GetDominicanSocietyDesc
+ - monastic_order_dominican_desc_random
+ - monastic_order_dominican_desc_real
+# GetSaintBasilSocietyName
+ - monastic_order_orthodox_random
+ - monastic_order_orthodox_real
+# GetSaintBasilSocietyDesc
+ - monastic_order_orthodox_desc_random
+ - monastic_order_orthodox_desc_real
+# GetSaintAbrahamSocietyName
+ - monastic_order_nestorian_random
+ - monastic_order_nestorian_real
+# GetSaintAbrahamSocietyDesc
+ - monastic_order_nestorian_desc_random
+ - monastic_order_nestorian_desc_real
+# GetSaintAnthonySocietyName
+ - monastic_order_monophysite_random
+ - monastic_order_monophysite_real
+# GetSaintAnthonySocietyDesc
+ - monastic_order_monophysite_desc_random
+ - monastic_order_monophysite_desc_real
+# GetAdvaitaMathaSocietyName
+ - monastic_order_hindu_random
+ - monastic_order_hindu_real
+# GetAdvaitaMathaSocietyDesc
+ - monastic_order_hindu_desc_random
+ - monastic_order_hindu_desc_real
+# GetSavakaSanghaSocietyName
+ - monastic_order_buddhist_random
+ - monastic_order_buddhist_real
+# GetSavakaSanghaSocietyDesc
+ - monastic_order_buddhist_desc_random
+ - monastic_order_buddhist_desc_real
+# GetSravakaSamghaSocietyName
+ - monastic_order_jain_random
+ - monastic_order_jain_real
+# GetSravakaSamghaSocietyDesc
+ - monastic_order_jain_desc_random
+ - monastic_order_jain_desc_real
+# GetNorseWarriorSocietyName
+ - warrior_lodge_norse_random
+ - warrior_lodge_norse_real
+# GetNorseWarriorSocietyDesc
+ - warrior_lodge_norse_desc_random
+ - warrior_lodge_norse_desc_real
+# GetTengriWarriorSocietyName
+ - warrior_lodge_tengri_random
+ - warrior_lodge_tengri_real
+# GetTengriWarriorSocietyDesc
+ - warrior_lodge_tengri_desc_random
+ - warrior_lodge_tengri_desc_real
+# GetBalticWarriorSocietyName
+ - warrior_lodge_baltic_random
+ - warrior_lodge_baltic_real
+# GetBalticWarriorSocietyDesc
+ - warrior_lodge_baltic_desc_random
+ - warrior_lodge_baltic_desc_real
+# GetFinnishWarriorSocietyName
+ - warrior_lodge_finnish_random
+ - warrior_lodge_finnish_real
+# GetFinnishWarriorSocietyDesc
+ - warrior_lodge_finnish_desc_random
+ - warrior_lodge_finnish_desc_real
+# GetSlavicWarriorSocietyName
+ - warrior_lodge_slavic_random
+ - warrior_lodge_slavic_real
+# GetSlavicWarriorSocietyDesc
+ - warrior_lodge_slavic_desc_random
+ - warrior_lodge_slavic_desc_real
+# GetWestAfricanWarriorSocietyName
+ - warrior_lodge_west_african_random
+ - warrior_lodge_west_african_real
+# GetWestAfricanWarriorSocietyDesc
+ - warrior_lodge_west_african_desc_random
+ - warrior_lodge_west_african_desc_real
+# GetZunWarriorSocietyName
+ - warrior_lodge_zun_random
+ - warrior_lodge_zun_real
+# GetZunWarriorSocietyDesc
+ - warrior_lodge_zun_desc_random
+ - warrior_lodge_zun_desc_real
+# GetBonWarriorSocietyName
+ - warrior_lodge_bon_random
+ - warrior_lodge_bon_real
+# GetBonWarriorSocietyDesc
+ - warrior_lodge_bon_desc_random
+ - warrior_lodge_bon_desc_real
+# GetHellenicWarriorSocietyName
+ - warrior_lodge_hellenic_random
+ - warrior_lodge_hellenic_real
+# GetHellenicWarriorSocietyDesc
+ - warrior_lodge_hellenic_desc_random
+ - warrior_lodge_hellenic_desc_real
+# GetReligiousSocietyDesc_bon
+ - alt_start_community_desc
+ - secret_religious_society_bon_desc_REAL
+# GetReligiousSocietyDesc_bon_reformed
+ - alt_start_community_desc
+ - secret_religious_society_bon_reformed_desc_REAL
+# GetReligiousSocietyDesc_hellenic_pagan
+ - alt_start_community_desc
+ - secret_religious_society_hellenic_pagan_desc_REAL
+# GetReligiousSocietyDesc_hellenic_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_hellenic_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_khurmazta
+ - alt_start_community_desc
+ - secret_religious_society_khurmazta_desc_REAL
+# GetReligiousSocietyDesc_taoist
+ - alt_start_community_desc
+ - secret_religious_society_taoist_desc_REAL
+# GetReligiousSocietyDesc_jewish
+ - alt_start_community_desc
+ - secret_religious_society_jewish_desc_REAL
+# GetReligiousSocietyDesc_zoroastrian
+ - alt_start_community_desc
+ - secret_religious_society_zoroastrian_desc_REAL
+# GetReligiousSocietyDesc_norse_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_norse_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_slavic_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_slavic_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_baltic_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_baltic_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_tengri_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_tengri_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_finnish_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_finnish_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_west_african_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_west_african_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_zun_pagan_reformed
+ - alt_start_community_desc
+ - secret_religious_society_zun_pagan_reformed_desc_REAL
+# GetReligiousSocietyDesc_catholic
+ - alt_start_community_desc
+ - secret_religious_society_catholic_desc_REAL
+# GetReligiousSocietyDesc_orthodox
+ - alt_start_community_desc
+ - secret_religious_society_orthodox_desc_REAL
+# GetReligiousSocietyDesc_sunni
+ - alt_start_community_desc
+ - secret_religious_society_sunni_desc_REAL
+# GetReligiousSocietyDesc_shiite
+ - alt_start_community_desc
+ - secret_religious_society_shiite_desc_REAL
+# GetReligiousSocietyDesc_hindu
+ - alt_start_community_desc
+ - secret_religious_society_hindu_desc_REAL
+# GetReligiousSocietyDesc_buddhist
+ - alt_start_community_desc
+ - secret_religious_society_buddhist_desc_REAL
+# GetReligiousSocietyDesc_jain
+ - alt_start_community_desc
+ - secret_religious_society_jain_desc_REAL
+# GetReligiousSocietyDesc_cathar
+ - alt_start_community_desc
+ - secret_religious_society_cathar_desc_REAL
+# GetReligiousSocietyDesc_fraticelli
+ - alt_start_community_desc
+ - secret_religious_society_fraticelli_desc_REAL
+# GetReligiousSocietyDesc_lollard
+ - alt_start_community_desc
+ - secret_religious_society_lollard_desc_REAL
+# GetReligiousSocietyDesc_waldensian
+ - alt_start_community_desc
+ - secret_religious_society_waldensian_desc_REAL
+# GetReligiousSocietyDesc_bogomilist
+ - alt_start_community_desc
+ - secret_religious_society_bogomilist_desc_REAL
+# GetReligiousSocietyDesc_monothelite
+ - alt_start_community_desc
+ - secret_religious_society_monothelite_desc_REAL
+# GetReligiousSocietyDesc_iconoclast
+ - alt_start_community_desc
+ - secret_religious_society_iconoclast_desc_REAL
+# GetReligiousSocietyDesc_paulician
+ - alt_start_community_desc
+ - secret_religious_society_paulician_desc_REAL
+# GetReligiousSocietyDesc_miaphysite
+ - alt_start_community_desc
+ - secret_religious_society_miaphysite_desc_REAL
+# GetReligiousSocietyDesc_monophysite
+ - alt_start_community_desc
+ - secret_religious_society_monophysite_desc_REAL
+# GetReligiousSocietyDesc_nestorian
+ - alt_start_community_desc
+ - secret_religious_society_nestorian_desc_REAL
+# GetReligiousSocietyDesc_messalian
+ - alt_start_community_desc
+ - secret_religious_society_messalian_desc_REAL
+# GetReligiousSocietyDesc_zikri
+ - alt_start_community_desc
+ - secret_religious_society_zikri_desc_REAL
+# GetReligiousSocietyDesc_yazidi
+ - alt_start_community_desc
+ - secret_religious_society_yazidi_desc_REAL
+# GetReligiousSocietyDesc_druze
+ - alt_start_community_desc
+ - secret_religious_society_druze_desc_REAL
+# GetReligiousSocietyDesc_hurufi
+ - alt_start_community_desc
+ - secret_religious_society_hurufi_desc_REAL
+# GetReligiousSocietyDesc_ibadi
+ - alt_start_community_desc
+ - secret_religious_society_ibadi_desc_REAL
+# GetReligiousSocietyDesc_kharijite
+ - alt_start_community_desc
+ - secret_religious_society_kharijite_desc_REAL
+# GetReligiousSocietyDesc_samaritan
+ - alt_start_community_desc
+ - secret_religious_society_samaritan_desc_REAL
+# GetReligiousSocietyDesc_karaite
+ - alt_start_community_desc
+ - secret_religious_society_karaite_desc_REAL
+# GetReligiousSocietyDesc_mazdaki
+ - alt_start_community_desc
+ - secret_religious_society_mazdaki_desc_REAL
+# GetReligiousSocietyDesc_manichean
+ - alt_start_community_desc
+ - secret_religious_society_manichean_desc_REAL
+# GetReligiousSocietyDesc_norse_pagan
+ - alt_start_community_desc
+ - secret_religious_society_norse_pagan_desc_REAL
+# GetReligiousSocietyDesc_baltic_pagan
+ - alt_start_community_desc
+ - secret_religious_society_baltic_pagan_desc_REAL
+# GetReligiousSocietyDesc_finnish_pagan
+ - alt_start_community_desc
+ - secret_religious_society_finnish_pagan_desc_REAL
+# GetReligiousSocietyDesc_slavic_pagan
+ - alt_start_community_desc
+ - secret_religious_society_slavic_pagan_desc_REAL
+# GetReligiousSocietyDesc_tengri_pagan
+ - alt_start_community_desc
+ - secret_religious_society_tengri_pagan_desc_REAL
+# GetReligiousSocietyDesc_aztec
+ - alt_start_community_desc
+ - secret_religious_society_aztec_desc_REAL
+# GetReligiousSocietyDesc_aztec_reformed
+ - alt_start_community_desc
+ - secret_religious_society_aztec_reformed_desc_REAL
+# GetReligiousSocietyDesc_west_african_pagan
+ - alt_start_community_desc
+ - secret_religious_society_west_african_pagan_desc_REAL
+# GetReligiousSocietyDesc_zun_pagan
+ - alt_start_community_desc
+ - secret_religious_society_zun_pagan_desc_REAL
+# GetBrahminDesc
+ - brahmin_desc_random
+ - brahmin_desc_real
+# GetKshatriyaDesc
+ - kshatriya_desc_random
+ - kshatriya_desc_real
+# GetVaishyaDesc
+ - vaishya_desc_random
+ - vaishya_desc_real
+# GetDuelWeapon
+ - String_long_sword
+ - String_short_sword
+ - String_great_sword
+ - String_bastard_sword
+ - String_jian_sword
+ - String_jewelled_sword
+ - String_dagger
+ - String_wooden_sword
+ - String_scimitar
+ - String_axe
+ - String_battle_axe
+ - String_mace
+ - String_flail
+ - String_flanged_mace
+ - String_maul
+ - String_morning_star
+ - String_wooden_staff
+ - String_wooden_club
+ - String_practice_spear
+ - String_spear
+ - String_bare_hands
+ - String_gun
+ - String_my_artifact_weapon_1
+ - String_my_artifact_weapon_2
+ - String_sword
+# GetBodyPartInjured
+ - String_eye
+ - String_hand
+ - String_leg
+ - String_face
+ - String_chest
+ - String_body
+ - String_shoulder
+ - String_chest
+# GetWeaponInjuringBlow
+ - String_severely_tear_body_part
+ - String_severely_break_body_part
+ - String_severely_injure_eye
+ - String_severely_shot
+ - String_severely_shot_eyes
+ - String_cut_body_part_off
+ - String_cut_their_body_part_out
+ - String_sever_their_body_part_from_body
+ - String_crush_their_body_part
+ - String_pierce_body_part_through
+ - String_take_body_part_out
+ - String_stick_body_part_out
+ - String_crack_bones_of_body_part
+ - String_slam_into_their_face
+ - String_smack_hard_across_body_part
+ - String_shot_not_lethal
+ - String_shot_not_lethal_eyes
+ - String_slam_their_head
+ - String_slam_their_limb
+ - String_slam_their_body
+ - String_crack_ribs
+ - String_smack_across_body_part
+ - String_trip_them
+ - String_hit_them_in_body_part
+ - String_hit_them_in_the_face
+ - String_knock_them_out
+ - String_shoot_mild
+ - String_shoot_them_dead
+ - String_pierce_body_part_through
+ - String_crush_their_head
+ - String_put_the_spear_through_their_head
+ - String_sever_their_head_from_their_body
+ - String_shoot_them_dead
+ - String_shoot_them_actually_dead
+ - String_injure_them
+# GetWeaponInjuringBlowOnMe
+ - String_severely_tear_my_body_part
+ - String_severely_break_my_body_part
+ - String_severely_injure_my_eye
+ - String_cut_my_body_part_off
+ - String_cut_my_body_part_out
+ - String_sever_my_body_part_from_body
+ - String_crush_my_body_part
+ - String_pierce_my_body_part_through
+ - String_take_my_body_part_out
+ - String_stick_my_body_part_out
+ - String_slam_into_my_face
+ - String_smack_hard_across_my_body_part
+ - String_crack_bones_of_my_body_part
+ - String_slam_my_limb
+ - String_slam_my_head
+ - String_slam_my_body
+ - String_crack_my_ribs
+ - String_smack_across_my_body_part
+ - String_trip_me
+ - String_hit_me_in_body_part
+ - String_hit_me_in_the_face
+ - String_knock_me_out
+ - String_shoot_me_mild
+ - String_shoot_me_dead
+ - String_sever_my_head_from_my_body
+ - String_crush_my_head
+ - String_put_their_spear_through_my_head
+ - String_shoot_me_dead
+ - String_shoot_me_actually_dead
+ - String_injure_me
+# GetWeaponSwinging
+ - string_bludgeoning
+ - string_cutting
+ - String_piercing
+ - String_piercing
+ - String_shooting
+ - string_cutting
+# GetDuelType
+ - String_sparring_match
+ - String_duel_for_honor
+ - String_fight_for_glory
+ - String_duel_to_the_death
+ - String_demonstration_duel
+ - String_duel
+# GetClaimDuelTitle
+ - String_for_specific_title
+ - String_for_all_titles
+ - String_A_Challenge
+# GetDuelWinningConditions
+ - String_blood_is_drawn
+ - String_one_of_us_lay_dead
+ - String_one_of_us_yields_from_injury
+ - String_only_one_of_us_remain_standing
+ - String_the_heavens_are_satisfied
+# GetDuelWeakness
+ - String_age
+ - String_venerable_age
+ - String_young_age
+ - String_very_young_age
+ - String_physical_condition
+ - String_unfortunate_physical_condition
+ - String_very_poor_health
+ - String_poor_health
+ - String_physical_condition
+# GetDuelNormbreakingReason
+ - String_woman
+ - String_priest_title
+ - String_priest_woman
+ - String_woman
+# GetClumsilyElegantly
+ - String_clumsily
+ - String_vigorously
+ - String_elegantly
+ - String_expertly
+ - String_slowly
+# GetButAndYet
+ - String_and
+ - String_but
+ - String_yet
+ - String_yet
+# GetClaimDuelDemand
+ - String_forfeit_claims_1
+ - String_forfeit_claims_2
+# GetForgiveReject
+ - String_takes_my_hand
+ - String_spits_in_my_face
+# GetBenevolentTrait
+ - charitable
+ - temperate
+ - patient
+ - kind
+ - humble
+ - trusting
+# GetMalevolentTrait
+ - deceitful
+ - cruel
+ - arbitrary
+ - wroth
+ - envious
+ - cynical
+ - proud
+ - paranoid
+ - possessed
+ - lunatic
+# GetKillingBlow
+ - String_bury_weapon_in_their_chest
+ - String_push_my_weapon_into_their_chest
+ - String_plunge_weapon_through_their_chest
+ - String_shoot_my_gun
+ - String_strike_at_their_neck
+# GetKillingBlowOnMe
+ - String_bury_weapon_in_my_chest
+ - String_push_their_weapon_into_my_chest
+ - String_plunge_weapon_through_my_chest
+ - String_shoot_their_gun
+ - String_strike_at_my_neck
+# GetKillingBlowOnMeShort
+ - String_killing_blow_sharp_on_me
+ - String_killing_blow_blunt_on_me
+ - String_killing_blow_piercing_on_me
+ - String_shoot_my_gun_short
+ - String_killing_blow_sharp_on_me
+# GetKillingBlowShort
+ - String_killing_blow_sharp_on_them
+ - String_killing_blow_blunt_on_them
+ - String_killing_blow_piercing_on_them
+ - String_shoot_them_short
+ - String_killing_blow_sharp_on_them
+# GetOnCombatDeathDesc
+ - string_flailing_miserably
+ - string_cut_down_with_ease
+ - string_resisted_bravely
+ - string_took_a_blow_to_the_head
+ - string_could_have_made_it_A
+ - string_could_have_made_it_B
+ - string_put_up_a_fight
+ - string_dominated_the_battlefield
+ - string_dominated_the_battlefield
+ - string_dominated_the_battlefield
+ - string_GetOnCombatDeathDesc_fallback
+# GetEnemySoldierDesc
+ - string_barbarian
+ - string_pompous
+ - string_haphazard
+ - string_villainous
+# GetMilitarySquadPride
+ - string_attention_to_detail
+ - string_strategic_initiative
+ - string_camaraderie
+ - string_unconventional_tactics
+ - string_consistency
+ - string_camaraderie
+# GetRidingMarching
+ - string_riding
+ - string_marching
+ - string_marching
+# GetWarhorseName
+ - string_Lightning
+ - string_Sky
+ - string_Dragon
+ - string_Arrow
+ - string_Lightning
+# GetDuelTitle
+ - string_duel_in_on_the_terrain
+ - string_heroic_duel
+ - string_legendary_duel
+ - string_claim_duel
+ - duel_title
+# GetDuelOptionAvailable
+ - string_available_due_to_duelist_skill_better_than_enemy
+ - string_available_due_to_high_duelist_skill
+# GetDaringDuelOptionAvailable
+ - string_available_due_to_duelist_skill_worse_than_enemy
+ - string_available_due_to_low_duelist_skill
+# GetBattleRescueDesc
+ - string_good_rescue
+ - string_cool_rescue
+ - string_lucky_rescue
+ - string_bad_rescue
+ - string_fatal_rescue
+ - string_good_rescue
+# GetNegativeDuelSkillTerm
+ - string_an_abysmal
+ - string_a_very_poor
+ - string_a_poor
+ - string_a_lacking
+ - string_a_mediocre
+ - string_a_mediocre
+# GetHowWoundedDidIBecome
+ - string_severely_injured_notify
+ - string_wounded_notify
+ - string_unscathed_notify
+# GetMyOpinionOfYourChoice
+ - string_appreciated_choice
+ - string_thought_choice_beneath_me
+ - string_feared_for_life
+ - string_poor_choice
+ - string_appreciated_choice
+# GetEducationReaction
+ - String_strapped_on_their_weapon
+ - String_sent_for_diplomatic_advice
+ - String_slammed_their_ledgers_shut
+ - String_twirled_a_dagger_menacingly
+ - String_ordered_scribes_be_present
+# GetPoisonDefense
+ - String_spymaster_averted_it
+ - String_they_averted_it_themselves
+ - String_they_lucked_out
+# GetPoisonForgiveness
+ - String_spymaster_saw_through_it
+ - String_they_saw_through_it_themselves
+ - String_you_messed_up
+# GetPoisonSpeculation
+ - String_imbecile_speculation
+ - String_smart_speculation
+ - String_gardener_speculation
+ - String_default_speculation
+# GetSeverityOfInjury
+ - String_it_is_mild_A
+ - String_it_is_mild_B
+ - String_it_is_bad_A
+ - String_it_is_bad_B
+ - String_it_is_very_bad_A
+ - String_it_is_very_bad_B
+ - String_it_is_lethal
+ - String_it_is_bad_A
+# GetDuelistRelationOrInsult
+ - String_get_root_relation
+ - String_title_rank
+ - String_mild_insult
+# GetSeverityOfInjuryCap
+ - String_it_is_mild_A_cap
+ - String_it_is_mild_B_cap
+ - String_it_is_bad_A_cap
+ - String_it_is_bad_B_cap
+ - String_it_is_very_bad_A_cap
+ - String_it_is_very_bad_B_cap
+ - String_it_is_lethal_cap
+ - String_it_is_bad_A_cap
+# GetDuelScene
+ - string_the_forest
+ - string_camp
+ - string_village_streets
+ - string_moonlit_camp
+ - string_city_streets
+ - string_the_hills
+# GetWeaponDescriptionPositive
+ - string_comfortable_weapon
+ - string_shiny_weapon
+ - string_extension_of_self
+ - string_ugly_weapon
+# GetWeaponDescriptionNegative
+ - string_heavy_weapon
+ - string_fancy_weapon
+# GetBeforeDuelDescription1
+ - string_the_ground
+ - string_the_wind
+ - string_my_opponents_eyes
+ - string_the_crowd
+# GetDuelMovement1
+ - string_moved_suddenly
+ - string_moved_carefully
+ - string_moved_aggressively
+ - string_moved_gracefully
+ - string_moved_purposefully
+# GetDuringDuelDescription1
+ - string_single_strike
+ - string_parry_and_strike
+ - string_whirlwind
+# GetAfterDuelDescription1
+ - string_clean_weapon
+ - string_leave_them_on_ground
+ - string_victory_shout
+ - string_clean_face
+# GetDuringDuelDescription2
+ - string_on_ground
+ - string_holding_wound
+ - string_trying_not_to_cry
+# GetWarriorLodgeTrainingDesc
+ - string_norse_training
+ - string_tengri_training
+ - string_baltic_training
+ - string_finnish_training
+ - string_slavic_training
+ - string_west_african_training
+ - string_zun_training
+ - string_bon_training
+ - string_hellenic_training
+ - string_norse_training
+# GetWarriorLodgeSymbol
+ - string_norse_symbol
+ - string_tengri_symbol
+ - string_baltic_symbol
+ - string_finnish_symbol
+ - string_slavic_symbol
+ - string_west_african_symbol
+ - string_zun_symbol
+ - string_bon_symbol
+ - string_hellenic_symbol
+ - string_hellenic_symbol
+# GetWarriorLodgeSymbolShort
+ - string_norse_symbol_short
+ - string_tengri_symbol_short
+ - string_baltic_symbol_short
+ - string_finnish_symbol_short
+ - string_slavic_symbol_short
+ - string_west_african_symbol_short
+ - string_zun_symbol_short
+ - string_bon_symbol_short
+ - string_hellenic_symbol_short
+ - string_hellenic_symbol_short
+# GetWarriorLodgeSymbolShortCap
+ - string_norse_symbol_short_cap
+ - string_tengri_symbol_short_cap
+ - string_baltic_symbol_short_cap
+ - string_finnish_symbol_short_cap
+ - string_slavic_symbol_short_cap
+ - string_west_african_symbol_short_cap
+ - string_zun_symbol_short_cap
+ - string_bon_symbol_short_cap
+ - string_hellenic_symbol_short_cap
+ - string_hellenic_symbol_short_cap
+# GetSkullTrophyComment
+ - string_took_skull
+ - string_didnt_take_skull
+ - string_didnt_take_skull
+# GetWarriorBattleNick
+ - string_battle_nick_norse_symbol
+ - string_battle_nick_tengri_symbol
+ - string_battle_nick_baltic_symbol
+ - string_battle_nick_finnish_symbol
+ - string_battle_nick_slavic_symbol
+ - string_battle_nick_west_african_symbol
+ - string_battle_nick_zun_symbol
+ - string_battle_nick_bon_symbol
+ - string_battle_nick_hellenic_symbol
+ - string_battle_nick_neutral_symbol
+# GetMarchSail
+ - string_sail_your_ships
+ - string_march_your_troops
+ - string_march_your_troops
+# GetWLCanJoinReligion
+ - string_WL_norse_religion
+ - string_WL_tengri_religion
+ - string_WL_baltic_religion
+ - string_WL_finnish_religion
+ - string_WL_slavic_religion
+ - string_WL_west_african_religion
+ - string_WL_zun_religion
+ - string_WL_bon_religion
+ - string_WL_hellenic_religion
+ - string_no_religion
+# GetProwessInsultOption
+ - string_WL_flyting_prowess_insult_option_1
+ - string_WL_flyting_prowess_insult_option_2
+ - string_WL_flyting_prowess_insult_option_3
+ - string_WL_flyting_prowess_insult_option_4
+ - string_WL_flyting_prowess_insult_option_5
+ - string_WL_flyting_prowess_insult_option_6
+ - string_WL_flyting_prowess_insult_option_7
+ - string_WL_flyting_prowess_insult_option_8
+ - string_WL_flyting_prowess_insult_option_9
+ - string_WL_flyting_prowess_insult_option_10
+ - string_WL_flyting_prowess_insult_option_11
+ - string_prowess_insult_option_default
+# GetCharacterInsultOption
+ - string_WL_flyting_character_insult_option_1
+ - string_WL_flyting_character_insult_option_2
+ - string_WL_flyting_character_insult_option_3
+ - string_WL_flyting_character_insult_option_4
+ - string_WL_flyting_character_insult_option_5
+ - string_WL_flyting_character_insult_option_6
+ - string_WL_flyting_character_insult_option_7
+ - string_WL_flyting_character_insult_option_8
+ - string_WL_flyting_character_insult_option_9
+ - string_WL_flyting_character_insult_option_10
+ - string_WL_flyting_character_insult_option_11
+ - string_WL_flyting_character_insult_option_12
+ - string_WL_flyting_character_insult_option_13
+ - string_WL_flyting_character_insult_option_14
+ - string_WL_flyting_character_insult_option_15
+ - string_WL_flyting_character_insult_option_16
+ - string_WL_flyting_character_insult_option_17
+ - string_WL_flyting_character_insult_option_18
+ - string_WL_flyting_character_insult_option_19
+ - string_WL_flyting_character_insult_option_20
+ - string_WL_flyting_character_insult_option_21
+ - string_WL_flyting_character_insult_option_22
+ - string_WL_flyting_character_insult_option_23
+ - string_WL_flyting_character_insult_option_24
+ - string_WL_flyting_character_insult_option_25
+ - string_WL_flyting_character_insult_option_26
+ - string_WL_flyting_character_insult_option_27
+ - string_WL_flyting_character_insult_option_28
+ - string_WL_flyting_character_insult_option_29
+ - string_WL_flyting_character_insult_option_30
+ - string_character_insult_option_default
+# GetAccomplishmentsInsultOption
+ - string_WL_flyting_accomplishments_insult_option_1
+ - string_WL_flyting_accomplishments_insult_option_2
+ - string_WL_flyting_accomplishments_insult_option_3
+ - string_WL_flyting_accomplishments_insult_option_4
+ - string_WL_flyting_accomplishments_insult_option_5
+ - string_WL_flyting_accomplishments_insult_option_6
+ - string_WL_flyting_accomplishments_insult_option_7
+ - string_WL_flyting_accomplishments_insult_option_8
+ - string_accomplishments_insult_option_default
+# GetFamilyInsultOption
+ - string_WL_flyting_family_insult_option_1
+ - string_WL_flyting_family_insult_option_2
+ - string_WL_flyting_family_insult_option_3
+ - string_WL_flyting_family_insult_option_4
+ - string_WL_flyting_family_insult_option_5
+ - string_WL_flyting_family_insult_option_6
+ - string_WL_flyting_family_insult_option_7
+ - string_WL_flyting_family_insult_option_8
+ - string_WL_flyting_family_insult_option_9
+ - string_WL_flyting_family_insult_option_10
+ - string_WL_flyting_family_insult_option_11
+ - string_WL_flyting_family_insult_option_12
+ - string_WL_flyting_family_insult_option_13
+ - string_WL_flyting_family_insult_option_14
+ - string_WL_flyting_family_insult_option_15
+ - string_WL_flyting_family_insult_option_16
+ - string_WL_flyting_family_insult_option_17
+ - string_family_insult_option_default
+# GetProwessInsultDesc
+ - string_WL_flyting_prowess_insult_desc_1
+ - string_WL_flyting_prowess_insult_desc_2
+ - string_WL_flyting_prowess_insult_desc_3
+ - string_WL_flyting_prowess_insult_desc_4
+ - string_WL_flyting_prowess_insult_desc_5
+ - string_WL_flyting_prowess_insult_desc_6
+ - string_WL_flyting_prowess_insult_desc_7
+ - string_WL_flyting_prowess_insult_desc_8
+ - string_WL_flyting_prowess_insult_desc_9
+ - string_WL_flyting_prowess_insult_desc_10
+ - string_WL_flyting_prowess_insult_desc_11
+ - string_WL_flyting_prowess_insult_desc_12
+ - string_WL_flyting_prowess_insult_desc_13
+ - string_WL_flyting_prowess_insult_desc_14
+ - string_WL_flyting_prowess_insult_desc_15
+ - string_WL_flyting_prowess_insult_desc_16
+ - string_WL_flyting_prowess_insult_desc_17
+ - string_prowess_insult_desc_default
+# GetCharacterInsultDesc
+ - string_WL_flyting_character_insult_desc_1
+ - string_WL_flyting_character_insult_desc_2
+ - string_WL_flyting_character_insult_desc_3
+ - string_WL_flyting_character_insult_desc_4
+ - string_WL_flyting_character_insult_desc_5
+ - string_WL_flyting_character_insult_desc_6
+ - string_WL_flyting_character_insult_desc_7
+ - string_WL_flyting_character_insult_desc_8
+ - string_WL_flyting_character_insult_desc_9
+ - string_WL_flyting_character_insult_desc_10
+ - string_WL_flyting_character_insult_desc_11
+ - string_WL_flyting_character_insult_desc_12
+ - string_WL_flyting_character_insult_desc_13
+ - string_WL_flyting_character_insult_desc_14
+ - string_WL_flyting_character_insult_desc_15
+ - string_WL_flyting_character_insult_desc_16
+ - string_WL_flyting_character_insult_desc_17
+ - string_WL_flyting_character_insult_desc_18
+ - string_WL_flyting_character_insult_desc_19
+ - string_WL_flyting_character_insult_desc_20
+ - string_WL_flyting_character_insult_desc_21
+ - string_WL_flyting_character_insult_desc_22
+ - string_WL_flyting_character_insult_desc_23
+ - string_WL_flyting_character_insult_desc_24
+ - string_WL_flyting_character_insult_desc_25
+ - string_WL_flyting_character_insult_desc_26
+ - string_WL_flyting_character_insult_desc_27
+ - string_WL_flyting_character_insult_desc_28
+ - string_WL_flyting_character_insult_desc_29
+ - string_WL_flyting_character_insult_desc_30
+ - string_WL_flyting_character_insult_desc_31
+ - string_WL_flyting_character_insult_desc_32
+ - string_WL_flyting_character_insult_desc_33
+ - string_WL_flyting_character_insult_desc_34
+ - string_WL_flyting_character_insult_desc_35
+ - string_WL_flyting_character_insult_desc_36
+ - string_WL_flyting_character_insult_desc_37
+ - string_WL_flyting_character_insult_desc_38
+ - string_WL_flyting_character_insult_desc_39
+ - string_WL_flyting_character_insult_desc_40
+ - string_WL_flyting_character_insult_desc_41
+ - string_WL_flyting_character_insult_desc_42
+ - string_WL_flyting_character_insult_desc_43
+ - string_WL_flyting_character_insult_desc_44
+ - string_WL_flyting_character_insult_desc_45
+ - string_WL_flyting_character_insult_desc_46
+ - string_WL_flyting_character_insult_desc_47
+ - string_WL_flyting_character_insult_desc_48
+ - string_WL_flyting_character_insult_desc_49
+ - string_character_insult_desc_default
+# GetAccomplishmentsInsultDesc
+ - string_WL_flyting_accomplishments_insult_desc_1
+ - string_WL_flyting_accomplishments_insult_desc_2
+ - string_WL_flyting_accomplishments_insult_desc_3
+ - string_WL_flyting_accomplishments_insult_desc_4
+ - string_WL_flyting_accomplishments_insult_desc_5
+ - string_WL_flyting_accomplishments_insult_desc_6
+ - string_WL_flyting_accomplishments_insult_desc_7
+ - string_WL_flyting_accomplishments_insult_desc_8
+ - string_WL_flyting_accomplishments_insult_desc_9
+ - string_WL_flyting_accomplishments_insult_desc_10
+ - string_WL_flyting_accomplishments_insult_desc_11
+ - string_WL_flyting_accomplishments_insult_desc_12
+ - string_WL_flyting_accomplishments_insult_desc_13
+ - string_WL_flyting_accomplishments_insult_desc_14
+ - string_accomplishments_insult_desc_default
+# GetFamilyInsultDesc
+ - string_WL_flyting_family_insult_desc_1
+ - string_WL_flyting_family_insult_desc_2
+ - string_WL_flyting_family_insult_desc_3
+ - string_WL_flyting_family_insult_desc_4
+ - string_WL_flyting_family_insult_desc_5
+ - string_WL_flyting_family_insult_desc_6
+ - string_WL_flyting_family_insult_desc_7
+ - string_WL_flyting_family_insult_desc_8
+ - string_WL_flyting_family_insult_desc_9
+ - string_WL_flyting_family_insult_desc_10
+ - string_WL_flyting_family_insult_desc_11
+ - string_WL_flyting_family_insult_desc_12
+ - string_WL_flyting_family_insult_desc_13
+ - string_WL_flyting_family_insult_desc_14
+ - string_WL_flyting_family_insult_desc_15
+ - string_WL_flyting_family_insult_desc_16
+ - string_WL_flyting_family_insult_desc_17
+ - string_WL_flyting_family_insult_desc_18
+ - string_WL_flyting_family_insult_desc_19
+ - string_WL_flyting_family_insult_desc_20
+ - string_family_insult_desc_default
+# GetLegendaryReturnReception
+ - string_reception_1
+ - string_reception_2
+ - string_reception_3
+ - string_reception_1
+# GetLegendaryAchievementSummary
+ - string_summary_1
+ - string_summary_2
+ - string_summary_3
+ - string_summary_1
+# GetWarriorRole
+ - String_sky_hunter
+ - String_hunter
+ - String_strategist_role
+ - String_warrior
+ - String_fighter
+ - String_champion
+ - String_soldier
+ - String_commander
+ - String_brute
+ - String_duelist
+ - String_warrior
+# GetWarriorRoleCap
+ - String_Sky_Hunter
+ - String_Hunter
+ - String_Strategist
+ - String_Warrior
+ - String_Fighter
+ - String_Champion
+ - String_Soldier
+ - String_Commander
+ - String_Brute
+ - String_Duelist
+ - String_Warrior
+# GetTeachingMomentActivity
+ - String_bravery_lesson
+ - String_ambition_lesson
+ - String_patience_lesson
+ - String_diligence_lesson
+ - String_bravery_lesson
+# GetTeachingMomentTool
+ - String_bravery_tool
+ - String_ambition_tool
+ - String_patience_tool
+ - String_diligence_tool
+ - String_bravery_tool
+# GetTeachingMomentResult
+ - String_teaching_moment_great
+ - String_teaching_moment_romance
+ - String_teaching_moment_ok
+ - String_teaching_moment_bad
+ - String_teaching_moment_ok
+# GetWarriorLodgeCompetitionType
+ - String_flyting
+ - String_arm_wrestling
+ - String_drinking
+ - String_dice
+ - String_arm_wrestling
+# GetTeachingMomentRomanceReaction
+ - String_share_kiss_long
+ - String_share_kiss
+ - String_kissed_on_cheek
+ - String_kissed_light
+# GetTeachingMomentFocus
+ - String_bravery
+ - String_ambition
+ - String_patience
+ - String_diligence
+# GetTeachingMomentFocusCap
+ - String_Bravery
+ - String_Ambition
+ - String_Patience
+ - String_Diligence
+# GetLegendStatus
+ - String_LegendaryJourneyActiveTooltip
+ - String_DefaultLegendTooltip
+ - String_OneWarriorLeftTooltip
+# GetBerserkerDecisionDesc
+ - string_go_berserk_at_home
+ - string_go_berserk_in_prison
+# GetBerserkerDecisionExtras
+ - String_empty_space
+ - String_some_change_tt
+# GetBerserkerDecisionTraitChanges
+ - String_gain_wroth_aggressive_leader_lose_defender
+ - String_lose_patient_defender_gain_aggressive_leader
+ - String_lose_patient_gain_aggressive_leader
+ - String_gain_aggressive_leader
+ - String_lose_patient
+ - String_gain_wroth
+ - String_gain_wroth_and_aggressive_leader
+ - String_gain_aggressive_leader_lose_defender
+# GetWarLetterFlavor
+ - string_war_letter_positive_war_focus
+ - string_war_letter_positive_hunting_focus
+ - string_war_letter_positive_battlecry
+ - string_war_letter_positive_quench
+ - string_war_letter_positive_tactics
+ - string_war_letter_positive_exchange
+ - string_war_letter_positive_battlefield
+ - string_war_letter_positive_wit
+# GetWarLetterOutcome
+ - string_positive_war_letter
+ - string_negative_war_letter
+# GetSuggestedActivity
+ - string_suggested_post_war_hunting
+ - string_suggested_post_war_games
+ - string_suggested_post_war_knowledge
+ - string_suggested_post_war_party
+# GetDecidedActionInHF51002
+ - string_decided_to_abduct
+ - string_decided_to_dig_up
+# GetDecidedWeapon
+ - string_decided_weapon_axe
+ - string_decided_weapon_sword
+ - string_decided_weapon_mace
+# GetStActivity
+ - string_rp_crusading
+ - string_rp_ghw
+ - string_rp_prison
+ - string_rp_immortal
+ - string_rp_crazy_cannibal
+ - string_rp_metalhand
+ - string_rp_bloodline
+ - string_rp_friends
+ - string_rp_rivals
+ - string_rp_impaler
+ - string_rp_kinslayer
+ - string_rp_cannibal
+ - string_rp_plague
+ - string_rp_horse
+ - string_rp_bloodthirsty_gods_3
+ - string_rp_bloodthirsty_gods_2
+ - string_rp_bloodthirsty_gods_1
+ - string_rp_religion_head
+ - string_rp_pilgrimage
+ - string_rp_kow_tow
+ - string_rp_book
+ - string_rp_sacred_xwedodah
+ - string_rp_rome
+ - string_rp_seduction
+ - string_rp_poet
+ - string_rp_drinking
+ - string_rp_gluttonous
+ - string_rp_content
+ - string_rp_craven
+ - string_rp_stressed
+ - string_rp_paranoid
+ - string_rp_gardener
+ - string_hunting_with_their_dog
+ - string_taking_advice_from_their_cat
+ - string_riding_a_horse
+ - string_keeping_a_pet_owl
+ - string_taming_an_eagle
+ - string_rp_lodge
+ - string_rp_greedy
+ - string_refusing_to_die
+ - string_rp_ruling_poorly
+ - string_rp_hoarding_gold
+ - string_dueling_for_their_life
+ - string_provoking_enemies
+ - string_rp_random_world
+ - string_rp_shattered_world
+ - string_ruling
+# GetWeatherReport
+ - String_mostly_heavy_rain
+ - String_mostly_light_rain
+ - String_mostly_drought_risk
+ - String_mostly_drought
+ - String_varied_weather
+# GetWeatherSplit
+ - String_rains_and_droughts
+ - String_light_and_heavy_rains
+ - String_risk_and_actual_drought
+# GetHeavyLightRain
+ - String_heavy
+ - String_light
+# GetRainConsequence
+ - String_consequence_of_heavy_rain
+ - String_consequence_of_light_rain
+ - String_consequence_of_drought_risk
+ - String_consequence_of_drought
+ - String_consequence_of_mixed_rain
+ - String_consequence_of_mixed_rain
+ - String_consequence_of_mixed_drought
+# GetBookTheme
+ - String_Drama
+ - String_Poetry
+ - String_Architecture
+ - String_Philosophy
+ - String_History
+ - String_Astronomy
+ - String_Medical
+# GetBookThemeWithArticle
+ - String_aDrama
+ - String_aPoetry
+ - String_anArchitecture
+ - String_aPhilosophy
+ - String_aHistory
+ - String_anAstronomy
+ - String_aMedical
+# GetBookThemeCap
+ - String_ADrama
+ - String_APoetry
+ - String_AnArchitecture
+ - String_APhilosophy
+ - String_AHistory
+ - String_AnAstronomy
+ - String_AMedical
+# GetAuthorTitle
+ - String_Writer
+ - String_Poet
+ - String_Architect
+ - String_Philosopher
+ - String_Historian
+ - String_Astronomer
+ - String_Medic
+# GetAuthorNationAdj
+ - String_greek
+ - String_roman
+# GetAuthorName
+ - String_Euripedes
+ - String_Sophocles
+ - String_Aristophanes
+ - String_Philemon
+ - String_Aeschylus
+ - String_Archilochus
+ - String_Alcman_of_Sparta
+ - String_Theocritus
+ - String_Sappho
+ - String_Asclepiades_of_Samos
+ - String_Hermodorus_of_Salamis
+ - String_Vitruvius
+ - String_Rabirius
+ - String_Cocceius_Auctus
+ - String_Plato
+ - String_Aristotle
+ - String_Pythagoras
+ - String_Thales_of_Mileto
+ - String_Zeno_of_Elea
+ - String_Herodotus
+ - String_Thucydides
+ - String_Polybius
+ - String_Strabo
+ - String_Hypatia_of_Alexandria
+ - String_Ptolemy
+ - String_Aristarchus_of_Samos
+ - String_Hippocrates_of_Kos
+ - String_Virgil
+# GetZweihanderSwordName
+ - String_ZweihanderSword
+ - String_TwoHandedSword
+ - string_greatsword
+# GetAlcoholContainerType
+ - String_Bottle
+ - String_Case
+ - String_Cask
+ - String_Barrel
+# GetAlcoholType
+ - String_Beer
+ - String_Ale
+ - String_Wine
+ - String_Cider
+ - String_Mead
+ - String_Whiskey
+# GetScaryCD
+ - string_scary_cd
+# GetSingularS
+ - String_s
+# GetPoliteRefuse
+ - String_politely
+# GetBigBurialHaterSentence
+ - big_burial_hater_Sentence
+# GetUnfinished
+ - String_unfinished
+# GetWonderName
+ - String_special_wonder_name
+ - String_adj_statue_wonder_type_in_location
+ - String_adj_statue_wonder_type
+ - String_statue_wonder_type
+# supernatural_events
+ - String_adj_wondertype_of_noun
+ - String_adj_wondertype_of_location
+ - String_location_wondertype
+ - String_location_wondertype
+# GetSpecialWonderName
+ - String_the_evil_god_names_workshop
+ - String_jewel_of_the_province
+ - String_adj_wondertype_of_noun
+# GetWonderAdjCap
+ - String_Ancient
+ - String_Glorious
+ - String_Magnificent
+ - String_Bloody
+ - String_Iron
+ - String_Fortified
+ - String_Royal
+ - String_Grand_Royal
+ - String_Silent
+ - String_Golden
+ - String_Verdant
+ - String_Looming
+ - String_Soaring
+ - String_Hallowed
+ - String_Divine
+ - String_Holy
+ - String_Towering
+ - String_Grand
+ - String_Great
+ - String_Old
+ - String_Cool
+# GetWonderAdj
+ - String_ancient
+ - String_glorious
+ - String_magnificent
+ - String_bloody
+ - String_iron
+ - String_fortified
+ - String_royal
+ - String_grand_royal
+ - String_silent
+ - String_golden
+ - String_verdant
+ - String_looming
+ - String_soaring
+ - String_hallowed
+ - String_divine
+ - String_holy
+ - String_towering
+ - String_grand
+ - String_great
+ - String_old
+ - String_Cool
+# GetWonderTypeShortCap
+ - String_Cathedral
+ - String_Mosque
+ - String_Synagogue
+ - String_Temple
+ - String_Statue
+ - String_Colossus
+ - String_Statue
+ - String_Stallion
+ - String_Mare
+ - String_Citadel
+ - String_Castle
+ - String_Keep
+ - String_Fortress
+ - String_Underground_City
+ - String_Shield
+ - String_Walls
+ - String_Harbor
+ - String_Lighthouse
+ - String_Amphitheater
+ - String_Palace
+ - String_Garden
+ - String_University
+ - String_Library
+ - String_Mausoleum
+ - String_Monolith
+ - String_Pyramid
+ - String_Stonehenge
+ - wonder_mausoleum_halicarnassus
+ - wonder_lighthouse_alexandria
+ - wonder_temple_hindu_konark
+ - wonder_apostolic_palace
+ - wonder_house_of_wisdom
+ - wonder_underground_city_petra
+ - String_Great_Work
+# GetWonderTypeShort
+ - String_cathedral
+ - String_mosque
+ - String_synagogue
+ - String_temple
+ - String_statue
+ - String_statue
+ - String_citadel
+ - String_castle
+ - String_keep
+ - String_fortress
+ - String_underground_city
+ - String_walls
+ - String_harbor
+ - String_lighthouse
+ - String_amphitheater
+ - String_palace
+ - String_garden
+ - String_university
+ - String_library
+ - String_mausoleum
+ - String_pyramid
+ - String_monolith
+ - String_stone_formation
+ - String_underground_city
+ - String_great_work
+# GetWonderFluffNounCap
+ - String_Shadows
+ - String_Light
+ - String_Secrets
+ - String_Secrets
+ - String_Death
+ - String_Pain
+ - String_Screams
+ - String_Romance
+ - String_Treasures
+ - String_Wonder_Province
+# GetWonderDesc
+ - String_Wonder_Desc00
+ - String_Wonder_Desc01
+ - String_Wonder_Desc02
+ - String_Wonder_Desc03
+# GetWonderAgeDesc
+ - String_months
+ - String_years
+ - String_decades
+ - String_almost_a_century
+ - String_ages
+ - String_more_than_a_hundred_years
+ - String_hundreds_of_years
+ - String_as_long_as_anyone_can_remember
+ - String_centuries
+ - String_time_immemorial
+ - String_ancient
+ - String_a_long_time
+# GetWonderPurpose
+ - String_inspired_pious
+ - String_safe_haven_for_lost_souls
+ - String_a_place_of_comfort_for_believers
+ - String_brought_people_together
+ - String_lent_its_protection
+ - String_shielded_its_people
+ - String_been_impressive_curiosity
+ - String_inspired_wonder
+ - String_been_bringing_traffic
+ - String_been_aiding_maritime_matters
+ - String_been_guiding_ships_to_port
+ - String_tourist_attraction
+ - String_center_of_leisure
+ - String_source_of_veneration
+ - String_impressive_feat_of_architecture
+ - String_inspired_imagination
+ - String_eased_the_burden
+ - String_improved_lives
+ - String_hot_spot_for_gossip
+ - String_house_of_envy
+ - String_encouraged_greatness_1
+ - String_encouraged_greatness_2
+ - String_inspired_students
+ - String_encouraged_learning
+ - String_inspired_wonder
+# GetRandomUpgradeDesc
+ - String_upgrade_sends_chills
+ - String_upgrade_send_chills
+ - String_upgrade_promises_safety
+ - String_upgrade_promises_safety
+ - String_upgrade_is_a_work_of_art
+ - String_upgrade_are_beautifully_made
+ - String_statues_keep_demons_away
+ - String_dome_is_second_sky
+ - String_said_to_be_the_envy_of_gardeners
+ - String_brings_comfort_to_pet_owners
+ - String_lends_moral_support
+ - String_keeps_people_on_their_toes
+ - String_improves_accessibility
+ - String_contributes_to_heightened_security
+ - String_bring_luxury_during_colder_seasons
+ - String_acts_as_entertainment
+ - String_can_be_seen_from_far_away
+ - String_signals_expected_obedience
+ - String_rumored_to_be_the_best
+ - String_bring_in_cash
+ - String_offers_relaxation
+ - String_inspires_awe
+ - String_most_recently_added
+# GetMythologicalBeast
+ - String_Sphinx
+ - String_MythologicalBeast
+# GetWonderTerrain
+ - string_coast
+ - string_forest
+ - string_hills
+ - string_mountains
+ - string_plains
+ - string_farmlands
+ - string_steppe
+ - string_desert
+ - string_jungle
+ - string_arctic
+ - string_terrain
+# GetInOnWonderTerrainCap
+ - string_On
+ - string_In
+ - string_In
+ - string_In
+ - string_On
+ - string_On
+ - string_On
+ - string_In
+ - string_In
+ - string_In
+ - string_In
