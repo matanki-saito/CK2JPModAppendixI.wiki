@@ -1,0 +1,11 @@
+## GetWarriorBattleNick
+ - [string_battle_nick_norse_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_norse_symbol) 
+ - [string_battle_nick_tengri_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_tengri_symbol) 
+ - [string_battle_nick_baltic_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_baltic_symbol) 
+ - [string_battle_nick_finnish_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_finnish_symbol) 
+ - [string_battle_nick_slavic_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_slavic_symbol) 
+ - [string_battle_nick_west_african_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_west_african_symbol) 
+ - [string_battle_nick_zun_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_zun_symbol) 
+ - [string_battle_nick_bon_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_bon_symbol) 
+ - [string_battle_nick_hellenic_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_hellenic_symbol) 
+ - [string_battle_nick_neutral_symbol](https://paratranz.cn/projects/91/strings?key=string_battle_nick_neutral_symbol) 

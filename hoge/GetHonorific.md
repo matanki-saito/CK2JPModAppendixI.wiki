@@ -1,0 +1,9 @@
+## GetHonorific
+ - [Imperial_majesty](https://paratranz.cn/projects/91/strings?key=Imperial_majesty) 
+ - [Majesty](https://paratranz.cn/projects/91/strings?key=Majesty) 
+ - [Highness](https://paratranz.cn/projects/91/strings?key=Highness) 
+ - [Excellency](https://paratranz.cn/projects/91/strings?key=Excellency) 
+ - [Grace](https://paratranz.cn/projects/91/strings?key=Grace) 
+ - [Lordship](https://paratranz.cn/projects/91/strings?key=Lordship) 
+ - [Honorable](https://paratranz.cn/projects/91/strings?key=Honorable) 
+ - [Excellency](https://paratranz.cn/projects/91/strings?key=Excellency) 

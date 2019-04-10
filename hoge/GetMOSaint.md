@@ -1,0 +1,11 @@
+## GetMOSaint
+ - [String_Saint_Benedict](https://paratranz.cn/projects/91/strings?key=String_Saint_Benedict) 
+ - [String_Saint_Dominic](https://paratranz.cn/projects/91/strings?key=String_Saint_Dominic) 
+ - [String_Saint_Basil](https://paratranz.cn/projects/91/strings?key=String_Saint_Basil) 
+ - [String_Saint_Abraham](https://paratranz.cn/projects/91/strings?key=String_Saint_Abraham) 
+ - [String_Saint_Anthony](https://paratranz.cn/projects/91/strings?key=String_Saint_Anthony) 
+ - [String_Buddha](https://paratranz.cn/projects/91/strings?key=String_Buddha) 
+ - [String_Adi_Shankara](https://paratranz.cn/projects/91/strings?key=String_Adi_Shankara) 
+ - [String_Acharya_Kundakunda](https://paratranz.cn/projects/91/strings?key=String_Acharya_Kundakunda) 
+ - [String_Zeno](https://paratranz.cn/projects/91/strings?key=String_Zeno) 
+ - [string_saint_generic](https://paratranz.cn/projects/91/strings?key=string_saint_generic) 

@@ -1,0 +1,12 @@
+## GetOnCombatDeathDesc
+ - [string_flailing_miserably](https://paratranz.cn/projects/91/strings?key=string_flailing_miserably) 
+ - [string_cut_down_with_ease](https://paratranz.cn/projects/91/strings?key=string_cut_down_with_ease) 
+ - [string_resisted_bravely](https://paratranz.cn/projects/91/strings?key=string_resisted_bravely) 
+ - [string_took_a_blow_to_the_head](https://paratranz.cn/projects/91/strings?key=string_took_a_blow_to_the_head) 
+ - [string_could_have_made_it_A](https://paratranz.cn/projects/91/strings?key=string_could_have_made_it_A) 
+ - [string_could_have_made_it_B](https://paratranz.cn/projects/91/strings?key=string_could_have_made_it_B) 
+ - [string_put_up_a_fight](https://paratranz.cn/projects/91/strings?key=string_put_up_a_fight) 
+ - [string_dominated_the_battlefield](https://paratranz.cn/projects/91/strings?key=string_dominated_the_battlefield) 
+ - [string_dominated_the_battlefield](https://paratranz.cn/projects/91/strings?key=string_dominated_the_battlefield) 
+ - [string_dominated_the_battlefield](https://paratranz.cn/projects/91/strings?key=string_dominated_the_battlefield) 
+ - [string_GetOnCombatDeathDesc_fallback](https://paratranz.cn/projects/91/strings?key=string_GetOnCombatDeathDesc_fallback) 

@@ -1,0 +1,9 @@
+## GetSeverityOfInjuryCap
+ - [String_it_is_mild_A_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_mild_A_cap) 
+ - [String_it_is_mild_B_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_mild_B_cap) 
+ - [String_it_is_bad_A_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_A_cap) 
+ - [String_it_is_bad_B_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_B_cap) 
+ - [String_it_is_very_bad_A_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_very_bad_A_cap) 
+ - [String_it_is_very_bad_B_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_very_bad_B_cap) 
+ - [String_it_is_lethal_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_lethal_cap) 
+ - [String_it_is_bad_A_cap](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_A_cap) 

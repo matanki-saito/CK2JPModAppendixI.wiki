@@ -1,0 +1,11 @@
+## GetDWDarkMagic
+ - [String_black_magic](https://paratranz.cn/projects/91/strings?key=String_black_magic) 
+ - [String_sihr](https://paratranz.cn/projects/91/strings?key=String_sihr) 
+ - [String_Qliphoth](https://paratranz.cn/projects/91/strings?key=String_Qliphoth) 
+ - [String_black_magic](https://paratranz.cn/projects/91/strings?key=String_black_magic) 
+ - [String_koldovstvo](https://paratranz.cn/projects/91/strings?key=String_koldovstvo) 
+ - [String_sei](https://paratranz.cn/projects/91/strings?key=String_sei) 
+ - [String_black_magic](https://paratranz.cn/projects/91/strings?key=String_black_magic) 
+ - [String_dark_tantras](https://paratranz.cn/projects/91/strings?key=String_dark_tantras) 
+ - [String_sorcery](https://paratranz.cn/projects/91/strings?key=String_sorcery) 
+ - [String_vodoun_sorcery](https://paratranz.cn/projects/91/strings?key=String_vodoun_sorcery) 

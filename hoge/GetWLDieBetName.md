@@ -1,0 +1,9 @@
+## GetWLDieBetName
+ - [string_warrior_lodge_die_is_apollo](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_apollo) 
+ - [string_warrior_lodge_die_is_krita](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_krita) 
+ - [string_warrior_lodge_die_is_athena](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_athena) 
+ - [string_warrior_lodge_die_is_treta](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_treta) 
+ - [string_warrior_lodge_die_is_hermes](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_hermes) 
+ - [string_warrior_lodge_die_is_dwapara](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_dwapara) 
+ - [string_warrior_lodge_die_is_dionysus](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_dionysus) 
+ - [string_warrior_lodge_die_is_kali](https://paratranz.cn/projects/91/strings?key=string_warrior_lodge_die_is_kali) 

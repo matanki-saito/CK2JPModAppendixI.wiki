@@ -1,0 +1,9 @@
+## GetSeverityOfInjury
+ - [String_it_is_mild_A](https://paratranz.cn/projects/91/strings?key=String_it_is_mild_A) 
+ - [String_it_is_mild_B](https://paratranz.cn/projects/91/strings?key=String_it_is_mild_B) 
+ - [String_it_is_bad_A](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_A) 
+ - [String_it_is_bad_B](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_B) 
+ - [String_it_is_very_bad_A](https://paratranz.cn/projects/91/strings?key=String_it_is_very_bad_A) 
+ - [String_it_is_very_bad_B](https://paratranz.cn/projects/91/strings?key=String_it_is_very_bad_B) 
+ - [String_it_is_lethal](https://paratranz.cn/projects/91/strings?key=String_it_is_lethal) 
+ - [String_it_is_bad_A](https://paratranz.cn/projects/91/strings?key=String_it_is_bad_A) 

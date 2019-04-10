@@ -1,0 +1,12 @@
+## GetGovernmentElLaCap
+ - [String_ES_FALLBACK_GetGovernmentElLaCap](https://paratranz.cn/projects/91/strings?key=String_ES_FALLBACK_GetGovernmentElLaCap) 
+ - [String_ES_GovernmentElLaCap_chinese_imperial_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_chinese_imperial_government) 
+ - [String_ES_GovernmentElLaCap_confucian_bureaucracy](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_confucian_bureaucracy) 
+ - [String_ES_GovernmentElLaCap_feudal_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_feudal_government) 
+ - [String_ES_GovernmentElLaCap_merchant_republic_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_merchant_republic_government) 
+ - [String_ES_GovernmentElLaCap_muslim_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_muslim_government) 
+ - [String_ES_GovernmentElLaCap_nomadic_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_nomadic_government) 
+ - [String_ES_GovernmentElLaCap_republic_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_republic_government) 
+ - [String_ES_GovernmentElLaCap_theocracy_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_theocracy_government) 
+ - [String_ES_GovernmentElLaCap_theocratic_feudal_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_theocratic_feudal_government) 
+ - [String_ES_GovernmentElLaCap_tribal_government](https://paratranz.cn/projects/91/strings?key=String_ES_GovernmentElLaCap_tribal_government) 

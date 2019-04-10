@@ -1,0 +1,12 @@
+## GetRootRomanticWorry
+ - [String_they_are_married](https://paratranz.cn/projects/91/strings?key=String_they_are_married) 
+ - [String_we_are_married](https://paratranz.cn/projects/91/strings?key=String_we_are_married) 
+ - [String_they_prefer_being_alone](https://paratranz.cn/projects/91/strings?key=String_they_prefer_being_alone) 
+ - [String_they_are_older](https://paratranz.cn/projects/91/strings?key=String_they_are_older) 
+ - [String_they_are_younger](https://paratranz.cn/projects/91/strings?key=String_they_are_younger) 
+ - [String_they_already_have_lovers](https://paratranz.cn/projects/91/strings?key=String_they_already_have_lovers) 
+ - [String_they_are_higher_tier](https://paratranz.cn/projects/91/strings?key=String_they_are_higher_tier) 
+ - [String_they_are_my_former_lover](https://paratranz.cn/projects/91/strings?key=String_they_are_my_former_lover) 
+ - [String_we_are_friends](https://paratranz.cn/projects/91/strings?key=String_we_are_friends) 
+ - [String_we_were_enemies_in_war](https://paratranz.cn/projects/91/strings?key=String_we_were_enemies_in_war) 
+ - [String_we_have_nothing_in_common](https://paratranz.cn/projects/91/strings?key=String_we_have_nothing_in_common) 

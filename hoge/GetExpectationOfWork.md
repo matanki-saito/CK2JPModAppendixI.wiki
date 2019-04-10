@@ -1,0 +1,11 @@
+## GetExpectationOfWork
+ - [String_disappointed_in_my_scribes](https://paratranz.cn/projects/91/strings?key=String_disappointed_in_my_scribes) 
+ - [String_pleased_with_scribes](https://paratranz.cn/projects/91/strings?key=String_pleased_with_scribes) 
+ - [String_in_awe_of_my_scribes_as_well_as_myself](https://paratranz.cn/projects/91/strings?key=String_in_awe_of_my_scribes_as_well_as_myself) 
+ - [String_disappointed_in_myself_and_my_scribes](https://paratranz.cn/projects/91/strings?key=String_disappointed_in_myself_and_my_scribes) 
+ - [String_not_disappointed_in_my_scribes](https://paratranz.cn/projects/91/strings?key=String_not_disappointed_in_my_scribes) 
+ - [String_grateful_to_my_scribes](https://paratranz.cn/projects/91/strings?key=String_grateful_to_my_scribes) 
+ - [String_having_trouble_understanding_what_I_could_have_done_differently](https://paratranz.cn/projects/91/strings?key=String_having_trouble_understanding_what_I_could_have_done_differently) 
+ - [String_almost_surprised_it_was_finally_finished](https://paratranz.cn/projects/91/strings?key=String_almost_surprised_it_was_finally_finished) 
+ - [String_filled_with_a_sense_of_well_deserved_pride](https://paratranz.cn/projects/91/strings?key=String_filled_with_a_sense_of_well_deserved_pride) 
+ - [String_expectation_of_work_fallback](https://paratranz.cn/projects/91/strings?key=String_expectation_of_work_fallback) 

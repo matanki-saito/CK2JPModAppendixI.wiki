@@ -1,0 +1,9 @@
+## GetReligionWarriorPlural
+ - [String_druzhinniki](https://paratranz.cn/projects/91/strings?key=String_druzhinniki) 
+ - [String_huscarls](https://paratranz.cn/projects/91/strings?key=String_huscarls) 
+ - [String_men_at_arms](https://paratranz.cn/projects/91/strings?key=String_men_at_arms) 
+ - [String_spahis](https://paratranz.cn/projects/91/strings?key=String_spahis) 
+ - [String_ghazis](https://paratranz.cn/projects/91/strings?key=String_ghazis) 
+ - [String_sainikon](https://paratranz.cn/projects/91/strings?key=String_sainikon) 
+ - [String_kheshig](https://paratranz.cn/projects/91/strings?key=String_kheshig) 
+ - [String_warriors](https://paratranz.cn/projects/91/strings?key=String_warriors) 

@@ -1,0 +1,2 @@
+## GetAltStartDefaultReformationExcommunicationDesc
+ - [tooltip_religion_feature_default_excommunication](https://paratranz.cn/projects/91/strings?key=tooltip_religion_feature_default_excommunication) 

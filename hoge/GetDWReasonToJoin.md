@@ -1,0 +1,9 @@
+## GetDWReasonToJoin
+ - [String_ill_lover](https://paratranz.cn/projects/91/strings?key=String_ill_lover) 
+ - [String_ill_spouse](https://paratranz.cn/projects/91/strings?key=String_ill_spouse) 
+ - [String_ill_child](https://paratranz.cn/projects/91/strings?key=String_ill_child) 
+ - [String_money_troubles](https://paratranz.cn/projects/91/strings?key=String_money_troubles) 
+ - [String_has_a_rival](https://paratranz.cn/projects/91/strings?key=String_has_a_rival) 
+ - [String_illness](https://paratranz.cn/projects/91/strings?key=String_illness) 
+ - [String_battle_luck](https://paratranz.cn/projects/91/strings?key=String_battle_luck) 
+ - [String_GetDWReasonToJoin_fallback](https://paratranz.cn/projects/91/strings?key=String_GetDWReasonToJoin_fallback) 

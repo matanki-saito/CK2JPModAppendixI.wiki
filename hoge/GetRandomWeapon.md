@@ -1,0 +1,9 @@
+## GetRandomWeapon
+ - [String_sword](https://paratranz.cn/projects/91/strings?key=String_sword) 
+ - [String_axe](https://paratranz.cn/projects/91/strings?key=String_axe) 
+ - [String_mace](https://paratranz.cn/projects/91/strings?key=String_mace) 
+ - [String_spear](https://paratranz.cn/projects/91/strings?key=String_spear) 
+ - [String_dagger](https://paratranz.cn/projects/91/strings?key=String_dagger) 
+ - [String_war_hammer](https://paratranz.cn/projects/91/strings?key=String_war_hammer) 
+ - [String_great_sword](https://paratranz.cn/projects/91/strings?key=String_great_sword) 
+ - [String_flail](https://paratranz.cn/projects/91/strings?key=String_flail) 

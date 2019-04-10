@@ -1,0 +1,10 @@
+## GetAscetic
+ - [String_monk](https://paratranz.cn/projects/91/strings?key=String_monk) 
+ - [String_nun](https://paratranz.cn/projects/91/strings?key=String_nun) 
+ - [String_muni](https://paratranz.cn/projects/91/strings?key=String_muni) 
+ - [String_aryika](https://paratranz.cn/projects/91/strings?key=String_aryika) 
+ - [String_bhikkhu](https://paratranz.cn/projects/91/strings?key=String_bhikkhu) 
+ - [String_bhikkhuni](https://paratranz.cn/projects/91/strings?key=String_bhikkhuni) 
+ - [String_sanyasi](https://paratranz.cn/projects/91/strings?key=String_sanyasi) 
+ - [String_sanyasini](https://paratranz.cn/projects/91/strings?key=String_sanyasini) 
+ - [String_ascetic](https://paratranz.cn/projects/91/strings?key=String_ascetic) 

@@ -1,0 +1,11 @@
+## GetWarriorLodgeTrainingDesc
+ - [string_norse_training](https://paratranz.cn/projects/91/strings?key=string_norse_training) 
+ - [string_tengri_training](https://paratranz.cn/projects/91/strings?key=string_tengri_training) 
+ - [string_baltic_training](https://paratranz.cn/projects/91/strings?key=string_baltic_training) 
+ - [string_finnish_training](https://paratranz.cn/projects/91/strings?key=string_finnish_training) 
+ - [string_slavic_training](https://paratranz.cn/projects/91/strings?key=string_slavic_training) 
+ - [string_west_african_training](https://paratranz.cn/projects/91/strings?key=string_west_african_training) 
+ - [string_zun_training](https://paratranz.cn/projects/91/strings?key=string_zun_training) 
+ - [string_bon_training](https://paratranz.cn/projects/91/strings?key=string_bon_training) 
+ - [string_hellenic_training](https://paratranz.cn/projects/91/strings?key=string_hellenic_training) 
+ - [string_norse_training](https://paratranz.cn/projects/91/strings?key=string_norse_training) 

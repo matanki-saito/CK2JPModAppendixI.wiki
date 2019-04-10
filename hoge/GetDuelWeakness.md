@@ -1,0 +1,10 @@
+## GetDuelWeakness
+ - [String_age](https://paratranz.cn/projects/91/strings?key=String_age) 
+ - [String_venerable_age](https://paratranz.cn/projects/91/strings?key=String_venerable_age) 
+ - [String_young_age](https://paratranz.cn/projects/91/strings?key=String_young_age) 
+ - [String_very_young_age](https://paratranz.cn/projects/91/strings?key=String_very_young_age) 
+ - [String_physical_condition](https://paratranz.cn/projects/91/strings?key=String_physical_condition) 
+ - [String_unfortunate_physical_condition](https://paratranz.cn/projects/91/strings?key=String_unfortunate_physical_condition) 
+ - [String_very_poor_health](https://paratranz.cn/projects/91/strings?key=String_very_poor_health) 
+ - [String_poor_health](https://paratranz.cn/projects/91/strings?key=String_poor_health) 
+ - [String_physical_condition](https://paratranz.cn/projects/91/strings?key=String_physical_condition) 

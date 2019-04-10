@@ -1,0 +1,9 @@
+## GetMourningBehavior
+ - [String_still_distraught](https://paratranz.cn/projects/91/strings?key=String_still_distraught) 
+ - [String_still_dont_understand](https://paratranz.cn/projects/91/strings?key=String_still_dont_understand) 
+ - [String_done_my_best_to_accept_it](https://paratranz.cn/projects/91/strings?key=String_done_my_best_to_accept_it) 
+ - [String_hate_to_admit_it](https://paratranz.cn/projects/91/strings?key=String_hate_to_admit_it) 
+ - [String_feel_angry](https://paratranz.cn/projects/91/strings?key=String_feel_angry) 
+ - [String_i_miss_them](https://paratranz.cn/projects/91/strings?key=String_i_miss_them) 
+ - [String_i_see_them_everywhere](https://paratranz.cn/projects/91/strings?key=String_i_see_them_everywhere) 
+ - [String_still_saddens_me](https://paratranz.cn/projects/91/strings?key=String_still_saddens_me) 

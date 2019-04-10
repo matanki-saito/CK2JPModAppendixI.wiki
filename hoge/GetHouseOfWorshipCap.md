@@ -1,0 +1,11 @@
+## GetHouseOfWorshipCap
+ - [string_Church](https://paratranz.cn/projects/91/strings?key=string_Church) 
+ - [string_Mosque](https://paratranz.cn/projects/91/strings?key=string_Mosque) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 
+ - [string_Temple](https://paratranz.cn/projects/91/strings?key=string_Temple) 

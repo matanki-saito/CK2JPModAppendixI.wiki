@@ -1,0 +1,10 @@
+## GetCrownedByName
+ - [string_from_crowned_by_pope_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_crowned_by_pope_aliveop) 
+ - [string_from_crowned_by_bishop_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_crowned_by_bishop_aliveop) 
+ - [string_from_crowned_by_priest_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_crowned_by_priest_aliveop) 
+ - [string_crowned_by_pope_alive](https://paratranz.cn/projects/91/strings?key=string_crowned_by_pope_alive) 
+ - [string_crowned_by_pope_dead](https://paratranz.cn/projects/91/strings?key=string_crowned_by_pope_dead) 
+ - [string_crowned_by_bishop_alive](https://paratranz.cn/projects/91/strings?key=string_crowned_by_bishop_alive) 
+ - [string_crowned_by_bishop_dead](https://paratranz.cn/projects/91/strings?key=string_crowned_by_bishop_dead) 
+ - [string_crowned_by_priest_alive](https://paratranz.cn/projects/91/strings?key=string_crowned_by_priest_alive) 
+ - [string_crowned_by_priest_dead](https://paratranz.cn/projects/91/strings?key=string_crowned_by_priest_dead) 

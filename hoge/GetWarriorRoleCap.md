@@ -1,0 +1,12 @@
+## GetWarriorRoleCap
+ - [String_Sky_Hunter](https://paratranz.cn/projects/91/strings?key=String_Sky_Hunter) 
+ - [String_Hunter](https://paratranz.cn/projects/91/strings?key=String_Hunter) 
+ - [String_Strategist](https://paratranz.cn/projects/91/strings?key=String_Strategist) 
+ - [String_Warrior](https://paratranz.cn/projects/91/strings?key=String_Warrior) 
+ - [String_Fighter](https://paratranz.cn/projects/91/strings?key=String_Fighter) 
+ - [String_Champion](https://paratranz.cn/projects/91/strings?key=String_Champion) 
+ - [String_Soldier](https://paratranz.cn/projects/91/strings?key=String_Soldier) 
+ - [String_Commander](https://paratranz.cn/projects/91/strings?key=String_Commander) 
+ - [String_Brute](https://paratranz.cn/projects/91/strings?key=String_Brute) 
+ - [String_Duelist](https://paratranz.cn/projects/91/strings?key=String_Duelist) 
+ - [String_Warrior](https://paratranz.cn/projects/91/strings?key=String_Warrior) 

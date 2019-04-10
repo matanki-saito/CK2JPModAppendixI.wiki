@@ -1,0 +1,13 @@
+## GetOmenResultReaction
+ - [String_good_battle_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_good_battle_omen_bad_event) 
+ - [String_good_relationship_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_good_relationship_omen_bad_event) 
+ - [String_good_power_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_good_power_omen_bad_event) 
+ - [String_bad_battle_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_bad_battle_omen_bad_event) 
+ - [String_bad_relationship_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_bad_relationship_omen_bad_event) 
+ - [String_bad_power_omen_bad_event](https://paratranz.cn/projects/91/strings?key=String_bad_power_omen_bad_event) 
+ - [String_good_battle_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_good_battle_omen_good_event) 
+ - [String_good_relationship_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_good_relationship_omen_good_event) 
+ - [String_good_power_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_good_power_omen_good_event) 
+ - [String_bad_battle_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_bad_battle_omen_good_event) 
+ - [String_bad_relationship_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_bad_relationship_omen_good_event) 
+ - [String_bad_power_omen_good_event](https://paratranz.cn/projects/91/strings?key=String_bad_power_omen_good_event) 

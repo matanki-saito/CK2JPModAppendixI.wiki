@@ -1,0 +1,12 @@
+## GetNature
+ - [GetNatureKind](https://paratranz.cn/projects/91/strings?key=GetNatureKind) 
+ - [GetNatureHumble](https://paratranz.cn/projects/91/strings?key=GetNatureHumble) 
+ - [GetNatureTemperate](https://paratranz.cn/projects/91/strings?key=GetNatureTemperate) 
+ - [GetNatureChaste](https://paratranz.cn/projects/91/strings?key=GetNatureChaste) 
+ - [GetNatureDiligent](https://paratranz.cn/projects/91/strings?key=GetNatureDiligent) 
+ - [GetNaturePatient](https://paratranz.cn/projects/91/strings?key=GetNaturePatient) 
+ - [GetNatureCharitable](https://paratranz.cn/projects/91/strings?key=GetNatureCharitable) 
+ - [GetNatureLunatic](https://paratranz.cn/projects/91/strings?key=GetNatureLunatic) 
+ - [GetNatureZealous](https://paratranz.cn/projects/91/strings?key=GetNatureZealous) 
+ - [GetNatureHonest](https://paratranz.cn/projects/91/strings?key=GetNatureHonest) 
+ - [GetGenericNature](https://paratranz.cn/projects/91/strings?key=GetGenericNature) 

@@ -1,0 +1,9 @@
+## GetArtifactStorage
+ - [String_library](https://paratranz.cn/projects/91/strings?key=String_library) 
+ - [String_armory](https://paratranz.cn/projects/91/strings?key=String_armory) 
+ - [String_old_armory](https://paratranz.cn/projects/91/strings?key=String_old_armory) 
+ - [String_treasury](https://paratranz.cn/projects/91/strings?key=String_treasury) 
+ - [String_temple](https://paratranz.cn/projects/91/strings?key=String_temple) 
+ - [String_temple](https://paratranz.cn/projects/91/strings?key=String_temple) 
+ - [String_treasury](https://paratranz.cn/projects/91/strings?key=String_treasury) 
+ - [String_treasury](https://paratranz.cn/projects/91/strings?key=String_treasury) 

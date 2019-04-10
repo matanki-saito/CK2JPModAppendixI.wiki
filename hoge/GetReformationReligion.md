@@ -1,0 +1,12 @@
+## GetReformationReligion
+ - [string_reformed_religion_norse](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_norse) 
+ - [string_reformed_religion_norse_equal](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_norse_equal) 
+ - [string_reformed_religion_tengri](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_tengri) 
+ - [string_reformed_religion_slavic](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_slavic) 
+ - [string_reformed_religion_baltic](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_baltic) 
+ - [string_reformed_religion_finnish](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_finnish) 
+ - [string_reformed_religion_west_african](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_west_african) 
+ - [string_reformed_religion_zunist](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_zunist) 
+ - [string_reformed_religion_bon](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_bon) 
+ - [string_reformed_religion_aztec](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_aztec) 
+ - [string_reformed_religion_hellenic](https://paratranz.cn/projects/91/strings?key=string_reformed_religion_hellenic) 

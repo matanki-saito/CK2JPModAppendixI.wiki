@@ -1,0 +1,10 @@
+## GetDWDemons
+ - [String_demons](https://paratranz.cn/projects/91/strings?key=String_demons) 
+ - [String_jinns](https://paratranz.cn/projects/91/strings?key=String_jinns) 
+ - [String_likhos](https://paratranz.cn/projects/91/strings?key=String_likhos) 
+ - [String_jotnar](https://paratranz.cn/projects/91/strings?key=String_jotnar) 
+ - [string_karaoglanlar](https://paratranz.cn/projects/91/strings?key=string_karaoglanlar) 
+ - [String_rakshasas](https://paratranz.cn/projects/91/strings?key=String_rakshasas) 
+ - [String_satyrs](https://paratranz.cn/projects/91/strings?key=String_satyrs) 
+ - [String_vodoun_demons](https://paratranz.cn/projects/91/strings?key=String_vodoun_demons) 
+ - [String_demons](https://paratranz.cn/projects/91/strings?key=String_demons) 

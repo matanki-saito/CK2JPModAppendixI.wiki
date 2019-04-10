@@ -1,0 +1,9 @@
+## GetWeaponsmithWeapon
+ - [String_sword](https://paratranz.cn/projects/91/strings?key=String_sword) 
+ - [String_scimitar](https://paratranz.cn/projects/91/strings?key=String_scimitar) 
+ - [String_lance](https://paratranz.cn/projects/91/strings?key=String_lance) 
+ - [String_axe](https://paratranz.cn/projects/91/strings?key=String_axe) 
+ - [String_mace](https://paratranz.cn/projects/91/strings?key=String_mace) 
+ - [String_bow](https://paratranz.cn/projects/91/strings?key=String_bow) 
+ - [String_set_of_armor](https://paratranz.cn/projects/91/strings?key=String_set_of_armor) 
+ - [String_sword](https://paratranz.cn/projects/91/strings?key=String_sword) 

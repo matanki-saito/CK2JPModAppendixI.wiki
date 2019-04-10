@@ -1,0 +1,11 @@
+## GetChinaPreviousStatusEnd
+ - [String_End_Stable](https://paratranz.cn/projects/91/strings?key=String_End_Stable) 
+ - [String_End_Unrest](https://paratranz.cn/projects/91/strings?key=String_End_Unrest) 
+ - [String_End_Unrest_Worsened](https://paratranz.cn/projects/91/strings?key=String_End_Unrest_Worsened) 
+ - [String_End_Famine](https://paratranz.cn/projects/91/strings?key=String_End_Famine) 
+ - [String_End_Plague](https://paratranz.cn/projects/91/strings?key=String_End_Plague) 
+ - [String_End_Mongols](https://paratranz.cn/projects/91/strings?key=String_End_Mongols) 
+ - [String_End_Jurchen](https://paratranz.cn/projects/91/strings?key=String_End_Jurchen) 
+ - [String_End_Civil_War](https://paratranz.cn/projects/91/strings?key=String_End_Civil_War) 
+ - [String_End_Civil_War_to_Invasion](https://paratranz.cn/projects/91/strings?key=String_End_Civil_War_to_Invasion) 
+ - [String_End_Golden_Age](https://paratranz.cn/projects/91/strings?key=String_End_Golden_Age) 

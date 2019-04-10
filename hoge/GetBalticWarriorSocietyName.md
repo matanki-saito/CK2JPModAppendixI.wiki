@@ -1,0 +1,3 @@
+## GetBalticWarriorSocietyName
+ - [warrior_lodge_baltic_random](https://paratranz.cn/projects/91/strings?key=warrior_lodge_baltic_random) 
+ - [warrior_lodge_baltic_real](https://paratranz.cn/projects/91/strings?key=warrior_lodge_baltic_real) 

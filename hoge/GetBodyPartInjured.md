@@ -1,0 +1,9 @@
+## GetBodyPartInjured
+ - [String_eye](https://paratranz.cn/projects/91/strings?key=String_eye) 
+ - [String_hand](https://paratranz.cn/projects/91/strings?key=String_hand) 
+ - [String_leg](https://paratranz.cn/projects/91/strings?key=String_leg) 
+ - [String_face](https://paratranz.cn/projects/91/strings?key=String_face) 
+ - [String_chest](https://paratranz.cn/projects/91/strings?key=String_chest) 
+ - [String_body](https://paratranz.cn/projects/91/strings?key=String_body) 
+ - [String_shoulder](https://paratranz.cn/projects/91/strings?key=String_shoulder) 
+ - [String_chest](https://paratranz.cn/projects/91/strings?key=String_chest) 

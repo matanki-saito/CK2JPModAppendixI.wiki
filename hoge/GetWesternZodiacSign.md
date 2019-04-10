@@ -1,0 +1,13 @@
+## GetWesternZodiacSign
+ - [String_Aries](https://paratranz.cn/projects/91/strings?key=String_Aries) 
+ - [String_Taurus](https://paratranz.cn/projects/91/strings?key=String_Taurus) 
+ - [String_Gemini](https://paratranz.cn/projects/91/strings?key=String_Gemini) 
+ - [String_Cancer](https://paratranz.cn/projects/91/strings?key=String_Cancer) 
+ - [String_Leo](https://paratranz.cn/projects/91/strings?key=String_Leo) 
+ - [String_Virgo](https://paratranz.cn/projects/91/strings?key=String_Virgo) 
+ - [String_Libra](https://paratranz.cn/projects/91/strings?key=String_Libra) 
+ - [String_Scorpius](https://paratranz.cn/projects/91/strings?key=String_Scorpius) 
+ - [String_Sagittarius](https://paratranz.cn/projects/91/strings?key=String_Sagittarius) 
+ - [String_Capricorn](https://paratranz.cn/projects/91/strings?key=String_Capricorn) 
+ - [String_Aquarius](https://paratranz.cn/projects/91/strings?key=String_Aquarius) 
+ - [String_Pisces](https://paratranz.cn/projects/91/strings?key=String_Pisces) 

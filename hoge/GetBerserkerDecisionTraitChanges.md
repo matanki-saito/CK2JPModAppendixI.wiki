@@ -1,0 +1,9 @@
+## GetBerserkerDecisionTraitChanges
+ - [String_gain_wroth_aggressive_leader_lose_defender](https://paratranz.cn/projects/91/strings?key=String_gain_wroth_aggressive_leader_lose_defender) 
+ - [String_lose_patient_defender_gain_aggressive_leader](https://paratranz.cn/projects/91/strings?key=String_lose_patient_defender_gain_aggressive_leader) 
+ - [String_lose_patient_gain_aggressive_leader](https://paratranz.cn/projects/91/strings?key=String_lose_patient_gain_aggressive_leader) 
+ - [String_gain_aggressive_leader](https://paratranz.cn/projects/91/strings?key=String_gain_aggressive_leader) 
+ - [String_lose_patient](https://paratranz.cn/projects/91/strings?key=String_lose_patient) 
+ - [String_gain_wroth](https://paratranz.cn/projects/91/strings?key=String_gain_wroth) 
+ - [String_gain_wroth_and_aggressive_leader](https://paratranz.cn/projects/91/strings?key=String_gain_wroth_and_aggressive_leader) 
+ - [String_gain_aggressive_leader_lose_defender](https://paratranz.cn/projects/91/strings?key=String_gain_aggressive_leader_lose_defender) 

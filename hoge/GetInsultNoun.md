@@ -1,0 +1,9 @@
+## GetInsultNoun
+ - [INSULT_LUGUBRIOUS](https://paratranz.cn/projects/91/strings?key=INSULT_LUGUBRIOUS) 
+ - [INSULT_LUNATIC](https://paratranz.cn/projects/91/strings?key=INSULT_LUNATIC) 
+ - [INSULT_BAT](https://paratranz.cn/projects/91/strings?key=INSULT_BAT) 
+ - [INSULT_WARLOCK](https://paratranz.cn/projects/91/strings?key=INSULT_WARLOCK) 
+ - [INSULT_DEVIL_WOMAN](https://paratranz.cn/projects/91/strings?key=INSULT_DEVIL_WOMAN) 
+ - [INSULT_DEVIL](https://paratranz.cn/projects/91/strings?key=INSULT_DEVIL) 
+ - [INSULT_LEPER](https://paratranz.cn/projects/91/strings?key=INSULT_LEPER) 
+ - [INSULT_CRIPPLE](https://paratranz.cn/projects/91/strings?key=INSULT_CRIPPLE) 

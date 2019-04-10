@@ -1,0 +1,11 @@
+## GetWLCanJoinReligion
+ - [string_WL_norse_religion](https://paratranz.cn/projects/91/strings?key=string_WL_norse_religion) 
+ - [string_WL_tengri_religion](https://paratranz.cn/projects/91/strings?key=string_WL_tengri_religion) 
+ - [string_WL_baltic_religion](https://paratranz.cn/projects/91/strings?key=string_WL_baltic_religion) 
+ - [string_WL_finnish_religion](https://paratranz.cn/projects/91/strings?key=string_WL_finnish_religion) 
+ - [string_WL_slavic_religion](https://paratranz.cn/projects/91/strings?key=string_WL_slavic_religion) 
+ - [string_WL_west_african_religion](https://paratranz.cn/projects/91/strings?key=string_WL_west_african_religion) 
+ - [string_WL_zun_religion](https://paratranz.cn/projects/91/strings?key=string_WL_zun_religion) 
+ - [string_WL_bon_religion](https://paratranz.cn/projects/91/strings?key=string_WL_bon_religion) 
+ - [string_WL_hellenic_religion](https://paratranz.cn/projects/91/strings?key=string_WL_hellenic_religion) 
+ - [string_no_religion](https://paratranz.cn/projects/91/strings?key=string_no_religion) 

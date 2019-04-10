@@ -1,0 +1,11 @@
+## GetMalevolentTrait
+ - [deceitful](https://paratranz.cn/projects/91/strings?key=deceitful) 
+ - [cruel](https://paratranz.cn/projects/91/strings?key=cruel) 
+ - [arbitrary](https://paratranz.cn/projects/91/strings?key=arbitrary) 
+ - [wroth](https://paratranz.cn/projects/91/strings?key=wroth) 
+ - [envious](https://paratranz.cn/projects/91/strings?key=envious) 
+ - [cynical](https://paratranz.cn/projects/91/strings?key=cynical) 
+ - [proud](https://paratranz.cn/projects/91/strings?key=proud) 
+ - [paranoid](https://paratranz.cn/projects/91/strings?key=paranoid) 
+ - [possessed](https://paratranz.cn/projects/91/strings?key=possessed) 
+ - [lunatic](https://paratranz.cn/projects/91/strings?key=lunatic) 

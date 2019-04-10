@@ -1,0 +1,9 @@
+## Get_au_BodyPartInjured
+ - [String_Get_au_BodyPartInjured_eye](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_eye) 
+ - [String_Get_au_BodyPartInjured_hand](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_hand) 
+ - [String_Get_au_BodyPartInjured_leg](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_leg) 
+ - [String_Get_au_BodyPartInjured_face](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_face) 
+ - [String_Get_au_BodyPartInjured_chest](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_chest) 
+ - [String_Get_au_BodyPartInjured_body](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_body) 
+ - [String_Get_au_BodyPartInjured_shoulder](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_shoulder) 
+ - [String_Get_au_BodyPartInjured_chest](https://paratranz.cn/projects/91/strings?key=String_Get_au_BodyPartInjured_chest) 

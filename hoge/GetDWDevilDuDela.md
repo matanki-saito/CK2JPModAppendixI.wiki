@@ -1,0 +1,11 @@
+## GetDWDevilDuDela
+ - [String_FR_DevilGodDuDela_Satan](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Satan) 
+ - [String_FR_DevilGodDuDela_Iblis](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Iblis) 
+ - [String_FR_DevilGodDuDela_Ahriman](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Ahriman) 
+ - [String_FR_DevilGodDuDela_Chernobog](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Chernobog) 
+ - [String_FR_DevilGodDuDela_Kali](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Kali) 
+ - [String_FR_DevilGodDuDela_Erlik](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Erlik) 
+ - [String_FR_DevilGodDuDela_Hel](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Hel) 
+ - [String_FR_DevilGodDuDela_Bacchus](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Bacchus) 
+ - [String_FR_DevilGodDuDela_Cagn](https://paratranz.cn/projects/91/strings?key=String_FR_DevilGodDuDela_Cagn) 
+ - [String_FR_FALLBACK_GetDWDevilDuDela](https://paratranz.cn/projects/91/strings?key=String_FR_FALLBACK_GetDWDevilDuDela) 

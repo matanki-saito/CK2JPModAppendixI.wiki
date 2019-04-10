@@ -1,0 +1,11 @@
+## GetWarriorLodgeSymbolDE2
+ - [string_DE_norse_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_norse_symbol_2) 
+ - [string_DE_tengri_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_tengri_symbol_2) 
+ - [string_DE_baltic_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_baltic_symbol_2) 
+ - [string_DE_finnish_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_finnish_symbol_2) 
+ - [string_DE_slavic_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_slavic_symbol_2) 
+ - [string_DE_west_african_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_west_african_symbol_2) 
+ - [string_DE_zun_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_zun_symbol_2) 
+ - [string_DE_bon_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_bon_symbol_2) 
+ - [string_DE_hellenic_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_hellenic_symbol_2) 
+ - [string_DE_hellenic_symbol_2](https://paratranz.cn/projects/91/strings?key=string_DE_hellenic_symbol_2) 

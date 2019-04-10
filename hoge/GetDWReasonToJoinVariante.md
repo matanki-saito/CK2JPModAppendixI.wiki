@@ -1,0 +1,9 @@
+## GetDWReasonToJoinVariante
+ - [String_FR_GetDWReasonToJoinVariante_ill_lover](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_ill_lover) 
+ - [String_FR_GetDWReasonToJoinVariante_ill_spouse](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_ill_spouse) 
+ - [String_FR_GetDWReasonToJoinVariante_ill_child](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_ill_child) 
+ - [String_FR_GetDWReasonToJoinVariante_money_troubles](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_money_troubles) 
+ - [String_FR_GetDWReasonToJoinVariante_has_a_rival](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_has_a_rival) 
+ - [String_FR_GetDWReasonToJoinVariante_illness](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_illness) 
+ - [String_FR_GetDWReasonToJoinVariante_battle_luck](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_battle_luck) 
+ - [String_FR_GetDWReasonToJoinVariante_GetDWReasonToJoin_fallback](https://paratranz.cn/projects/91/strings?key=String_FR_GetDWReasonToJoinVariante_GetDWReasonToJoin_fallback) 

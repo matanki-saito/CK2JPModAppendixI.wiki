@@ -1,0 +1,9 @@
+## GetWarLetterFlavor
+ - [string_war_letter_positive_war_focus](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_war_focus) 
+ - [string_war_letter_positive_hunting_focus](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_hunting_focus) 
+ - [string_war_letter_positive_battlecry](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_battlecry) 
+ - [string_war_letter_positive_quench](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_quench) 
+ - [string_war_letter_positive_tactics](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_tactics) 
+ - [string_war_letter_positive_exchange](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_exchange) 
+ - [string_war_letter_positive_battlefield](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_battlefield) 
+ - [string_war_letter_positive_wit](https://paratranz.cn/projects/91/strings?key=string_war_letter_positive_wit) 

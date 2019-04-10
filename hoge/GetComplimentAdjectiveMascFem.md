@@ -1,0 +1,10 @@
+## GetComplimentAdjectiveMascFem
+ - [String_FR_FALLBACK_GetComplimentAdjectiveMascFem](https://paratranz.cn/projects/91/strings?key=String_FR_FALLBACK_GetComplimentAdjectiveMascFem) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Masc](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Masc) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Masc](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Masc) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Masc](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Masc) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Masc](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Masc) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Fem](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_CLEVER_Fem) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Fem](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_ELOQUENT_Fem) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Fem](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_THRIFTY_Fem) 
+ - [String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Fem](https://paratranz.cn/projects/91/strings?key=String_FR_GetComplimentAdjectiveMascFem_COMPL_LEARNED_Fem) 

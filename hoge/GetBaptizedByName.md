@@ -1,0 +1,13 @@
+## GetBaptizedByName
+ - [string_baptized_by_pope_alive](https://paratranz.cn/projects/91/strings?key=string_baptized_by_pope_alive) 
+ - [string_from_baptized_by_pope_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_baptized_by_pope_aliveop) 
+ - [string_baptized_by_pope_dead](https://paratranz.cn/projects/91/strings?key=string_baptized_by_pope_dead) 
+ - [string_baptized_by_patriarch_dead](https://paratranz.cn/projects/91/strings?key=string_baptized_by_patriarch_dead) 
+ - [string_baptized_by_bishop_alive](https://paratranz.cn/projects/91/strings?key=string_baptized_by_bishop_alive) 
+ - [string_from_baptized_by_bishop_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_baptized_by_bishop_aliveop) 
+ - [string_baptized_by_bishop_dead](https://paratranz.cn/projects/91/strings?key=string_baptized_by_bishop_dead) 
+ - [string_baptized_by_satan_alive_male](https://paratranz.cn/projects/91/strings?key=string_baptized_by_satan_alive_male) 
+ - [string_from_baptized_by_satan_male_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_baptized_by_satan_male_aliveop) 
+ - [string_baptized_by_satan_alive_female](https://paratranz.cn/projects/91/strings?key=string_baptized_by_satan_alive_female) 
+ - [string_from_baptized_by_satan_female_aliveop](https://paratranz.cn/projects/91/strings?key=string_from_baptized_by_satan_female_aliveop) 
+ - [string_baptized_by_satan_dead](https://paratranz.cn/projects/91/strings?key=string_baptized_by_satan_dead) 

@@ -1,0 +1,11 @@
+## GetDemonHuntersEventTitle
+ - [EVTTITLE_MNM_7855_A](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_A) 
+ - [EVTTITLE_MNM_7855_B](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_B) 
+ - [EVTTITLE_MNM_7855_C](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_C) 
+ - [EVTTITLE_MNM_7855_D](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_D) 
+ - [EVTTITLE_MNM_7855_E](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_E) 
+ - [EVTTITLE_MNM_7855_A_again](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_A_again) 
+ - [EVTTITLE_MNM_7855_B_again](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_B_again) 
+ - [EVTTITLE_MNM_7855_C_again](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_C_again) 
+ - [EVTTITLE_MNM_7855_D_again](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_D_again) 
+ - [EVTTITLE_MNM_7855_E_again](https://paratranz.cn/projects/91/strings?key=EVTTITLE_MNM_7855_E_again) 

@@ -1,0 +1,11 @@
+## GetTerrainCap
+ - [string_Forest](https://paratranz.cn/projects/91/strings?key=string_Forest) 
+ - [string_Hills](https://paratranz.cn/projects/91/strings?key=string_Hills) 
+ - [string_Mountains](https://paratranz.cn/projects/91/strings?key=string_Mountains) 
+ - [string_Plains](https://paratranz.cn/projects/91/strings?key=string_Plains) 
+ - [string_Farmlands](https://paratranz.cn/projects/91/strings?key=string_Farmlands) 
+ - [string_Steppe](https://paratranz.cn/projects/91/strings?key=string_Steppe) 
+ - [string_Desert](https://paratranz.cn/projects/91/strings?key=string_Desert) 
+ - [string_Jungle](https://paratranz.cn/projects/91/strings?key=string_Jungle) 
+ - [string_Arctic](https://paratranz.cn/projects/91/strings?key=string_Arctic) 
+ - [string_Terrain](https://paratranz.cn/projects/91/strings?key=string_Terrain) 

@@ -1,0 +1,9 @@
+## GetRandomChineseRegion
+ - [String_Luoyang](https://paratranz.cn/projects/91/strings?key=String_Luoyang) 
+ - [String_Chengdu](https://paratranz.cn/projects/91/strings?key=String_Chengdu) 
+ - [String_Datong](https://paratranz.cn/projects/91/strings?key=String_Datong) 
+ - [String_Guangzhou](https://paratranz.cn/projects/91/strings?key=String_Guangzhou) 
+ - [String_Hangzhou](https://paratranz.cn/projects/91/strings?key=String_Hangzhou) 
+ - [String_Kaifeng](https://paratranz.cn/projects/91/strings?key=String_Kaifeng) 
+ - [String_Nanjing](https://paratranz.cn/projects/91/strings?key=String_Nanjing) 
+ - [String_Changan](https://paratranz.cn/projects/91/strings?key=String_Changan) 

@@ -1,0 +1,11 @@
+## GetHouseOfWorship
+ - [GetHouseOfWorship_Christian](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Christian) 
+ - [GetHouseOfWorship_Muslim](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Muslim) 
+ - [GetHouseOfWorship_Pagan](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Pagan) 
+ - [GetHouseOfWorship_Zoroastrian](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Zoroastrian) 
+ - [GetHouseOfWorship_Jewish](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Jewish) 
+ - [GetHouseOfWorship_Hindu](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Hindu) 
+ - [GetHouseOfWorship_Buddhist](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Buddhist) 
+ - [GetHouseOfWorship_Jain](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Jain) 
+ - [GetHouseOfWorship_Taoist](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Taoist) 
+ - [GetHouseOfWorship_Pagan](https://paratranz.cn/projects/91/strings?key=GetHouseOfWorship_Pagan) 

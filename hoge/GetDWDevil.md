@@ -1,0 +1,11 @@
+## GetDWDevil
+ - [String_Satan](https://paratranz.cn/projects/91/strings?key=String_Satan) 
+ - [String_Iblis](https://paratranz.cn/projects/91/strings?key=String_Iblis) 
+ - [String_Ahriman](https://paratranz.cn/projects/91/strings?key=String_Ahriman) 
+ - [String_Chernobog](https://paratranz.cn/projects/91/strings?key=String_Chernobog) 
+ - [String_Kali](https://paratranz.cn/projects/91/strings?key=String_Kali) 
+ - [String_Erlik](https://paratranz.cn/projects/91/strings?key=String_Erlik) 
+ - [String_Hel](https://paratranz.cn/projects/91/strings?key=String_Hel) 
+ - [String_Bacchus](https://paratranz.cn/projects/91/strings?key=String_Bacchus) 
+ - [String_Cagn](https://paratranz.cn/projects/91/strings?key=String_Cagn) 
+ - [String_Random_Devil](https://paratranz.cn/projects/91/strings?key=String_Random_Devil) 

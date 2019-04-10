@@ -1,0 +1,11 @@
+## GetHomageReaction
+ - [string_homage_play_success](https://paratranz.cn/projects/91/strings?key=string_homage_play_success) 
+ - [string_homage_play_failure](https://paratranz.cn/projects/91/strings?key=string_homage_play_failure) 
+ - [string_homage_seduce_success](https://paratranz.cn/projects/91/strings?key=string_homage_seduce_success) 
+ - [string_homage_seduce_failure](https://paratranz.cn/projects/91/strings?key=string_homage_seduce_failure) 
+ - [string_homage_mock_success](https://paratranz.cn/projects/91/strings?key=string_homage_mock_success) 
+ - [string_homage_mock_failure](https://paratranz.cn/projects/91/strings?key=string_homage_mock_failure) 
+ - [string_homage_formal_success](https://paratranz.cn/projects/91/strings?key=string_homage_formal_success) 
+ - [string_homage_formal_failure](https://paratranz.cn/projects/91/strings?key=string_homage_formal_failure) 
+ - [string_homage_informal_success](https://paratranz.cn/projects/91/strings?key=string_homage_informal_success) 
+ - [string_homage_informal_failure](https://paratranz.cn/projects/91/strings?key=string_homage_informal_failure) 

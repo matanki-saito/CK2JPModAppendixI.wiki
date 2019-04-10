@@ -1,0 +1,11 @@
+## GetWarriorLodgeSymbolShortCap
+ - [string_norse_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_norse_symbol_short_cap) 
+ - [string_tengri_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_tengri_symbol_short_cap) 
+ - [string_baltic_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_baltic_symbol_short_cap) 
+ - [string_finnish_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_finnish_symbol_short_cap) 
+ - [string_slavic_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_slavic_symbol_short_cap) 
+ - [string_west_african_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_west_african_symbol_short_cap) 
+ - [string_zun_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_zun_symbol_short_cap) 
+ - [string_bon_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_bon_symbol_short_cap) 
+ - [string_hellenic_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_hellenic_symbol_short_cap) 
+ - [string_hellenic_symbol_short_cap](https://paratranz.cn/projects/91/strings?key=string_hellenic_symbol_short_cap) 

@@ -1,0 +1,13 @@
+## GetDWMagician
+ - [String_witch](https://paratranz.cn/projects/91/strings?key=String_witch) 
+ - [String_warlock](https://paratranz.cn/projects/91/strings?key=String_warlock) 
+ - [String_vodoun_female_worshiper](https://paratranz.cn/projects/91/strings?key=String_vodoun_female_worshiper) 
+ - [String_vodoun_male_worshiper](https://paratranz.cn/projects/91/strings?key=String_vodoun_male_worshiper) 
+ - [String_maenad](https://paratranz.cn/projects/91/strings?key=String_maenad) 
+ - [String_degenerate](https://paratranz.cn/projects/91/strings?key=String_degenerate) 
+ - [String_koldunya](https://paratranz.cn/projects/91/strings?key=String_koldunya) 
+ - [String_koldun](https://paratranz.cn/projects/91/strings?key=String_koldun) 
+ - [String_sei](https://paratranz.cn/projects/91/strings?key=String_sei) 
+ - [String_sei](https://paratranz.cn/projects/91/strings?key=String_sei) 
+ - [string_black_shaman](https://paratranz.cn/projects/91/strings?key=string_black_shaman) 
+ - [String_dark_tantrik](https://paratranz.cn/projects/91/strings?key=String_dark_tantrik) 

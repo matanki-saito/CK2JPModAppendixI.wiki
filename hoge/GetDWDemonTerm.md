@@ -1,0 +1,9 @@
+## GetDWDemonTerm
+ - [String_Demon_Prince](https://paratranz.cn/projects/91/strings?key=String_Demon_Prince) 
+ - [String_Greater_Daeva](https://paratranz.cn/projects/91/strings?key=String_Greater_Daeva) 
+ - [String_Greater_Demon](https://paratranz.cn/projects/91/strings?key=String_Greater_Demon) 
+ - [String_Jotun_Lord](https://paratranz.cn/projects/91/strings?key=String_Jotun_Lord) 
+ - [String_Rakshasa_Prince](https://paratranz.cn/projects/91/strings?key=String_Rakshasa_Prince) 
+ - [String_Satyr_Prince](https://paratranz.cn/projects/91/strings?key=String_Satyr_Prince) 
+ - [String_vodoun_demon](https://paratranz.cn/projects/91/strings?key=String_vodoun_demon) 
+ - [String_Demon_Prince](https://paratranz.cn/projects/91/strings?key=String_Demon_Prince) 
