@@ -86,3 +86,5 @@
      - [Mimed](https://paratranz.cn/projects/91/issues/902)
      - [One-](https://paratranz.cn/projects/91/issues/903)
      - [Brawny](https://paratranz.cn/projects/91/issues/905)
+   - ニックネーム（あだ名）
+     - [The fox](https://paratranz.cn/projects/91/issues/1959)
